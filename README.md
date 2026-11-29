@@ -32,6 +32,7 @@
 | [`ember-photography-posing__skillhub/`](./ember-photography-posing__skillhub/) | `/ember-photography-posing` | 2.2.0 | 单张 / 组照拍摄方案 |
 | [`evan-design__skillhub/`](./evan-design__skillhub/) | `/evan-design` | 2.2.0 | 东方美学界面与视觉规范 |
 | [`ember-reader/`](./ember-reader/) | `/ember-reader` | **1.4.0** | 超级读者 · 书籍渐进式理解与知识提炼（含五领域知识库、PNG 图标体系） |
+| [`ember-aesthetic__skillhub/`](./ember-aesthetic__skillhub/) | `/ember-aesthetic` | 1.0.0 | 鉴色定韵 · 全维度审美评估大师（评估端：图/视频/文字/方案十一维审美报告） |
 
 每个目录的标准结构：
 

@@ -1,11 +1,20 @@
 ---
 name: ember-writer
-version: "2.1.0"
+display_name: "Ember Writer · 超级作家（美学总纲版）"
+display_name_en: "Ember Writer · Super Writer (Aesthetics Edition)"
 description: "内容创作生成器。依据内置写作方法论（态度、构思、体裁、故事思维、手法、灵魂、技巧、动机、素材、步骤、视角）与美学理论工具箱（审美三级台阶、审美形态、意境生成、移情与心理距离、格式塔同构、潜意识伪装、艺术性维度），根据用户给出的体裁类型与故事素材、内容素材或一个想法，生成小说、广告文案、拆书稿、论文/议论文、演讲稿、新媒体文章等完整内容作品，并让文案更具艺术性与审美深度；输入过少时主动给出可用的创作方向建议，或依据用户的情绪状态与潜意识线索生成内容；支持一次性完整生成与多轮交互式生成，并在交付前完成从字词句语法、文字感染力到审美校验的全流程修改润色。触发词：写作、帮我写、写小说、写文案、写论文、写稿、生成文章、内容创作、写作助手、续写、改写、润色、有文采、艺术性、审美、意境、ember-writer。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。"
-agent_created: true
-artSolution: "ember-art-solution@1.1.0"
-slug: "ember-writer"
-displayName: "Ember Writer · 超级作家（美学总纲版）"
+description_zh: "按体裁与素材生成小说、文案、论文、演讲稿等完整作品，并按语法、感染力、审美三层润色。"
+description_en: "Generates complete novels, copy, papers and speeches from a genre and source material, then polishes grammar, impact and aesthetics."
+examples_zh:
+- "/ember-writer 写一篇宋式极简的散文，主题是离别"
+- "/ember-writer 为手工茶品牌写三条小红书文案"
+- "/ember-writer 写一篇关于城市记忆的议论文，800 字"
+examples_en:
+- "/ember-writer Write a minimalist essay on parting"
+- "/ember-writer Draft three social posts for a hand-made tea brand"
+- "/ember-writer Write an 800-word argumentative essay on urban memory"
+version: "2.1.0"
+author: "evanescent"
 ---
 
 # ember-writer · 内容创作生成器

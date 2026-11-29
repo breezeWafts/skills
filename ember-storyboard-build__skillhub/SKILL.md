@@ -1,12 +1,20 @@
 ---
 name: ember-storyboard-build
-version: "2.2.0"
-author: evanescent
+display_name: "Ember Storyboard Build · 视频分镜（美学总纲版）"
+display_name_en: "Ember Storyboard Build · Video Storyboard (Aesthetics Edition)"
 description: "视频分镜脚本生产器。根据一段拍摄内容/故事梗概/文案，先分析核心情绪并定位审美形态（优美/崇高/悲剧/喜剧/荒诞/意境），再反推道具、背景、配色、运镜、构图、机位、光影、色彩、景别，构建完整分镜脚本；以美学理论深化创作（养眼-养心-养神三层递进、意境生成、象征隐喻、格式塔同构、审美距离），叠加东方意境美学与审美哲学双重校验，让方案更丰富、更具审美、更专业。融合电影感镜头语言（蒙太奇/叙事/节奏）并对角色肢体动作、眼神表情给出表演指导。支持短视频、长视频、电视剧/电影片段三种规格，知识库未覆盖处自动补全专业方案。触发词：分镜、分镜头、分镜脚本、storyboard、拍摄脚本、镜头脚本、短视频脚本、剧本分镜、镜头设计、情绪分镜、把这段内容做成视频、生成分镜、美学、审美、意境。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 knowledge/dist 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
-agent_created: true
-artSolution: "ember-art-solution@1.2.0"
-slug: "ember-storyboard-build"
-displayName: "Ember Storyboard Build · 视频分镜（美学总纲版）"
+description_zh: "由故事或文案反推镜头语言，产出含运镜、景别、光影、色彩与表演指导的分镜脚本，覆盖长短视频与电影片段。"
+description_en: "Turns a story or copy into a storyboard with camera movement, shot size, lighting, color and performance notes, for shorts, long-form and film scenes."
+examples_zh:
+- "/ember-storyboard-build 把这个故事做成 60 秒长视频分镜"
+- "/ember-storyboard-build 30 秒竖屏短视频脚本，产品是手工茶"
+- "/ember-storyboard-build 电影片段分镜，雨夜追逐戏"
+examples_en:
+- "/ember-storyboard-build Turn this story into a 60-second storyboard"
+- "/ember-storyboard-build Write a 30-second vertical script for a hand-made tea product"
+- "/ember-storyboard-build Storyboard a rain-night chase scene for a film"
+version: "2.2.0"
+author: "evanescent"
 ---
 
 # ember-storyboard-build · 视频分镜脚本生产器

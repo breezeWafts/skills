@@ -1,12 +1,20 @@
 ---
 name: evan-design
-version: "2.2.0"
-author: evanescent
+display_name: "Evan Design · 视觉与界面规范（美学总纲版）"
+display_name_en: "Evan Design · Visual & UI Specification (Aesthetics Edition)"
 description: "WorkBuddy 视觉与界面设计唯一权威规范。设计理念：以东方美学意境层（留白/侘寂/物哀/幽玄/禅）+ 西方比例秩序层（黄金分割/螺旋/斐波那契模数）+ 配色与人体工学感知层为三层内核，并以日本八大审美意识（微/并/气/间/秘/素/假/破）为裁决依据；主张「留白是呼吸、比例是节奏、色彩是语义」，一套 Token 贯穿始终，先守秩序后言破格。v1.3.0 在三层内核之上新增 L0 审美立意层：以审美判断、美感机制、审美范畴（优美/崇高/悲剧/喜剧/意境等）、意境营造与三赛道审视，让方案不止于「整洁好看」，而具备可论证的审美立意、情感共鸣与文化厚度。应用场景：Web 应用、桌面客户端、移动端、落地页与仪表盘的界面产出及评审，涵盖原型、高保真设计稿、切图、HTML/CSS 代码实现、设计系统与组件库、UI 走查、无障碍对比度与触摸目标检查；亦用于为方案补充审美论证、境界定位与创作说明。触发词：evan-design、界面设计、视觉规范、设计系统、UI 走查、做个界面、设计页面、按 WorkBuddy 风格、配色、字体阶梯、留白、黄金分割、日式美学、东方审美意识、美学、审美、意境、崇高、优美、美感、设计立意、美学创作。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 knowledge/dist 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
-agent_created: true
-artSolution: "ember-art-solution@1.2.0"
-slug: "evan-design"
-displayName: "Evan Design · 视觉与界面规范（美学总纲版）"
+description_zh: "WorkBuddy 视觉与界面的唯一数值权威：一套 Token 贯穿界面、组件库、落地页与 UI 走查。"
+description_en: "The single numeric authority for WorkBuddy visual and UI design: one token set for interfaces, component libraries, landing pages and UI review."
+examples_zh:
+- "/evan-design 按 WorkBuddy 风格设计一个数据仪表盘"
+- "/evan-design 为这个落地页做 UI 走查，检查对比度与触摸目标"
+- "/evan-design 建一套中性色设计系统 Token"
+examples_en:
+- "/evan-design Design a data dashboard in WorkBuddy style"
+- "/evan-design Run a UI review of this landing page for contrast and touch targets"
+- "/evan-design Build a neutral design-system token set"
+version: "2.2.0"
+author: "evanescent"
 ---
 
 # evan-design · WorkBuddy 视觉与界面设计规范

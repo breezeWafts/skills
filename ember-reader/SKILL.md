@@ -1,10 +1,20 @@
 ---
 name: ember-reader
-version: "1.4.0"
+display_name: "超级读者 · Ember Reader"
+display_name_en: "Ember Reader · Progressive Book Understanding"
 description: "超级读者（Ember Reader）· 书籍渐进式理解与知识提炼器。当用户以 /ember-reader 调用、提到超级读者，或给出书籍名称、书籍链接、本地书籍文件（PDF/EPUB/TXT/DOCX/MD）并要求读书、拆书、提炼、做读书笔记时使用。自动联网检索并获取书籍内容，按语法-文法-语义三层把全书拆为主干命题、修饰限定（定状补）知识点、示例与故事类比内容，再以四级渐进式交互逐层展开：先看只有主干的干货（作者想传达什么），看不懂再加修饰成分分知识点，仍不懂再展示示例/故事/类比，最后联网检索同类书籍与同类核心内容做多维对照；随后给出个性化学习与复习方案，经用户明确授权后导出思维导图、把书籍转成精简知识库。方法论融合思考能力、阅读（四层阅读、核梳读书法、三栏式笔记）、整体性学习、精力效率与拆书五套思维导图。内置 IT／数据分析／美学艺术／摄影／影视五领域本地知识库，命中领域时作为概念锚点与规则校准的辅助参照以帮助解构理解，参照内容一律标注来源、不与书中原意混写。"
-agent_created: true
-slug: "ember-reader"
-displayName: "超级读者 · Ember Reader"
+description_zh: "把一本书拆成主干命题、修饰知识点、例证三层，按四级渐进讲解，再给学习复习方案与精简知识库。"
+description_en: "Splits a book into core propositions, qualifiers and examples, teaches it in four progressive levels, then delivers a study plan and condensed knowledge base."
+examples_zh:
+- "/ember-reader 读《思考，快与慢》，先给我主干干货"
+- "/ember-reader 拆解这本 EPUB 并把书转成精简知识库"
+- "/ember-reader 对《人类简史》和《枪炮、病菌与钢铁》做主题对照"
+examples_en:
+- "/ember-reader Read 'Thinking, Fast and Slow' and start with the core propositions"
+- "/ember-reader Break down this EPUB and export a condensed knowledge base"
+- "/ember-reader Compare 'Sapiens' with 'Guns, Germs, and Steel' by theme"
+version: "1.4.0"
+author: "evanescent"
 ---
 
 # 超级读者 · Ember Reader

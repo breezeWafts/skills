@@ -1,12 +1,20 @@
 ---
 name: ember-photography-posing
-version: "2.2.0"
-author: evanescent
+display_name: "Ember Photography Posing · 拍照方案（美学总纲版）"
+display_name_en: "Ember Photography Posing · Photo Shoot Planner (Aesthetics Edition)"
 description: "拍照摄影方案生成器。根据拍摄环境/场景与要表达的情绪，先定位审美形态（优美/崇高/悲剧/喜剧/荒诞/意境），反推并生成一套可直接执行的拍照方案：摆姿（体态/手势/站坐蹲躺/互动姿势）、表情眼神、构图（景别/机位/画幅/三分法黄金分割）、布光（自然光黄金时刻/窗光/逆光，人造光三点布光/伦勃朗光/蝴蝶光/分割光，光质光位光比）、配色道具与场景；以美学理论深化创作（养眼-养心-养神三层递进、意境生成、象征隐喻、格式塔同构、审美距离），叠加东方意境美学与审美哲学双重校验，让方案更丰富、更具审美、更专业。支持单张精拍与套图系列方案（含情绪曲线与景别节奏），并对拍摄对象给出引导话术。知识库未覆盖处按人像摄影专业惯例补全并标注。触发词：拍照方案、摄影方案、人像摄影、写真方案、摆姿、姿势、拍照姿势、人像摆姿、表情管理、构图、布光、光影方案、套图、系列写真、单张精拍、拍照姿势指导、怎么拍、拍照设计、美学、审美、意境、posing、photo pose、拍摄方案。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 knowledge/dist 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
-agent_created: true
-artSolution: "ember-art-solution@1.2.0"
-slug: "ember-photography-posing"
-displayName: "Ember Photography Posing · 拍照方案（美学总纲版）"
+description_zh: "由场景与情绪反推审美形态，产出摆姿、表情、构图、布光、配色、道具俱全的拍照方案，支持单张与套图。"
+description_en: "Derives an aesthetic mode from scene and emotion, then specifies posing, expression, composition, lighting, palette and props for single shots or series."
+examples_zh:
+- "/ember-photography-posing 阴天老街拍一组单人写真，要孤独感"
+- "/ember-photography-posing 室内窗光拍静物，侘寂氛围"
+- "/ember-photography-posing 海边日落情侣套图，含情绪曲线与景别节奏"
+examples_en:
+- "/ember-photography-posing Plan a solo portrait series on an overcast old street, conveying loneliness"
+- "/ember-photography-posing Shoot still life in window light with a wabi-sabi mood"
+- "/ember-photography-posing Plan a couple's seaside sunset series with an emotional curve and shot-size rhythm"
+version: "2.2.0"
+author: "evanescent"
 ---
 
 # ember-photography-posing · 拍照摄影方案生成器

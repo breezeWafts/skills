@@ -1,0 +1,12 @@
+{
+  "slug": "ember-aesthetic",
+  "name": "鉴色定韵-全维度审美评估大师",
+  "version": "1.0.0",
+  "installedAt": 1795910400000,
+  "source": "skillhub",
+  "namespace": "indiv-ember",
+  "canonicalName": "@indiv-ember/ember-aesthetic",
+  "labels": {
+    "requires_api_key": "false"
+  }
+}

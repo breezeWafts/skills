@@ -1,11 +1,20 @@
 ---
 name: ember-art-solution
-version: 1.2.0
-author: evanescent
+display_name: "Ember Art Solution · 美学主导全场景方案总控"
+display_name_en: "Ember Art Solution · Aesthetics-Led Solution Director"
 description: "美学主导的全场景内容生成方案总控 skill（/ember-art-solution）。用户只需说一句「给我一份【风格/氛围/感觉】的【产品】方案」，即可交付富含高级审美的成品方案。以《美学分类组织架构总表》为主架构，先把自然语言归一化为「美学定位卡」（东方/西方/阿拉伯-伊斯兰三大体系 → 三级流派 → 审美形态 → 传统色板 → 形式手法），再按产品类型路由到对应领域知识库执行。覆盖 14 类交付：文章/散文、小说/故事、文案与品牌叙事、长视频分镜、短视频分镜（30 秒）、单张照片拍摄方案、组照/系列写真、海报、封面/装帧、互联网产品 UI/网站/落地页/仪表盘、室内设计、园林设计、造景陈设、声景与听觉方案；凡通过视觉或听觉承载的内容均可注入美学表达。已完整融合 ember-writer（内容创作）、ember-storyboard-build（视频分镜）、ember-photography-posing（摄影方案）、evan-design（东方美学界面规范）四个 skill 的全部功能，并以本 skill 为主总控；四者亦各自回融本总纲。内置三套传统色库（中国 526 色 / 日式 250 色 / 伊斯兰 30 色）、画面审美六法与留白三法、八大审美意识、审美创作方法论与三重质量门禁。缺信息一律按规则推断补全，不打断追问。触发词：ember-art-solution、美学方案、审美方案、高级感、根据内容制定风格、XX风格/氛围/感觉的XX方案、文章、小说、文案、分镜、分镜脚本、短视频脚本、拍照方案、摄影方案、套图、海报方案、封面设计、装帧、UI、界面设计、网站设计、落地页、室内设计、园林设计、造景、陈设、声景、配乐、东方美学、宋式、侘寂、明清、哥特、印象派、构成主义、伊斯兰美学、意境、留白、气韵、美学、审美。；已融合 knowledge/dist 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
-agent_created: true
-slug: "ember-art-solution"
-displayName: "Ember Art Solution · 美学主导全场景方案总控"
+description_zh: "把一句「风格/氛围/感觉」归一化为美学定位卡，再按 14 类内容产品输出可直接执行的方案。"
+description_en: "Normalizes one sentence of style or mood into an aesthetic positioning card, then delivers executable plans for 14 content products."
+examples_zh:
+- "/ember-art-solution 给我生成一份 30 秒短视频分镜，故事是暴雨后的老茶馆，要东方美学意境"
+- "/ember-art-solution 给我一套摄影作品展示网站，风格根据作品内容制定"
+- "/ember-art-solution 要一张「雨后空山」感觉的专辑封面方案"
+examples_en:
+- "/ember-art-solution Give me a 30-second vertical storyboard for a teahouse after a rainstorm, Eastern aesthetic"
+- "/ember-art-solution Build a photo portfolio website whose style is derived from the works"
+- "/ember-art-solution Design an album cover with the feeling of 'empty mountains after rain'"
+version: "1.2.0"
+author: "evanescent"
 ---
 
 # ember-art-solution · 美学主导的全场景方案总控
