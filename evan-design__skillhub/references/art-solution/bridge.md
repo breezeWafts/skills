@@ -61,7 +61,7 @@
 | `core-02-delivery-matrix.md` | 新增：J 类规格、P1–P8、组合交付（J＋H＋I 品牌视觉一揽子） |
 | `core-03-color-system.md` | 强化 `design-system.md` 4.1 传统色取色参考：三套色库字段口径、真实色名 HEX、名实一致 |
 | `core-04-visual-form.md` | 新增：画面审美六法与留白三法，为四、速查表补形式语法依据 |
-| `core-05-theory-index.md` | 新增：`应用-it设计/` 6 册资料索引（含《用户体验的要素》五层模型） |
+| `core-05-theory-index.md` | 新增：UI 设计 6 册资料索引（含《用户体验的要素》五层模型） |
 | `core-06-aesthetic-forms.md` | 与 `aesthetic-creation.md` 三、审美范畴库互补，补跨媒介与全案节奏 |
 | `core-07-creative-method.md` | 与 `aesthetic-creation.md` 同源，可互相印证；本 skill 的 L0 六步法继续优先 |
 | `core-08-eight-aesthetics.md` | 跨媒介扩展版；**界面量化仍以本 skill `eight-aesthetics.md` 为准** |

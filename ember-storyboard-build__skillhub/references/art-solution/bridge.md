@@ -49,7 +49,7 @@
 | `core-02-delivery-matrix.md` | 新增：D/E 规格、爆款爽点公式定位、P1–P8、与其他 13 类组合交付 |
 | `core-03-color-system.md` | 强化 `shooting-kit.md` §色彩：三套传统色库、60-30-10、跨镜头色值连贯、名实一致 |
 | `core-04-visual-form.md` | 新增：画面审美六法、留白三法在镜头/时间里的转译（时间气口） |
-| `core-05-theory-index.md` | 新增：理论与应用资料总目（`应用-电影视频/` 全量 txt 的索引） |
+| `core-05-theory-index.md` | 新增：理论与应用资料总目（`domain-video/` 全量 txt 的索引） |
 | `core-06-aesthetic-forms.md` | 统一并扩展 `aesthetic-forms.md`，增加跨媒介与全案节奏 |
 | `core-07-creative-method.md` | 与 `aesthetic-creative.md` 互补：三层递进作情绪曲线骨架、意境四步、象征回环 |
 | `core-08-eight-aesthetics.md` | 扩展 `aesthetics-evan-design.md`：八意识在镜头/剪辑/声音中的落点 |

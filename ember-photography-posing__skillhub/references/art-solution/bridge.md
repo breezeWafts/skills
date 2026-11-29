@@ -50,8 +50,8 @@
 | `core-01-style-router.md` | 新增：风格/氛围/感觉词库与缺省推断，支持「一句话出拍照方案」 |
 | `core-02-delivery-matrix.md` | 新增：F/G 规格、P1–P8、组合交付（如 F＋H＋J） |
 | `core-03-color-system.md` | 强化 `scene-styling.md` 配色：三套传统色库、真实色名 HEX、60-30-10、名实一致、高饱和 ≤10% |
-| `core-04-visual-form.md` | 新增：画面审美六法与留白三法（源自 `理论/画面审美/`），及《应用-摄影参考/05构图步骤》现场三步 |
-| `core-05-theory-index.md` | 新增：`应用-摄影参考/` 与理论书总目索引 |
+| `core-04-visual-form.md` | 新增：画面审美六法与留白三法（源自 画面审美讲义），及《domain-photo/05构图步骤》现场三步 |
+| `core-05-theory-index.md` | 新增：`domain-photo/` 与理论书总目索引 |
 | `core-06-aesthetic-forms.md` | 统一并扩展 `aesthetic-forms.md` 的形态定义与同向性校验 |
 | `core-07-creative-method.md` | 与 `aesthetic-creative.md` 互补：三层递进、意境四步、象征回环 |
 | `core-08-eight-aesthetics.md` | 扩展 `aesthetics-evan-design.md`：八意识在整套照片中的落点 |

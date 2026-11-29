@@ -2,7 +2,7 @@
 
 > 依据：`evan-design`（WorkBuddy 视觉与界面设计规范）L0 审美立意层 → L1 八意识 → L2 比例秩序 → L3 感知 Token。
 > 产物：`ember-art-solution-icon-v2.svg`（矢量）、`ember-art-solution-icon-v2.png`（512×512，透明四角）、`preview-128.png`（128×128 可辨识度校验）。
-> 状态：**候选版本**。已写入本 skill 源目录 `assets/icons/`，尚未替换根目录 `_icon.png`，也未重打 `dist/` 内的安装包。
+> 状态：**候选版本**。已写入本 skill 源目录 `assets/icons/`，尚未替换根目录 `_icon.png`，也未更新上传包。
 
 ---
 
@@ -113,8 +113,8 @@
 ## 七、复现
 
 ```bash
-python build/_icon_v2/gen.py         # 生成 SVG + 渲染用 HTML
-python build/_icon_v2/render_pil.py  # 生成 512 PNG（4x 超采样）+ 128 预览
+python gen.py         # 生成 SVG + 渲染用 HTML
+python render_pil.py  # 生成 512 PNG（4x 超采样）+ 128 预览
 ```
 
 PIL 直绘而非浏览器截图：图形全由圆弧构成，超采样可精确控制圆头端点、alpha 预混与圆角遮罩，避免浏览器渲染的裁切与噪点溢出。

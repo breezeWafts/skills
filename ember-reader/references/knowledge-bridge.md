@@ -80,7 +80,7 @@ python scripts/knowledge.py domains                    # 五个领域与路由�
 python scripts/knowledge.py sections --domain it        # 浏览某库章节树（含行号）
 python scripts/knowledge.py query "等保 上线检查" --domain it --top 5 --max-chars 6000
 python scripts/knowledge.py query "构图 光比" --json    # 结构化结果，便于程序解析
-python scripts/knowledge.py sync --from "E:/skills/material/knowledge/dist"
+python scripts/knowledge.py sync --from "E:/skills/material/references/knowledge"
 ```
 
 - `query` 返回**带出处的最小片段**：文件 · 章节路径 · 行号区间 · 相关度；默认做同义扩展（`--no-expand` 可关闭）。

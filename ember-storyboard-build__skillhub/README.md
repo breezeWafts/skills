@@ -32,11 +32,11 @@ ember-storyboard-build__skillhub/
 
 - **运行时依赖：无。** 纯知识型 skill，不调用 MCP、API 或网络，无需 API Key。
 - 安装：将本目录整体放入 Agent 平台的 skills 目录即可。
-- SkillHub 平台上传请使用工作区 `dist/` 下带版本号的 zip 包，而非本仓库源码目录。
+- WorkBuddy 开放平台上传请直接使用本目录打成的 zip 包。
 
 ## 版本同步
 
-本目录由仓库根 `tools/sync_skills.py` 从工作区 `build/ember-storyboard-build__skillhub/` 镜像同步。每次 skill 升版后，覆盖本目录并刷新本文件的版本号；原有工作流、模板、色值与数值规范保持不变。
+本目录即发布形态。版本变更见 [CHANGELOG.md](./CHANGELOG.md)，升版后重新打包上传即可。
 
 ---
 

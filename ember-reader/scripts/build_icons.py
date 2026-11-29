@@ -39,14 +39,12 @@ TOKEN_KEYS = ("bg", "edge", "ink", "cut", "card")
 # stroke and card values remain token-driven and can be overridden by the host.
 TILE_RADIUS = 20
 
-
 def token_style(palette):
     pairs = ["--icon-%s:%s" % (k, palette[k]) for k in TOKEN_KEYS]
     pairs.append("--accent-ha:%s" % palette["ha"])
     pairs.append("--icon-stroke:1.5")
     pairs.append("--icon-radius:%dpx" % TILE_RADIUS)
     return ";".join(pairs) + ";"
-
 
 def head(w, h, size, palette, title, desc):
     return (
@@ -56,7 +54,6 @@ def head(w, h, size, palette, title, desc):
         '  <title id="ember-title">%s</title>\n'
         '  <desc id="ember-desc">%s</desc>\n'
     ) % (w, h, size, size, token_style(palette), title, desc)
-
 
 CONTAINER = (
     '  <rect x="1" y="1" width="62" height="62" rx="%d" '
@@ -73,7 +70,6 @@ LINE_OPEN = (
     '  <g fill="none" stroke="var(--icon-ink)" stroke-width="var(--icon-stroke)" '
     'stroke-linecap="round" stroke-linejoin="round">\n'
 )
-
 
 def main_graph():
     """The single subject: a closed book, with the knowledge tree cut out of it."""
@@ -96,7 +92,6 @@ def main_graph():
         '  <!-- one controlled break: the only warm dot in the whole system -->\n'
         '  <circle cx="46.5" cy="17" r="2.2" fill="var(--accent-ha)"/>\n'
     )
-
 
 # Companion glyphs: same tile, same spine, same stroke; shape alone carries meaning.
 GLYPHS = {
@@ -183,14 +178,12 @@ CAPTIONS = {
     "export": ("export", "a knowledge box with an outward arrow"),
 }
 
-
 def write(path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
     minidom.parseString(text.encode("utf-8"))
     assert "<text" not in text, "visible text found in %s" % path.name
     print("  ok  %-22s %5d bytes" % (str(path.relative_to(ROOT)), len(text.encode("utf-8"))))
-
 
 def build():
     light = PALETTES["light"]
@@ -239,7 +232,6 @@ def build():
         + '  </g>\n</svg>\n'
     )
     write(ASSETS / "icon-card.svg", card)
-
 
 if __name__ == "__main__":
     build()

@@ -2,7 +2,7 @@
 name: ember-art-solution
 display_name: "Ember Art Solution · 美学主导全场景方案总控"
 display_name_en: "Ember Art Solution · Aesthetics-Led Solution Director"
-description: "美学主导的全场景内容生成方案总控 skill（/ember-art-solution）。用户只需说一句「给我一份【风格/氛围/感觉】的【产品】方案」，即可交付富含高级审美的成品方案。以《美学分类组织架构总表》为主架构，先把自然语言归一化为「美学定位卡」（东方/西方/阿拉伯-伊斯兰三大体系 → 三级流派 → 审美形态 → 传统色板 → 形式手法），再按产品类型路由到对应领域知识库执行。覆盖 14 类交付：文章/散文、小说/故事、文案与品牌叙事、长视频分镜、短视频分镜（30 秒）、单张照片拍摄方案、组照/系列写真、海报、封面/装帧、互联网产品 UI/网站/落地页/仪表盘、室内设计、园林设计、造景陈设、声景与听觉方案；凡通过视觉或听觉承载的内容均可注入美学表达。已完整融合 ember-writer（内容创作）、ember-storyboard-build（视频分镜）、ember-photography-posing（摄影方案）、evan-design（东方美学界面规范）四个 skill 的全部功能，并以本 skill 为主总控；四者亦各自回融本总纲。内置三套传统色库（中国 526 色 / 日式 250 色 / 伊斯兰 30 色）、画面审美六法与留白三法、八大审美意识、审美创作方法论与三重质量门禁。缺信息一律按规则推断补全，不打断追问。触发词：ember-art-solution、美学方案、审美方案、高级感、根据内容制定风格、XX风格/氛围/感觉的XX方案、文章、小说、文案、分镜、分镜脚本、短视频脚本、拍照方案、摄影方案、套图、海报方案、封面设计、装帧、UI、界面设计、网站设计、落地页、室内设计、园林设计、造景、陈设、声景、配乐、东方美学、宋式、侘寂、明清、哥特、印象派、构成主义、伊斯兰美学、意境、留白、气韵、美学、审美。；已融合 knowledge/dist 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
+description: "美学主导的全场景内容生成方案总控 skill（/ember-art-solution）。用户只需说一句「给我一份【风格/氛围/感觉】的【产品】方案」，即可交付富含高级审美的成品方案。以《美学分类组织架构总表》为主架构，先把自然语言归一化为「美学定位卡」（东方/西方/阿拉伯-伊斯兰三大体系 → 三级流派 → 审美形态 → 传统色板 → 形式手法），再按产品类型路由到对应领域知识库执行。覆盖 14 类交付：文章/散文、小说/故事、文案与品牌叙事、长视频分镜、短视频分镜（30 秒）、单张照片拍摄方案、组照/系列写真、海报、封面/装帧、互联网产品 UI/网站/落地页/仪表盘、室内设计、园林设计、造景陈设、声景与听觉方案；凡通过视觉或听觉承载的内容均可注入美学表达。已完整融合 ember-writer（内容创作）、ember-storyboard-build（视频分镜）、ember-photography-posing（摄影方案）、evan-design（东方美学界面规范）四个 skill 的全部功能，并以本 skill 为主总控；四者亦各自回融本总纲。内置三套传统色库（中国 526 色 / 日式 250 色 / 伊斯兰 30 色）、画面审美六法与留白三法、八大审美意识、审美创作方法论与三重质量门禁。缺信息一律按规则推断补全，不打断追问。触发词：ember-art-solution、美学方案、审美方案、高级感、根据内容制定风格、XX风格/氛围/感觉的XX方案、文章、小说、文案、分镜、分镜脚本、短视频脚本、拍照方案、摄影方案、套图、海报方案、封面设计、装帧、UI、界面设计、网站设计、落地页、室内设计、园林设计、造景、陈设、声景、配乐、东方美学、宋式、侘寂、明清、哥特、印象派、构成主义、伊斯兰美学、意境、留白、气韵、美学、审美。；已融合 `references/knowledge/` 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
 description_zh: "把一句「风格/氛围/感觉」归一化为美学定位卡，再按 14 类内容产品输出可直接执行的方案。"
 description_en: "Normalizes one sentence of style or mood into an aesthetic positioning card, then delivers executable plans for 14 content products."
 examples_zh:
@@ -42,7 +42,7 @@ author: "evanescent"
 
 ### 1.1 主架构
 
-本 skill 以工作区《美学分类组织架构总表.xlsx》为**最高决策依据**（完整转写见 `references/core-00-architecture.md`）：
+本 skill 以《美学分类组织架构总表》为**最高决策依据**（完整转写见 `references/core-00-architecture.md`）：
 
 ```
 一级 地域文化圈（东方 / 西方 / 阿拉伯-伊斯兰）
@@ -62,7 +62,7 @@ author: "evanescent"
 | **L0 总控与路由** | 解析一句话 → 定位卡 → 选交付规格 → 调度领域库 → 质量门禁 | `SKILL.md` + `core-01` + `core-02` |
 | **L1 美学主架构** | 体系/流派/底层逻辑、色彩体系、形式语法、理论索引 | `core-00` `core-03` `core-04` `core-05` |
 | **L2 创作与气质** | 六大审美形态、创作方法论、八意识、情绪全感官映射 | `core-06` `core-07` `core-08` `core-09` |
-| **L3 领域执行** | 四套完整领域知识库（写作/分镜/摄影/UI）＋三类扩展场景 | `domain/*` `scene-11` `scene-12` `scene-13` |
+| **L3 领域执行** | 四套完整领域知识库（写作/分镜/摄影/UI）＋三类扩展场景 | `domain-*` `scene-11` `scene-12` `scene-13` |
 | **L4 质量与交付** | 三重校验、模板、成品 | `core-10` `assets/*` |
 | **K 知识库层（横切 L1–L4）** | 通用创作规则、领域硬参数、各媒介检查清单 | `references/knowledge/` |
 
@@ -70,10 +70,10 @@ author: "evanescent"
 
 | 子 skill | 本 skill 中的落点 | 关系 |
 |---|---|---|
-| `ember-writer` 内容生成器 | `domain/writing/`（8 份）＋ `assets/writer-template.md` | 功能已全量融入，服务 A/B/C |
-| `ember-storyboard-build` 视频分镜 | `domain/video/`（9 份）＋ `assets/storyboard-template.md` | 功能已全量融入，服务 D/E |
-| `ember-photography-posing` 拍照方案 | `domain/photo/`（11 份）＋ `assets/photo-plan-template.md` | 功能已全量融入，服务 F/G |
-| `evan-design` 东方美学界面规范 | `domain/ui/`（4 份）＋ `assets/tokens.css` | 功能已全量融入，服务 J |
+| `ember-writer` 内容生成器 | `domain-writing/`（8 份）＋ `assets/writer-template.md` | 功能已全量融入，服务 A/B/C |
+| `ember-storyboard-build` 视频分镜 | `domain-video/`（9 份）＋ `assets/storyboard-template.md` | 功能已全量融入，服务 D/E |
+| `ember-photography-posing` 拍照方案 | `domain-photo/`（11 份）＋ `assets/photo-plan-template.md` | 功能已全量融入，服务 F/G |
+| `evan-design` 东方美学界面规范 | `domain-ui/`（4 份）＋ `assets/tokens.css` | 功能已全量融入，服务 J |
 
 - **本 skill 是总控**：统一美学定位、统一色板、统一形式语法、统一质量门禁；四个子 skill 是各自领域的**执行端**，并已回融本总纲（v2.1.0）。
 - 单独用某个子 skill 处理单一领域任务是可以的；**跨领域、组合交付、或用户只给「感觉」不给领域参数时，必须用本 skill**。
@@ -89,7 +89,7 @@ author: "evanescent"
 ## 二、前置条件
 
 **无外部依赖。** 纯知识型 skill，不调用 MCP、API、网络。全部知识内置于 `references/` 与 `assets/`。
-- 理论原典共 22 册：工作区 `理论/` 已转换为 **21 册全文 TXT**，《美的历程》以课程整理材料与联网资料间接覆盖；原 PDF／全文 TXT 与三套色表原件**不随包分发**。合并去重后的精炼结论见 `core-05-theory-digest.md`，书目与回溯路径见 `core-05-theory-index.md`。
+- 理论原典共 22 册：已有 **21 册全文 TXT**，《美的历程》以课程整理材料与联网资料间接覆盖；原 PDF／全文 TXT 与三套色表原件**不随包分发**。合并去重后的精炼结论见 `core-05-theory-digest.md`，书目与回溯路径见 `core-05-theory-index.md`。
 - 若用户要求引用原书具体页码，须说明「需回原书核对」，不得编造页码。
 
 ---
@@ -127,11 +127,11 @@ author: "evanescent"
 
 | ID | 必读 |
 |---|---|
-| A/B/C | `domain/writing/`：writing-map / genre-playbook / inspiration-guide（低输入）/ aesthetics-rhetoric / revision-checklist / aesthetics-checklist / output-templates |
-| D/E | `domain/video/`：emotion-map / aesthetic-forms / shooting-kit / cinematic-language / performance / aesthetic-creative / aesthetic-checklist / output-template |
-| F/G | `domain/photo/`：emotion-map / aesthetic-forms / pose-library / expression-guide / composition-guide / lighting-guide / scene-styling / aesthetic-creative / aesthetic-checklist / output-template |
+| A/B/C | `domain-writing/`：writing-map / genre-playbook / inspiration-guide（低输入）/ aesthetics-rhetoric / revision-checklist / aesthetics-checklist / output-templates |
+| D/E | `domain-video/`：emotion-map / aesthetic-forms / shooting-kit / cinematic-language / performance / aesthetic-creative / aesthetic-checklist / output-template |
+| F/G | `domain-photo/`：emotion-map / aesthetic-forms / pose-library / expression-guide / composition-guide / lighting-guide / scene-styling / aesthetic-creative / aesthetic-checklist / output-template |
 | H/I | `core-02` §4 ＋ `scene-13-graphic.md` ＋ `core-03` ＋ `core-04` |
-| J | `domain/ui/`：design-system / eight-aesthetics / aesthetic-creation / examples ＋ `assets/tokens.css` |
+| J | `domain-ui/`：design-system / eight-aesthetics / aesthetic-creation / examples ＋ `assets/tokens.css` |
 | K/L/M | `scene-11-space.md` ＋ `core-04` |
 | N | `scene-12-audio.md` ＋ `core-09` §4 |
 
@@ -172,13 +172,13 @@ author: "evanescent"
 
 | 用户说的话 | 处理 |
 |---|---|
-| 「给我一份 30 秒分镜，故事是…，要东方美学意境」 | P1→E 类；P2 默认东方·宋 × 意境；P4 读 `domain/video/`；结尾留 0.5–1.5 s 气口 |
-| 「做一套摄影作品展示网站，风格根据作品内容制定」 | P1→J 类；P2 执行 §5 缺省推断＋**中性容器原则**；P4 读 `domain/ui/`；对比度与 Token 硬指标全过 |
+| 「给我一份 30 秒分镜，故事是…，要东方美学意境」 | P1→E 类；P2 默认东方·宋 × 意境；P4 读 `domain-video/`；结尾留 0.5–1.5 s 气口 |
+| 「做一套摄影作品展示网站，风格根据作品内容制定」 | P1→J 类；P2 执行 §5 缺省推断＋**中性容器原则**；P4 读 `domain-ui/`；对比度与 Token 硬指标全过 |
 | 「要 XX 风格 / XX 氛围 / XX 感觉的 XX 方案」 | 标准全流程 P1–P8 |
 | 「让这个方案更高级 / 更有审美 / 讲得出道理」 | 重点重跑 P2、P5、P7；补创作手法与可论证理由链 |
 | 「改成侘寂 / 宋式 / 明清 / 哥特 / 伊斯兰」 | 只重跑 P2 起，保留内容素材与产品类型；色板与底层逻辑整体替换 |
 | 「同时要网站＋海报＋封面」 | 组合交付 H＋I＋J，同一张定位卡派生三套规格，色板与字体完全一致 |
-| 「写一篇让人静下来的文章」 | P1→A 类；P2 东方·宋 × 意境；P4 读 `domain/writing/`；P5 意境四法 |
+| 「写一篇让人静下来的文章」 | P1→A 类；P2 东方·宋 × 意境；P4 读 `domain-writing/`；P5 意境四法 |
 | 「给这个空间做声音」 | P1→N（或 K＋N）；P4 读 `scene-12`；至少 1 处刻意静默 |
 | 「只要配色 / 只要构图建议」 | 执行 P2 + P6 对应部分后局部输出，仍需附定位卡摘要 |
 
@@ -233,12 +233,12 @@ author: "evanescent"
 
 > 三库为规则／参数／检查清单型文本，包内自包含；**按章节读取，禁止全文载入**。
 
-### references/domain/ · 四套完整领域库（自四个 skill 全量融入）
+### references/domain-{writing,video,photo,ui} · 四套完整领域库（自四个 skill 全量融入）
 
-- `domain/writing/`（8）— 写作主干、体裁、灵感、审美修辞、修改与审美清单、模板 → A/B/C
-- `domain/video/`（9）— 情绪映射、镜头语言、拍摄套件、表演、审美形态与校验、模板 → D/E
-- `domain/photo/`（11）— 摆姿、表情、构图、布光、场景、情绪、审美形态、校验、模板 → F/G
-- `domain/ui/`（4）— 设计系统、八意识量化、审美立意、可复制示例 → J
+- `domain-writing/`（8）— 写作主干、体裁、灵感、审美修辞、修改与审美清单、模板 → A/B/C
+- `domain-video/`（9）— 情绪映射、镜头语言、拍摄套件、表演、审美形态与校验、模板 → D/E
+- `domain-photo/`（11）— 摆姿、表情、构图、布光、场景、情绪、审美形态、校验、模板 → F/G
+- `domain-ui/`（4）— 设计系统、八意识量化、审美立意、可复制示例 → J
 
 > 领域文档内部互相引用按**同目录内文件名**解析。
 
@@ -262,7 +262,7 @@ author: "evanescent"
 
 ## 七、版本
 
-`1.0.0` · 初版。以《美学分类组织架构总表》为主架构，融合四个既有 skill 的全部功能，覆盖 14 类交付产品；理论/素材/应用场景材料已知识化提炼；园林造景、声景听觉、海报封面三处资料不足部分经互联网检索补全（见 `core-05` §三）。
+`1.0.0` · 初版。以《美学分类组织架构总表》为主架构，融合四个既有 skill 的全部功能，覆盖 14 类交付产品；理论、素材与应用场景材料已知识化提炼；园林造景、声景听觉、海报封面三处资料不足部分经互联网检索补全（见 `core-05` §三）。
 
 ## [1.1.0] 增量 · 2026-11-23
 
@@ -274,7 +274,7 @@ author: "evanescent"
 
 ## [1.2.0] 增量 · 2026-11-23
 
-融合 `E:\skills\material\knowledge\dist` 三份精炼知识库，新增 **K 层（知识库层）**：
+融合 `references/knowledge/` 三份精炼知识库，新增 **K 层（知识库层）**：
 
 - 新增 `references/knowledge/`：`aesthetics-art.md`（美学艺术类 832 行 / 19 章）、`photography.md`（摄影类 698 行 / 10 章）、`film-video.md`（影视类 565 行 / 8 章），以及 `KNOWLEDGE-INTEGRATION.md` 融合总纲（章节路由、相似信息合并对照、冲突裁决、门禁追加）。
 - SKILL.md：能力栈新增横切 K 层；P4 按交付 ID 路由到对应知识库、P6 用第二篇补形式规则、P7 叠加自检 30 条与领域验收项；Resources 新增 K 层清单；description 增补触发词。

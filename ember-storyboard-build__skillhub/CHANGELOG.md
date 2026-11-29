@@ -72,7 +72,7 @@
 
 **升级原因：回融 `ember-art-solution` v1.1.0 的全文核实版理论结论库。**
 
-- 用户已把理论 PDF 全部转换为 **21 册全文 TXT**；总纲据此把上一版「243 页扫描采样 OCR ＋ 联网补全」升级为全文核实，新增 `core-05-theory-digest.md`（22 册 → T1–T9 九族合并去重、可执行转译、误用警示、〔全文〕/〔间接〕/〔整理〕/〔网络〕四级标注）。
+- 理论原典已转为 **21 册全文 TXT**；总纲据此把上一版「243 页扫描采样 OCR ＋ 联网补全」升级为全文核实，新增 `core-05-theory-digest.md`（22 册 → T1–T9 九族合并去重、可执行转译、误用警示、〔全文〕/〔间接〕/〔整理〕/〔网络〕四级标注）。
 - `references/art-solution/` 同步新增 digest 与更新后的 `core-05-theory-index.md`；README 资源表与版本行同步。
 - `SKILL.md`：frontmatter 2.1.0，§0 版本引用、总控版本、`artSolution` 指向 `ember-art-solution@1.1.0`；§0.5 资源表新增 digest 行。
 - 《美的历程》无同名 TXT，以课程整理材料与联网资料〔间接〕覆盖，引用须回原书核对。
@@ -82,7 +82,7 @@
 
 ### 2.2.0 增量（2026-11-23）
 
-融合 `E:\skills\material\knowledge\dist` 三份精炼知识库，新增 **K 层（知识库层）**：
+融合 `references/knowledge/` 三份精炼知识库，新增 **K 层（知识库层）**：
 
 - 新增 `references/knowledge/`：三库全量 + `KNOWLEDGE-INTEGRATION.md` 融合总纲（本 skill 专属的章节路由、相似信息合并对照、冲突裁决表、门禁追加项）。
 - SKILL.md 新增「〇之二、知识库融合」章节：三个接入点、按需读取约束、冲突裁决摘要、门禁追加项；Resources 增补 K 层清单；description 增补触发词；`artSolution` 指向 `ember-art-solution@1.2.0`。

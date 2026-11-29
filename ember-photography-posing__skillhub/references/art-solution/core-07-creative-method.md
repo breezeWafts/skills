@@ -1,6 +1,6 @@
 # 审美创作方法论 · 让方案从「好看」到「有余味」
 
-> 来源：`domain/ui/aesthetic-creation.md`（L0 审美立意层）、`domain/photo/aesthetic-creative.md`、`domain/video/aesthetic-creative.md`、`domain/writing/aesthetics-creative.md` 的统一版。
+> 来源：`domain-ui/aesthetic-creation.md`（L0 审美立意层）、`domain-photo/aesthetic-creative.md`、`domain-video/aesthetic-creative.md`、`domain-writing/aesthetics-creative.md` 的统一版。
 > **地位**：主流程 **P5 创作深化** 的唯一依据。它把美学理论转成可执行的创作动作，而不是把术语写进交付物。
 
 ---

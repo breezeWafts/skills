@@ -54,7 +54,6 @@ PAPER = (250, 248, 243, 255)      # #FAF8F3, warm-white tile
 INDIGO = (82, 104, 131)           # #526883
 VERMILION = (181, 72, 58)         # #B5483A
 
-
 def find_browser():
     for name in ("msedge", "chrome", "chromium", "google-chrome"):
         found = shutil.which(name)
@@ -65,7 +64,6 @@ def find_browser():
             return path
     raise SystemExit("No Chromium-family browser found. Install Edge/Chrome "
                      "or pass --browser <path>.")
-
 
 def targets():
     """(output basename, svg path, edge size in px)."""
@@ -81,7 +79,6 @@ def targets():
             items.append(("%s-%d" % (key, size), ASSETS / "icons" / (key + ".svg"), size))
     return items
 
-
 def svg_at_size(path, size, seq):
     text = path.read_text(encoding="utf-8")
     # <title>/<desc> are accessibility names, not visible text. Drop them so
@@ -94,7 +91,6 @@ def svg_at_size(path, size, seq):
     if n != 1:
         raise SystemExit("width/height attributes not found in %s" % path.name)
     return text
-
 
 def layout(items, gap=24, max_width=1600):
     """Absolute-position every icon so one screenshot yields all sizes."""
@@ -118,7 +114,6 @@ def layout(items, gap=24, max_width=1600):
         y += height + gap
     return cells, width, y + gap
 
-
 def paginate(cells, max_height=900, gap=24):
     """Split the sheet into short pages.
 
@@ -138,7 +133,6 @@ def paginate(cells, max_height=900, gap=24):
     if current:
         blocks.append((current, bottom - base + gap, base))
     return blocks
-
 
 def render_sheet(cells, width, height, workdir, browser, tag="0"):
     parts = [
@@ -168,10 +162,8 @@ def render_sheet(cells, width, height, workdir, browser, tag="0"):
         raise SystemExit("headless browser failed (exit %d)" % proc.returncode)
     return Image.open(shot).convert("RGBA")
 
-
 def near(pixel, colour, tol=12):
     return all(abs(pixel[i] - colour[i]) <= tol for i in range(3)) and pixel[3] > 200
-
 
 COLOUR_CHECKS = {
     "ember-reader-512": ((INDIGO, "indigo book"), (VERMILION, "vermilion dot")),
@@ -180,7 +172,6 @@ COLOUR_CHECKS = {
     "ember-reader-mono-512": (((28, 28, 28), "ink book"),),
     "ember-reader-card-512": ((INDIGO, "indigo book"), (VERMILION, "vermilion dot")),
 }
-
 
 def verify(path, size, name):
     im = Image.open(path)
@@ -202,18 +193,15 @@ def verify(path, size, name):
                              % (label, path.name))
     return round(100.0 * opaque / (size * size), 1)
 
-
 def make_opaque(sheet_png, out):
     im = Image.open(sheet_png).convert("RGBA")
     bg = Image.new("RGBA", im.size, PAPER)
     bg.alpha_composite(im)
     bg.convert("RGB").save(out, optimize=True)
 
-
 def make_favicon(master_512, out):
     Image.open(master_512).save(out, format="ICO",
                                 sizes=[(16, 16), (32, 32), (48, 48)])
-
 
 def make_preview(outdir):
     """Dark contact sheet: 4 master variants on top, 6 companions below. Zero text."""
@@ -233,7 +221,6 @@ def make_preview(outdir):
                 (size, size), Image.LANCZOS)
             canvas.alpha_composite(im, (left + i * slot + (slot - size) // 2, y))
     canvas.convert("RGB").save(outdir / "preview.png", optimize=True)
-
 
 def main():
     ap = argparse.ArgumentParser()
@@ -281,7 +268,6 @@ def main():
     make_preview(outdir)
     pngs = sorted(outdir.glob("*.png"))
     print("done: %d PNG + favicon.ico + preview.png -> %s" % (len(pngs), outdir))
-
 
 if __name__ == "__main__":
     main()

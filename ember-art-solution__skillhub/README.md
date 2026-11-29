@@ -67,7 +67,10 @@ ember-art-solution__skillhub/
 │   │                                #   / 理论索引与精炼结论 / 形态 / 创作法 / 八意识
 │   │                                #   / 情绪全感官 / 质量门禁
 │   ├── scene-11 / 12 / 13           # 空间 / 声景 / 平面 扩展场景
-│   ├── domain/                      # 四套领域库 32 份（writing / video / photo / ui）
+│   ├── domain-writing/               # 写作领域库 8 份
+│   ├── domain-video/                 # 分镜领域库 9 份
+│   ├── domain-photo/                 # 摄影领域库 11 份
+│   ├── domain-ui/                    # UI 领域库 4 份
 │   └── knowledge/                   # K 层：美学艺术 / 摄影 / 影视 + 融合总纲
 └── assets/
     ├── *-template.md                # 通用 / 写作 / 分镜 / 摄影 交付骨架
@@ -77,7 +80,7 @@ ember-art-solution__skillhub/
 
 ## 知识底座与来源
 
-- **主架构**：工作区《美学分类组织架构总表.xlsx》完整转写于 `references/core-00-architecture.md`。
+- **主架构**：《美学分类组织架构总表》完整转写于 `references/core-00-architecture.md`。
 - **色彩**：三套传统色库真实 HEX（中国 526 色 / 日式 250 色 / 伊斯兰 30 色），取色要求色名可溯源。
 - **理论**：22 册美学原典经全文 TXT 核实后，合并去重为 T1–T9 九个主题族，含可执行转译参数与四级来源标注，见 `references/core-05-theory-digest.md`。
 - **K 层**：三份精炼知识库（美学艺术 / 摄影 / 影视）提供现场硬参数与检查清单；与总纲的相似信息合并与冲突裁决见 `references/knowledge/KNOWLEDGE-INTEGRATION.md`。
@@ -90,10 +93,10 @@ ember-art-solution__skillhub/
 
 | 子 skill | 本包中的落点 |
 |---|---|
-| `ember-writer` | `references/domain/writing/` (8) ＋ `assets/writer-template.md` |
-| `ember-storyboard-build` | `references/domain/video/` (9) ＋ `assets/storyboard-template.md` |
-| `ember-photography-posing` | `references/domain/photo/` (11) ＋ `assets/photo-plan-template.md` |
-| `evan-design` | `references/domain/ui/` (4) ＋ `assets/tokens.css` |
+| `ember-writer` | `references/domain-writing/` (8) ＋ `assets/writer-template.md` |
+| `ember-storyboard-build` | `references/domain-video/` (9) ＋ `assets/storyboard-template.md` |
+| `ember-photography-posing` | `references/domain-photo/` (11) ＋ `assets/photo-plan-template.md` |
+| `evan-design` | `references/domain-ui/` (4) ＋ `assets/tokens.css` |
 
 单一领域任务可直用子 skill；**跨领域、组合交付，或用户只给「感觉」不给领域参数时，应使用本总控**。
 
@@ -108,7 +111,7 @@ ember-art-solution__skillhub/
 
 ## 安装
 
-将本目录整体放入 Agent 平台的 skills 目录即可（无需 API Key、无需网络、无需 MCP）。SkillHub 平台上传请使用工作区 `dist/` 下带版本号的 zip 包，而非本仓库源码目录。
+将本目录整体放入 Agent 平台的 skills 目录即可（无需 API Key、无需网络、无需 MCP）。WorkBuddy 开放平台上传请直接使用本目录打成的 zip 包。
 
 ---
 

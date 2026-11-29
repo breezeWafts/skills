@@ -1,0 +1,12 @@
+{
+  "slug": "ember-history-cycle",
+  "name": "拂尘见律-历史迷雾中的周期探寻助手",
+  "version": "1.1.0",
+  "installedAt": 1795910400000,
+  "source": "skillhub",
+  "namespace": "indiv-ember",
+  "canonicalName": "@indiv-ember/ember-history-cycle",
+  "labels": {
+    "requires_api_key": "false"
+  }
+}

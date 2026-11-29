@@ -13,7 +13,7 @@ Standard library only. UTF-8 in and out.
   python scripts/knowledge.py sections --domain it
   python scripts/knowledge.py query "等保 上线检查" --domain it --top 5 --max-chars 6000
   python scripts/knowledge.py query "构图 光比" --text "摄影构图与布光" --json
-  python scripts/knowledge.py sync --from "E:/skills/material/knowledge/dist"
+  python scripts/knowledge.py sync --from "E:/skills/material/references/knowledge"
 """
 
 import argparse
@@ -104,10 +104,8 @@ SYNONYMS = {
     "配色": ["色彩", "明度"],
 }
 
-
 def read_lines(path):
     return path.read_text(encoding="utf-8").splitlines()
-
 
 def split_sections(lines):
     """Cut a library into sections at ## / ### / #### headings; keep heading path.
@@ -155,10 +153,8 @@ def split_sections(lines):
         sections.append(current)
     return sections
 
-
 def file_digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()[:12]
-
 
 def build_index():
     KDIR.mkdir(parents=True, exist_ok=True)
@@ -187,12 +183,10 @@ def build_index():
           (len(payload["domains"]), count, total, INDEX.relative_to(ROOT)))
     return payload
 
-
 def load_index():
     if not INDEX.exists():
         return build_index()
     return json.loads(INDEX.read_text(encoding="utf-8"))
-
 
 def domain_hits(text):
     scores = {}
@@ -200,10 +194,8 @@ def domain_hits(text):
         scores[domain["id"]] = sum(text.count(k) for k in domain["keywords"])
     return scores
 
-
 def section_text(lines, section):
     return "\n".join(lines[section["start"] - 1:section["end"]]).strip()
-
 
 def query(terms, domain_ids, top, max_chars, as_json, expand=True):
     weighted = [(term, 1.0) for term in terms]
@@ -272,7 +264,6 @@ def query(terms, domain_ids, top, max_chars, as_json, expand=True):
         print(item["text"])
         print()
 
-
 def main():
     parser = argparse.ArgumentParser(description="ember-reader local knowledge base")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -340,7 +331,6 @@ def main():
             copied.append(path.name)
         print("copied: %s" % ", ".join(copied))
         build_index()
-
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")

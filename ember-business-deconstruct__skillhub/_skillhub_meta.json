@@ -1,0 +1,12 @@
+{
+  "slug": "ember-business-deconstruct",
+  "name": "商海探骊-商业产业格局解构大师",
+  "version": "1.1.0",
+  "installedAt": 1795910400000,
+  "source": "skillhub",
+  "namespace": "indiv-ember",
+  "canonicalName": "@indiv-ember/ember-business-deconstruct",
+  "labels": {
+    "requires_api_key": "false"
+  }
+}

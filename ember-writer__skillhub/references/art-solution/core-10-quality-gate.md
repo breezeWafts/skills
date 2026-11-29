@@ -1,7 +1,7 @@
 # 高级审美质量门禁 · 交付前强制校验
 
 > **本地适配说明（v2.0.0）**：本文件是 `ember-art-solution` v1.0.0 总纲在**本 skill 内的本地副本**。
-> 文中提到的领域库文件（写作 / 分镜 / 摄影 / UI 各自的 references）属于**总控包** `ember-art-solution` 的 `references/domain/` 目录，本 skill 包内只保留本领域那一套；使用本 skill 时只取与本领域相关的条目，跨领域或组合交付请转由 `/ember-art-solution` 总控处理。
+> 文中提到的领域库文件（写作 / 分镜 / 摄影 / UI 各自的 references）属于**总控包** `ember-art-solution` 的 `references/domain-*` 目录，本 skill 包内只保留本领域那一套；使用本 skill 时只取与本领域相关的条目，跨领域或组合交付请转由 `/ember-art-solution` 总控处理。
 > 本目录内 `core-00`～`core-10`、`scene-11`～`scene-13` 的相互引用按**同目录**解析，全部有效；bridge.md 给出本领域专属接入口径。
 
 ---
@@ -23,7 +23,7 @@
 | K/L/M 空间 | 动线有收放、不一览无余；有前中后景层次；材质与体系一致；光不均匀、以暗托明；有声景与四时；安全与尺度约束成立 |
 | N 声景 | 至少 1 处刻意静默；声源有远近层次；不是全程铺满；通感映射与体系同向 |
 
-> 领域细节清单见 `domain/*/aesthetic-checklist.md`、aesthetics-checklist.md、revision-checklist.md。
+> 领域细节清单见 `domain-*/aesthetic-checklist.md`、aesthetics-checklist.md、revision-checklist.md。
 
 ---
 

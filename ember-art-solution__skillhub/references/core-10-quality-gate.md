@@ -17,7 +17,7 @@
 | K/L/M 空间 | 动线有收放、不一览无余；有前中后景层次；材质与体系一致；光不均匀、以暗托明；有声景与四时；安全与尺度约束成立 |
 | N 声景 | 至少 1 处刻意静默；声源有远近层次；不是全程铺满；通感映射与体系同向 |
 
-> 领域细节清单见 `domain/*/aesthetic-checklist.md`、`aesthetics-checklist.md`、`revision-checklist.md`。
+> 领域细节清单见 `domain-*/aesthetic-checklist.md`、`aesthetics-checklist.md`、`revision-checklist.md`。
 
 ---
 

@@ -1,0 +1,12 @@
+{
+  "slug": "ember-film-craft",
+  "name": "匠造视界-影视项目创制与落地助手",
+  "version": "1.1.0",
+  "installedAt": 1795910400000,
+  "source": "skillhub",
+  "namespace": "indiv-ember",
+  "canonicalName": "@indiv-ember/ember-film-craft",
+  "labels": {
+    "requires_api_key": "false"
+  }
+}

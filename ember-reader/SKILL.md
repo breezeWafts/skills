@@ -162,7 +162,7 @@ author: "evanescent"
 2. **精简知识库**：一页纸（16 关键词 vs 10 金句）、三栏式笔记合集、按模块拆分的知识条目，Markdown 输出；命中领域且用户授权时可附「知识库参照索引」（文件 · 章节 · 行号），单独成节、不与书籍条目混排。
 3. **可选**：分层内容池 JSON（供后续复用）。
 
-使用 `scripts/export_knowledge.py` 做确定性转换：先把分层内容池整理为 `assets/layers-template.json` 的结构，再运行脚本产出 Markdown 知识库、Mermaid 脑图与 OPML。默认输出到当前工作区，遇同名文件先询问，不静默覆盖。
+使用 `scripts/export_knowledge.py` 做确定性转换：先把分层内容池整理为 `assets/layers-template.json` 的结构，再运行脚本产出 Markdown 知识库、Mermaid 脑图与 OPML。默认输出到当前目录，遇同名文件先询问，不静默覆盖。
 
 ---
 

@@ -1,0 +1,12 @@
+{
+  "slug": "ember-economy-insight",
+  "name": "观澜析济-复杂经济规律洞察助手",
+  "version": "1.1.0",
+  "installedAt": 1795910400000,
+  "source": "skillhub",
+  "namespace": "indiv-ember",
+  "canonicalName": "@indiv-ember/ember-economy-insight",
+  "labels": {
+    "requires_api_key": "false"
+  }
+}
