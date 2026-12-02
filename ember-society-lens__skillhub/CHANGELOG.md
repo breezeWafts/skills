@@ -1,5 +1,9 @@
 # CHANGELOG · ember-society-lens
 
+## [1.1.1] — 2026-11-29
+
+按平台标准命名表统一展示名：中文「观世明理-社会万象深度解析大师」、英文「Ember Society Lens · Deep Social Phenomenon Analysis」；同步 frontmatter、SkillHub 元数据、README 标题与正文首行；功能与知识层不变。
+
 ## 1.0.0 · 2026-11-29
 
 - 首版发布。

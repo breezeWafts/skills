@@ -1,0 +1,39 @@
+{
+  "name": "ember-film-craft",
+  "version": "1.1.1",
+  "description": "从想法到成片的全流程作业包：编剧结构、导演六维、表演三件套、摄影声音参数、剪辑调色、预算与风控，每段交可执行环节卡。",
+  "displayName": {
+    "zh": "匠造视界-影视项目创制助手",
+    "en": "Ember Film Craft · Film Project Production Copilot"
+  },
+  "displayDescription": {
+    "zh": "从想法到成片的全流程作业包：编剧结构、导演六维、表演三件套、摄影声音参数、剪辑调色、预算与风控，每段交可执行环节卡。",
+    "en": "End-to-end production kit from idea to final cut: structure, directing, performance, camera and sound parameters, edit, grade, budget and risk."
+  },
+  "examples": {
+    "zh": [
+      "/ember-film-craft 我要拍一条 60 秒的城市夜跑短片，预算 5000，给完整方案",
+      "/ember-film-craft 把这个真实故事改成 3 分钟微电影，出分场大纲和分镜",
+      "/ember-film-craft 这条宣传片脚本帮我看：镜头设计能不能落地、预算够不够"
+    ],
+    "en": [
+      "/ember-film-craft A 60-second night-running short, budget 5000 — full plan please",
+      "/ember-film-craft Turn this true story into a 3-minute short: scene outline and storyboard",
+      "/ember-film-craft Review this corporate script for feasibility and budget"
+    ]
+  },
+  "categoryId": "06-ContentCreative",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "拍片",
+    "分镜脚本",
+    "剧本",
+    "预算表",
+    "剪辑调色"
+  ]
+}

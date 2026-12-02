@@ -1,6 +1,6 @@
-# ember-history-cycle · 拂尘见律-历史迷雾中的周期探寻助手
+# ember-history-cycle · 拂尘见律-历史探寻助手
 
-> 版本 1.1.0 · 调用方式 `/ember-history-cycle` · Ember History Cycle · Pattern Seeker Through Historical Fog
+> 版本 1.1.1 · 调用方式 `/ember-history-cycle` · Ember History Cycle · Pattern Seeker Through Historical Fog
 
 ## 定位
 

@@ -1,10 +1,27 @@
 # Changelog
 
+## [1.5.2] — 2026-11-29
+
+按平台标准命名表统一展示名：中文「钩玄循序-强大的读书理解工具」、英文「Ember Reader · Powerful Book Comprehension Tool」；同步 frontmatter、SkillHub 元数据、README 标题与正文首行；功能与知识层不变。
+
+## 1.5.1 · 2026-11-29
+
+按 SkillHub 平台规则就地扁平化目录：所有资源层级压至两级（根目录/二级目录/文件），把三级及以上的文件路径改为带前缀的两级文件名并重写包内全部引用；功能、内容、裁决优先级与知识层不变。
+
+## 1.5.0 · 2026-11-29
+
+融合 `20261125p2` 新架构知识库，把内置知识库从五领域扩展到九领域；四级渐进交互协议、L1 主干纯净与「知识库不冒充书中原意」铁律不变。
+
+- 新增四个领域库：`knowledge/人文与思想类.md`（文本六层、九步 SOP、三层标注、佛易敦煌速查、读图五层）、`人与社会类.md`（行为三层链、依恋四型、冲突四阶段、伦理门禁）、`经济与生活类.md`（四问卡与单位经济、思维模型失效条件、养生与谜题边界）、`内容分析类.md`（六类骨架、影视工业八段、组合拳 A/B/C）。
+- `scripts/knowledge.py` 的 `DOMAINS` 追加 `humanities` / `mind` / `life` / `content` 四条路由；重跑 `index` 后 `index.json` 重建为 9 域、540 章节、4961 行。
+- SKILL.md frontmatter `version` → 1.5.0；description、Overview、参考文件表、Step 3.5 与「版本」段同步为九领域，并补充四域附加约束（不诊断不操控、不替代专业意见、术数不操作、不替代 L4 联网）。`references/knowledge-bridge.md` 领域表补四行并标注硬边界；`knowledge/README.md` 补四库入口。
+- `VERSION` → 1.5.0。四域沿用既有 K 卡片格式、3–8 张上限与 6000 字符预算，素材底表只作查表入口，不整库载入。
+
 ## 1.4.0 · 2026-11-23
 
 知识库融合完成后，补齐平台上传用的 PNG 位图图标资产；功能逻辑不变。
 
-- 新增 `assets/png/`：主图标 16 / 32 / 48 / 64 / 128 / 180 / 192 / 256 / 512 px 共 9 档，深色 / 单色 / 卡片三变体 512 px，不透明暖白底 512 px，六枚配套图标各 64 / 256 px，`favicon.ico`（16/32/48）与无文字 `preview.png` 总览，共 27 个文件。
+- 新增 `assets/png__*`：主图标 16 / 32 / 48 / 64 / 128 / 180 / 192 / 256 / 512 px 共 9 档，深色 / 单色 / 卡片三变体 512 px，不透明暖白底 512 px，六枚配套图标各 64 / 256 px，`favicon.ico`（16/32/48）与无文字 `preview.png` 总览，共 27 个文件。
 - 全部 PNG 带真实 RGBA alpha 通道，四角透明；每个尺寸由矢量在目标像素原生栅格化，不做放大缩图。不透明版供不接受透明通道的平台使用；180 / 192 / 512 覆盖 Apple touch icon 与 PWA 常见规格。
 - 新增 `scripts/build_icons_png.py`：无头浏览器渲染 + Pillow 切片，可复现地生成全套 PNG。逐张自检尺寸、alpha 边界（防静默裁切）、不透明占比与关键配色。
 - 实测修正三处栅格化陷阱：① `cairosvg` 缺 libcairo DLL 且不解析 CSS `var()`，改用 Chromium 原生解析；② 无头浏览器可视高度比 `--window-size` 少约 70px，需给窗口高度加余量并分页渲染，否则底部被裁；③ 重复启动浏览器须使用独立 `--user-data-dir`，否则窗口尺寸参数被旧进程吞掉。
@@ -37,8 +54,8 @@
 
 按 `/evan-design` v1.3.0 补充配套图标系统「一干生六相」，功能逻辑不变。
 
-- 新增六枚同风格功能图标：L1 主干 / L2 知识点 / L3 例证 / L4 同类对照 / 学习复习方案 / 授权导出，见 `assets/icons/`。
-- 新增 `assets/icons/sprite.svg`（六枚合并 symbol，便于内联 `<use>`）与 `assets/brand-lockup.svg`（横版组合标，`prefers-color-scheme` 自适应明暗）。
+- 新增六枚同风格功能图标：L1 主干 / L2 知识点 / L3 例证 / L4 同类对照 / 学习复习方案 / 授权导出，见 `assets/icons__*`。
+- 新增 `assets/icons__sprite.svg`（六枚合并 symbol，便于内联 `<use>`）与 `assets/brand-lockup.svg`（横版组合标，`prefers-color-scheme` 自适应明暗）。
 - 新增 `references/icon-system.md`：L0 立意、美感机制、审美自检、八意识联检与复用约定。
 - 关键视觉决策：配套组 **0 破格**，朱砂点睛仍为主图标独有，避免焦点泛滥与审美疲劳；六级差异全部由分叉形态承担，不靠颜色或数字。
 - SKILL.md 参考文件表已登记新资产。

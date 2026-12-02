@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | 调用 | `/ember-art-solution` |
-| 当前版本 | **1.2.0** |
+| 当前版本 | **1.2.4** |
 | 类型 | 纯知识型 Skill（零外部依赖） |
 | 平台 | WorkBuddy / Claude Skills / 兼容 SKILL.md 规范 |
 | 入口文件 | [`SKILL.md`](./SKILL.md) |
@@ -59,7 +59,7 @@ P1 解析需求（不追问） → P2 美学定位（定位卡） → P3 选交�
 ember-art-solution__skillhub/
 ├── SKILL.md                         # 入口：frontmatter + P1–P8 + Resources
 ├── README.md                        # 本文件（GitHub 展示）
-├── CHANGELOG.md                     # 1.0.0 → 1.1.0 → 1.2.0
+├── CHANGELOG.md                     # 1.0.0 → 1.1.0 → 1.2.4
 ├── _meta.json / _skillhub_meta.json # 平台发布元数据
 ├── _icon.png                        # 技能图标
 ├── references/
@@ -83,7 +83,7 @@ ember-art-solution__skillhub/
 - **主架构**：《美学分类组织架构总表》完整转写于 `references/core-00-architecture.md`。
 - **色彩**：三套传统色库真实 HEX（中国 526 色 / 日式 250 色 / 伊斯兰 30 色），取色要求色名可溯源。
 - **理论**：22 册美学原典经全文 TXT 核实后，合并去重为 T1–T9 九个主题族，含可执行转译参数与四级来源标注，见 `references/core-05-theory-digest.md`。
-- **K 层**：三份精炼知识库（美学艺术 / 摄影 / 影视）提供现场硬参数与检查清单；与总纲的相似信息合并与冲突裁决见 `references/knowledge/KNOWLEDGE-INTEGRATION.md`。
+- **K 层**：三份精炼知识库（美学艺术 / 摄影 / 影视）提供现场硬参数与检查清单；与总纲的相似信息合并与冲突裁决见 `references/knowledge__KNOWLEDGE-INTEGRATION.md`。
 
 原书扫描件、全文 TXT 与三套色表原件**不随本仓库分发**。若需引用原书具体页码，须回原书核对，不得编造。
 
@@ -93,10 +93,10 @@ ember-art-solution__skillhub/
 
 | 子 skill | 本包中的落点 |
 |---|---|
-| `ember-writer` | `references/domain-writing/` (8) ＋ `assets/writer-template.md` |
-| `ember-storyboard-build` | `references/domain-video/` (9) ＋ `assets/storyboard-template.md` |
-| `ember-photography-posing` | `references/domain-photo/` (11) ＋ `assets/photo-plan-template.md` |
-| `evan-design` | `references/domain-ui/` (4) ＋ `assets/tokens.css` |
+| `ember-writer` | `references/domain-writing__*` (8) ＋ `assets/writer-template.md` |
+| `ember-storyboard-build` | `references/domain-video__*` (9) ＋ `assets/storyboard-template.md` |
+| `ember-photography-posing` | `references/domain-photo__*` (11) ＋ `assets/photo-plan-template.md` |
+| `evan-design` | `references/domain-ui__*` (4) ＋ `assets/tokens.css` |
 
 单一领域任务可直用子 skill；**跨领域、组合交付，或用户只给「感觉」不给领域参数时，应使用本总控**。
 

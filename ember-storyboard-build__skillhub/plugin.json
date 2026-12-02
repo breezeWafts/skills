@@ -1,0 +1,39 @@
+{
+  "name": "ember-storyboard-build",
+  "version": "2.3.4",
+  "description": "由故事或文案反推镜头语言，产出含运镜、景别、光影、色彩与表演指导的分镜脚本，覆盖长短视频与电影片段。",
+  "displayName": {
+    "zh": "流光叙章-分镜头脚本生成器",
+    "en": "Ember Storyboard Build · Storyboard Script Generator"
+  },
+  "displayDescription": {
+    "zh": "由故事或文案反推镜头语言，产出含运镜、景别、光影、色彩与表演指导的分镜脚本，覆盖长短视频与电影片段。",
+    "en": "Turns a story or copy into a storyboard with camera movement, shot size, lighting, color and performance notes, for shorts, long-form and film scenes."
+  },
+  "examples": {
+    "zh": [
+      "/ember-storyboard-build 把这个故事做成 60 秒长视频分镜",
+      "/ember-storyboard-build 30 秒竖屏短视频脚本，产品是手工茶",
+      "/ember-storyboard-build 电影片段分镜，雨夜追逐戏"
+    ],
+    "en": [
+      "/ember-storyboard-build Turn this story into a 60-second storyboard",
+      "/ember-storyboard-build Write a 30-second vertical script for a hand-made tea product",
+      "/ember-storyboard-build Storyboard a rain-night chase scene for a film"
+    ]
+  },
+  "categoryId": "06-ContentCreative",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "分镜",
+    "storyboard",
+    "短视频脚本",
+    "镜头设计",
+    "情绪分镜"
+  ]
+}

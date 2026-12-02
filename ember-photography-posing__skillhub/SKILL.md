@@ -1,8 +1,8 @@
 ---
 name: ember-photography-posing
-display_name: "Ember Photography Posing · 拍照方案（美学总纲版）"
-display_name_en: "Ember Photography Posing · Photo Shoot Planner (Aesthetics Edition)"
-description: "拍照摄影方案生成器。根据拍摄环境/场景与要表达的情绪，先定位审美形态（优美/崇高/悲剧/喜剧/荒诞/意境），反推并生成一套可直接执行的拍照方案：摆姿（体态/手势/站坐蹲躺/互动姿势）、表情眼神、构图（景别/机位/画幅/三分法黄金分割）、布光（自然光黄金时刻/窗光/逆光，人造光三点布光/伦勃朗光/蝴蝶光/分割光，光质光位光比）、配色道具与场景；以美学理论深化创作（养眼-养心-养神三层递进、意境生成、象征隐喻、格式塔同构、审美距离），叠加东方意境美学与审美哲学双重校验，让方案更丰富、更具审美、更专业。支持单张精拍与套图系列方案（含情绪曲线与景别节奏），并对拍摄对象给出引导话术。知识库未覆盖处按人像摄影专业惯例补全并标注。触发词：拍照方案、摄影方案、人像摄影、写真方案、摆姿、姿势、拍照姿势、人像摆姿、表情管理、构图、布光、光影方案、套图、系列写真、单张精拍、拍照姿势指导、怎么拍、拍照设计、美学、审美、意境、posing、photo pose、拍摄方案。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 `references/knowledge/` 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
+display_name: "光影定帧-拍照方案生成器"
+display_name_en: "Ember Photography Posing · Photo Shoot Planner"
+description: "拍照摄影方案生成器。根据拍摄环境/场景与要表达的情绪，先定位审美形态（优美/崇高/悲剧/喜剧/荒诞/意境），反推并生成一套可直接执行的拍照方案：摆姿（体态/手势/站坐蹲躺/互动姿势）、表情眼神、构图（景别/机位/画幅/三分法黄金分割）、布光（自然光黄金时刻/窗光/逆光，人造光三点布光/伦勃朗光/蝴蝶光/分割光，光质光位光比）、配色道具与场景；以美学理论深化创作（养眼-养心-养神三层递进、意境生成、象征隐喻、格式塔同构、审美距离），叠加东方意境美学与审美哲学双重校验，让方案更丰富、更具审美、更专业。支持单张精拍与套图系列方案（含情绪曲线与景别节奏），并对拍摄对象给出引导话术。知识库未覆盖处按人像摄影专业惯例补全并标注。触发词：拍照方案、摄影方案、人像摄影、写真方案、摆姿、姿势、拍照姿势、人像摆姿、表情管理、构图、布光、光影方案、套图、系列写真、单张精拍、拍照姿势指导、怎么拍、拍照设计、美学、审美、意境、posing、photo pose、拍摄方案。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 `references/knowledge__*` 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。；已融合 `20261125p2` 知识架构的 P2 参数层（情绪面积比、留白体系占比、摆姿角度、跨媒介色彩校验、证据三档），只补可执行区间与查表入口，不改美学总纲与 K 层。"
 description_zh: "由场景与情绪反推审美形态，产出摆姿、表情、构图、布光、配色、道具俱全的拍照方案，支持单张与套图。"
 description_en: "Derives an aesthetic mode from scene and emotion, then specifies posing, expression, composition, lighting, palette and props for single shots or series."
 examples_zh:
@@ -13,19 +13,19 @@ examples_en:
 - "/ember-photography-posing Plan a solo portrait series on an overcast old street, conveying loneliness"
 - "/ember-photography-posing Shoot still life in window light with a wabi-sabi mood"
 - "/ember-photography-posing Plan a couple's seaside sunset series with an emotional curve and shot-size rhythm"
-version: "2.2.0"
+version: "2.3.4"
 author: "evanescent"
 ---
 
 # ember-photography-posing · 拍照摄影方案生成器
 
-## 〇、美学总纲（ember-art-solution 统摄 · v2.2.0）
+## 〇、美学总纲（ember-art-solution 统摄 · v2.3.0）
 
-**本 skill 是 `ember-art-solution`（美学主导全场景方案总控，v1.2.0）在 静态摄影（F/G） 领域的执行端。** 总控负责统一的体系定位、色板、形式语法与质量门禁；本 skill 保留全部原有领域主干与数值规范。完整接入说明见 `references/art-solution/bridge.md`。
+**本 skill 是 `ember-art-solution`（美学主导全场景方案总控，v1.2.0）在 静态摄影（F/G） 领域的执行端。** 总控负责统一的体系定位、色板、形式语法与质量门禁；本 skill 保留全部原有领域主干与数值规范。完整接入说明见 `references/art-solution__bridge.md`。
 
 ### 0.1 新增前置动作 · 美学体系定位（不得跳过）
 
-在原有工作流最前面执行：从用户给的「风格 / 氛围 / 感觉」或内容题材，按 `references/art-solution/core-01-style-router.md` S1–S5 产出**美学定位卡摘要**——主体系（东方 / 西方 / 阿拉伯-伊斯兰）→ 三级流派（`core-00`）→ 底层逻辑四条（色彩观念 / 光影处理 / 空间构图 / 终极目标）→ 主情绪与审美形态（`core-06`）→ 色板（色名＋HEX，`core-03`）→ 目标观者反应。
+在原有工作流最前面执行：从用户给的「风格 / 氛围 / 感觉」或内容题材，按 `references/art-solution__core-01-style-router.md` S1–S5 产出**美学定位卡摘要**——主体系（东方 / 西方 / 阿拉伯-伊斯兰）→ 三级流派（`core-00`）→ 底层逻辑四条（色彩观念 / 光影处理 / 空间构图 / 终极目标）→ 主情绪与审美形态（`core-06`）→ 色板（色名＋HEX，`core-03`）→ 目标观者反应。
 用户未给风格或说「根据内容制定」时，按 `core-01` §5 五步缺省推断并标注〔推断〕，**不打断追问**。
 
 ### 0.2 执行时的三处接入
@@ -42,7 +42,7 @@ author: "evanescent"
 
 若用户同时要多个产品（如「一组照片加展示网站和画册封面」），或只给「感觉」不给领域参数，**转由 `ember-art-solution` 总控**做组合交付，共享同一张美学定位卡；本 skill 只负责其中的 静态摄影（F/G） 子件。
 
-### 0.5 总纲资源（`references/art-solution/`）
+### 0.5 总纲资源（`references/art-solution__*`）
 
 | 文件 | 用途 |
 |---|---|
@@ -65,17 +65,17 @@ author: "evanescent"
 
 ---
 
-## 〇之二、知识库融合（K 层 · v2.2.0）
+## 〇之二、知识库融合（K 层 · v2.3.0）
 
-本 skill 已融合 `references/knowledge/` 下三份精炼知识库，作为**通用创作规则 + 领域可执行硬参数**横切既有工作流。
-完整章节路由、相似信息合并对照与冲突裁决见 `references/knowledge/KNOWLEDGE-INTEGRATION.md`（**接入前必读**）。
+本 skill 已融合 `references/knowledge__*` 下三份精炼知识库，作为**通用创作规则 + 领域可执行硬参数**横切既有工作流。
+完整章节路由、相似信息合并对照与冲突裁决见 `references/knowledge__KNOWLEDGE-INTEGRATION.md`（**接入前必读**）。
 
 | 文件 | 本 skill 中的角色 |
 |---|---|
-| `knowledge/photography.md` | **本领域主库**：现场参数、标准流程与交付规范 |
-| `knowledge/aesthetics-art.md` | 通用底层：审美心理、中西范畴、配色与创作前自检 30 条 |
-| `knowledge/film-video.md` | 跨领域参考；组合交付转 `/ember-art-solution` |
-| `knowledge/KNOWLEDGE-INTEGRATION.md` | **融合总纲**：章节路由、相似信息合并对照、冲突裁决表、门禁追加项 |
+| `references/knowledge__photography.md` | **本领域主库**：现场参数、标准流程与交付规范 |
+| `references/knowledge__aesthetics-art.md` | 通用底层：审美心理、中西范畴、配色与创作前自检 30 条 |
+| `references/knowledge__film-video.md` | 跨领域参考；组合交付转 `/ember-art-solution` |
+| `references/knowledge__KNOWLEDGE-INTEGRATION.md` | **融合总纲**：章节路由、相似信息合并对照、冲突裁决表、门禁追加项 |
 
 ### K.1 三个接入点（MUST）
 
@@ -99,6 +99,33 @@ author: "evanescent"
 - [ ] 所有曝光／焦段／景深数值是否标注为全画幅基准的试拍起点
 - [ ] 套图是否写明视觉统一基准与选片硬标准（8.2 / 8.4）
 - [ ] 交付是否含文件命名、3-2-1-1-0 备份、EXIF GPS 与设备序列清理（10.4–10.6）
+
+---
+
+## 〇之三、P2 参数层（20261125p2 融合 · v2.3.0）
+
+本 skill 已融合 `20261125p2` 知识架构中的摄影方案方法、配色与色彩科学章节，作为 **K 层之后的量化补层**。总纲见 `references/p2__00-INDEX.md`（接入前必读）；只取「可实测区间 + 查表入口」，不整库载入、不改写 §0 与 K 层。
+
+| 文件 | 角色 | 读取阶段 |
+|---|---|---|
+| `references/p2__00-INDEX.md` | 路由、证据三档、冲突裁决 | 接入前必读 |
+| `references/p2__10-METHOD.md` | 五步定位时间盒、画面六法四字段、空间三步、逆光六步、抓拍五阶段 | Step 1–5 |
+| `references/p2__20-TABLES.md` | 情绪面积比、留白体系占比、六种布光、摆姿角度、跨媒介校验 | Step 3–4 / Step 6–7 |
+| `references/p2__30-GUARDRAILS.md` | 反模式、三组门禁、边界与交付前自检 | Step 6–7 |
+
+### P.1 三个接入点（MUST）
+
+1. **Step 1 之后**：五步定位时间盒（合计 ≤ 35 分钟）与七格卡硬约束；缺项标〔推断〕，全文不超过 3 处。
+2. **Step 3–4**：先用既有情绪 / 形态映射定方向，再从 `20-TABLES.md` 取面积比、留白、光位、摆姿起点，逐项标【p2·文件名 §节】与〔试拍起点〕。
+3. **Step 6–7**：在 K 层门禁之后追加 P2 反模式与跨媒介校验（ICC / 软打样 / 色域警告）。
+
+### P.2 按需读取（MUST NOT）
+
+不要把 p2 源库整份载入。构图十二法、传统色全表、道具与景别清单只登记为查表入口，按 `00-INDEX.md` 的文件名 + 章节号回源检索。
+
+### P.3 裁决
+
+沿用 §0.3 与 K 层 §四；P2 补充：光比统一为「主辅入射光强之比」并记录测量法；默认面积比 60-30-10，情绪表只作专项查表；色名 / HEX 以 core-03 为准并标「近似」，白平衡 / 影调 / ICC 以 P2 为准。
 
 ---
 
@@ -234,11 +261,17 @@ v1.2.0 起新增审美创作能力：方案不止"技术正确、看起来美"�
 - `aesthetics-evan-design.md` — evan-design 东方美学影像化转译（Step 6 必读）
 - `output-template.md` — 单张与套图方案字段与输出模板（Step 4 必读）
 
-### references/knowledge/（K 层 · v2.2.0 融合）
+### references/knowledge__*（K 层 · v2.3.0 融合）
 - `KNOWLEDGE-INTEGRATION.md` — **融合总纲**：章节路由、相似信息合并对照、冲突裁决、门禁追加（接入前必读）
 - `aesthetics-art.md` — 美学艺术类：三篇 19 章 + 创作前自检 30 条
 - `photography.md` — 摄影类：10 章，现场参数／标准流程／交付规范
 - `film-video.md` — 影视类：8 章，电影语言／分镜／调度／全流程检查表
+
+### references/p2__*（P2 参数层 · v2.3.0 融合）
+- `00-INDEX.md` — **融合总纲**：路由、术语、证据三档、冲突裁决、查表入口（接入前必读）
+- `10-METHOD.md` — 方法骨架：定位时间盒、画面六法、空间三步、逆光与抓拍、跨媒介校验
+- `20-TABLES.md` — 核心参数表：情绪面积比、留白体系占比、布光、摆姿、色彩管理
+- `30-GUARDRAILS.md` — 反模式、三组门禁、证据边界与交付前自检
 
 ### assets/
 - `photo-plan-template.md` — 可直接复制填充的拍照方案骨架
@@ -250,16 +283,20 @@ v1.2.0 起新增审美创作能力：方案不止"技术正确、看起来美"�
 
 ## 版本与归属
 
-`2.0.0` · 回融 `ember-art-solution` v1.0.0 美学总纲：新增 `references/art-solution/`（11 份 core ＋ 3 份 scene ＋ 1 份专属 bridge）与 `assets/art-solution-template.md`；新增 §0 美学总纲章节与「美学体系定位」前置动作；description 增补触发词；其余领域主干与全部数值规范保持不变。详见 `CHANGELOG.md`。
+`2.0.0` · 回融 `ember-art-solution` v1.0.0 美学总纲：新增 `references/art-solution__*`（11 份 core ＋ 3 份 scene ＋ 1 份专属 bridge）与 `assets/art-solution-template.md`；新增 §0 美学总纲章节与「美学体系定位」前置动作；description 增补触发词；其余领域主干与全部数值规范保持不变。详见 `CHANGELOG.md`。
 
 ### 2.1.0 增量（2026-11-23）
 
-同步总纲 v1.1.0：新增 `references/art-solution/core-05-theory-digest.md`（22 册原典全文 TXT 核实后的九族精炼结论库），更新同目录 `core-05-theory-index.md`；§0.5 资源表新增 digest 行，版本引用统一到总纲 v1.1.0。原有领域主干、模板、数值规范与图标不变。
+同步总纲 v1.1.0：新增 `references/art-solution__core-05-theory-digest.md`（22 册原典全文 TXT 核实后的九族精炼结论库），更新同目录 `core-05-theory-index.md`；§0.5 资源表新增 digest 行，版本引用统一到总纲 v1.1.0。原有领域主干、模板、数值规范与图标不变。
 
 ### 2.2.0 增量（2026-11-23）
 
-融合 `references/knowledge/` 三份精炼知识库，新增 **K 层（知识库层）**：
+融合 `references/knowledge__*` 三份精炼知识库，新增 **K 层（知识库层）**：
 
-- 新增 `references/knowledge/`：三库全量 + `KNOWLEDGE-INTEGRATION.md` 融合总纲（本 skill 专属的章节路由、相似信息合并对照、冲突裁决表、门禁追加项）。
+- 新增 `references/knowledge__*`：三库全量 + `KNOWLEDGE-INTEGRATION.md` 融合总纲（本 skill 专属的章节路由、相似信息合并对照、冲突裁决表、门禁追加项）。
 - SKILL.md 新增「〇之二、知识库融合」章节：三个接入点、按需读取约束、冲突裁决摘要、门禁追加项；Resources 增补 K 层清单；description 增补触发词；`artSolution` 指向 `ember-art-solution@1.2.0`。
 - 领域：静态摄影（F/G）。原有工作流主干、既有 references、模板、Token、色值、量化阈值与图标**全部保留**；K 层只补「可执行规则与硬参数」，不改体系归属与审美立意。
+
+### 2.3.0 增量（2026-11-29）
+
+融合 `20261125p2` 知识架构的摄影方案方法、配色与色彩科学章节，新增 `references/p2__*` **P2 参数层**（4 份：总纲 / 方法骨架 / 核心参数表 / 反模式与门禁）。SKILL.md 新增「〇之三」章节、Resources 增补 P2 清单，frontmatter version → 2.3.0。只补定位时间盒、情绪面积比、留白体系占比、布光角度与摆姿区间、跨媒介色彩校验及证据三档；原有 §0 美学总纲、K 层、工作流主干、模板、Token、色值与图标**全部保留**。

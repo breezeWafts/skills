@@ -52,24 +52,24 @@
 |---|---|---|
 | `assets/icon.svg` / `icon-dark.svg` / `icon-mono.svg` | 主图标三版（浅 / 暗 / 单色），同路径仅换 Token | — |
 | `assets/icon-card.svg` | 深色卡片 + 单枚图标，**无任何文字**；替代旧 `brand-lockup.svg` | — |
-| `assets/icons/level-1.svg` | L1 主干 · 零分叉 + 顶端空心圆 | `ember-reader-l1` |
-| `assets/icons/level-2.svg` | L2 修饰 · 两对短枝 + 四个方点 | `ember-reader-l2` |
-| `assets/icons/level-3.svg` | L3 例证 · 一对长枝 + 两张故事卡 | `ember-reader-l3` |
-| `assets/icons/level-4.svg` | L4 同类对照 · 三干 + 虚线互证 | `ember-reader-l4` |
-| `assets/icons/study-plan.svg` | 间隔复习 · 三段递减横线 | `ember-reader-study` |
-| `assets/icons/export.svg` | 授权导出 · 知识框 + 向右箭头 | `ember-reader-export` |
-| `assets/icons/sprite.svg` | 六枚合并（仅 `<defs>`，需内联使用） | — |
+| `assets/icons__level-1.svg` | L1 主干 · 零分叉 + 顶端空心圆 | `ember-reader-l1` |
+| `assets/icons__level-2.svg` | L2 修饰 · 两对短枝 + 四个方点 | `ember-reader-l2` |
+| `assets/icons__level-3.svg` | L3 例证 · 一对长枝 + 两张故事卡 | `ember-reader-l3` |
+| `assets/icons__level-4.svg` | L4 同类对照 · 三干 + 虚线互证 | `ember-reader-l4` |
+| `assets/icons__study-plan.svg` | 间隔复习 · 三段递减横线 | `ember-reader-study` |
+| `assets/icons__export.svg` | 授权导出 · 知识框 + 向右箭头 | `ember-reader-export` |
+| `assets/icons__sprite.svg` | 六枚合并（仅 `<defs>`，需内联使用） | — |
 
 **复用约定**
 - 独立 SVG 可直接 `<img>` 引用；Token 定义在根部 `style`，不依赖宿主样式表。
-- 批量使用：把 `sprite.svg` 内联进页面，再 `<svg viewBox="0 0 64 64"><use href="#ember-reader-l1"/></svg>`；跨文件 `<use href="icons/sprite.svg#…">` 部分环境受限，优先内联。
+- 批量使用：把 `sprite.svg` 内联进页面，再 `<svg viewBox="0 0 64 64"><use href="#ember-reader-l1"/></svg>`；跨文件 `<use href="assets/icons__sprite.svg#…">` 部分环境受限，优先内联。
 - 暗色：覆盖根节点 `--icon-bg:#24262A; --icon-ink:#708CB1; --icon-cut:#24262A; --icon-edge:rgba(255,255,255,0.08)`；**不要**给配套图标新增朱砂点。
 - **禁止在图标内添加任何文字、字标、数字、字母**，也禁止渐变、第二处强调色或额外装饰；层级语义一律由分叉形态承担。旧 `brand-lockup.svg` 含中英文字标，v1.2.0 已移除。
 - 重新生成：`python scripts/build_icons.py`，脚本输出 12 个 SVG 并自检 XML 与「无 `<text>` 节点」。
 
 ## 六、PNG 位图资产（v1.4.0 新增，供平台上传）
 
-SVG 用于界面内联；平台上传、favicon、应用商店等场景需要位图，统一放在 `assets/png/`。**几何与配色完全继承 SVG，无任何新增文字或装饰**，只是把矢量在目标尺寸原生栅格化。
+SVG 用于界面内联；平台上传、favicon、应用商店等场景需要位图，统一放在 `assets/png__*`。**几何与配色完全继承 SVG，无任何新增文字或装饰**，只是把矢量在目标尺寸原生栅格化。
 
 | 命名 | 尺寸 | 典型用途 |
 |---|---|---|
@@ -88,6 +88,6 @@ SVG 用于界面内联；平台上传、favicon、应用商店等场景需要位
 **栅格化约定**
 - 所有 PNG 为 RGBA，四角保持真实透明；仅 `-opaque` 与 `preview.png` 为无 alpha 的 RGB。
 - 每个尺寸独立按目标像素渲染，禁止把小图放大充当大图；`16px` 若被合成器丢弃，脚本会从 64px 做 Lanczos 降采样兜底。
-- 生成命令：`python scripts/build_icons_png.py`（默认写 `assets/png/`，可用 `--outdir` 改路径，`--browser` 指定浏览器）。依赖本机 Chromium 系列浏览器与 Pillow；**不用 cairosvg**——它不解析根节点 `style` 里的 CSS 自定义属性，且 Windows 常缺 libcairo DLL。
+- 生成命令：`python scripts/build_icons_png.py`（默认写 `assets/png__*`，可用 `--outdir` 改路径，`--browser` 指定浏览器）。依赖本机 Chromium 系列浏览器与 Pillow；**不用 cairosvg**——它不解析根节点 `style` 里的 CSS 自定义属性，且 Windows 常缺 libcairo DLL。
 - 脚本逐张自检：尺寸、alpha 边界（`getbbox()` 宽度/高度 ≥ 93%，防止无头浏览器视口截断）、不透明占比 ≥ 25%、浅/暗/单色/卡片四版的关键色是否存在。
 - 上传前建议用 `preview.png` 核对整套一致性；平台若强制纯色背景，直接用 `ember-reader-512-opaque.png`。

@@ -9,9 +9,9 @@
 
 | 色库 | 收录 | 数据源 | 结构化文件 | 单色色卡 | 汇总色板 |
 |---|---|---|---|---|---|
-| **中国传统色** | 526 色 | zhongguose.com 全量 `colors.json` | `中国传统色.csv` / `.json` / `.md` | `色卡/NNN_PINYIN.svg`（526 张） | `中国传统色-色板.svg` / `-色板预览.png` |
-| **日式传统色** | 250 色 | NIPPON COLORS（nipponcolors.com） | `日式传统色.csv` / `.json` / `.md` | `色卡/NNN_ROMANJI.svg`（250 张） | `日式传统色-色板.svg` / `-色板预览.png` |
-| **伊斯兰色** | 6 组方案 × 5 色 = 30 色实例（去重 26 HEX） | hijri-calendars.com 配色生成器预设 | `伊斯兰色.csv` / `.json` / `.md` | `色卡/NNN_SCHEME-NN_HEX.svg` | `方案/01–06_*.svg`（6 张成组色板） |
+| **中国传统色** | 526 色 | zhongguose.com 全量 `colors.json` | `中国传统色.csv` / `.json` / `.md` | NNN_PINYIN.svg 色卡（526 张，按拼音命名） | `中国传统色-色板.svg` / `-色板预览.png` |
+| **日式传统色** | 250 色 | NIPPON COLORS（nipponcolors.com） | `日式传统色.csv` / `.json` / `.md` | NNN_ROMANJI.svg 色卡（250 张，按罗马字命名） | `日式传统色-色板.svg` / `-色板预览.png` |
+| **伊斯兰色** | 6 组方案 × 5 色 = 30 色实例（去重 26 HEX） | hijri-calendars.com 配色生成器预设 | `伊斯兰色.csv` / `.json` / `.md` | NNN_SCHEME-NN_HEX.svg 色卡 | 01–06_*.svg 方案色板（6 张成组） |
 
 ### 字段口径（务必先看，三套不同）
 

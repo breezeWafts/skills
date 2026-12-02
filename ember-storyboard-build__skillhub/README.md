@@ -1,8 +1,8 @@
-# Ember Storyboard Build · 视频分镜（美学总纲版）
+# 流光叙章-分镜头脚本生成器（美学总纲版）
 
-> `ember-storyboard-build__skillhub` · Skill 源码镜像 · 版本 **2.2.0**
+> `ember-storyboard-build__skillhub` · Skill 源码镜像 · 版本 **2.3.4**
 
-本目录是 [WorkBuddy](https://www.workbuddy.cn/) / SkillHub 技能的源码形态。仓库总览与版本同步规则见 [仓库根 README](../../README.md)。
+本目录是 [WorkBuddy](https://www.workbuddy.cn/) / SkillHub 技能的源码形态。仓库总览与版本同步规则见 [仓库根 README](../README.md)。
 
 ## 调用方式
 
@@ -22,7 +22,7 @@ ember-storyboard-build__skillhub/
 ├── _meta.json               # 平台发布元数据
 ├── _skillhub_meta.json
 ├── _icon.png                # 技能图标
-├── references/              # 领域知识库
+├── references/              # 领域知识库（knowledge/ 为 K 层，p2/ 为 20261125p2 融合层）
 └── assets/                  # 模板、Token、图标源文件
 ```
 
@@ -40,4 +40,4 @@ ember-storyboard-build__skillhub/
 
 ---
 
-*变更记录见 [CHANGELOG.md](./CHANGELOG.md) · 当前版本 **2.2.0***
+*变更记录见 [CHANGELOG.md](./CHANGELOG.md) · 当前版本 **2.3.4***

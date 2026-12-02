@@ -10,7 +10,7 @@ Why a browser and not cairosvg: the icon SVGs use CSS custom properties
 (var(--icon-ink) etc.). Chromium resolves them; cairosvg does not, and its
 Windows build also needs a libcairo DLL that is not always present.
 
-Outputs under assets/png/ by default:
+Outputs under assets/png__* by default:
   ember-reader-{16,32,48,64,128,180,192,256,512}.png  master, transparent
   ember-reader-{dark,mono,card}-512.png                 variants
   ember-reader-512-opaque.png                          flattened, no alpha

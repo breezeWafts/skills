@@ -1,0 +1,39 @@
+{
+  "name": "ember-business-deconstruct",
+  "version": "1.1.1",
+  "description": "把公司／产业／生意还原成硬约束下的决策串与权力—成本结构，用九源取证、决策卡、十拍、三轮反驳输出可复核报告。",
+  "displayName": {
+    "zh": "南海探骊-商业产业格局解构大师",
+    "en": "Ember Business Deconstruct · Business & Industry Anatomy"
+  },
+  "displayDescription": {
+    "zh": "把公司／产业／生意还原成硬约束下的决策串与权力—成本结构，用九源取证、决策卡、十拍、三轮反驳输出可复核报告。",
+    "en": "Reconstructs companies, industries or business models as decision chains under hard constraints, with nine-source evidence, decision cards, ten beats and three-round rebuttals."
+  },
+  "examples": {
+    "zh": [
+      "/ember-business-deconstruct 拆这家公司的三次关键决策（附财报与公告）",
+      "/ember-business-deconstruct 这条产业链的利润被谁拿走了（附环节报价）",
+      "/ember-business-deconstruct 加盟这门生意一单到底赚不赚，帮我算单位经济"
+    ],
+    "en": [
+      "/ember-business-deconstruct Break down this company's three pivotal decisions",
+      "/ember-business-deconstruct Who captures the profit in this value chain?",
+      "/ember-business-deconstruct Work out the unit economics of this franchise model"
+    ]
+  },
+  "categoryId": "12-IndustryConsultant",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "公司分析",
+    "产业分析",
+    "商业模式",
+    "利润池",
+    "决策复盘"
+  ]
+}

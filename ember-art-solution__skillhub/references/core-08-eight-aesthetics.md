@@ -1,8 +1,8 @@
 # 日本八大审美意识 · 跨媒介裁决表
 
 > 思想基底：对自然的敬畏 ＋ 对秩序的迷恋。原生语境见《日本的八个审美意识》黑川雅之（`core-05`）。
-> 本文件把原为界面量化设计的八意识（`domain-ui/eight-aesthetics.md`）扩展到**全部 14 类交付物**，作为气质层的统一审视角度与分歧裁决依据。
-> **UI 的具体数值阈值仍以 `domain-ui/eight-aesthetics.md` 与 `assets/tokens.css` 为准**，本文件只给跨媒介口径。
+> 本文件把原为界面量化设计的八意识（`references/domain-ui__eight-aesthetics.md`）扩展到**全部 14 类交付物**，作为气质层的统一审视角度与分歧裁决依据。
+> **UI 的具体数值阈值仍以 `references/domain-ui__eight-aesthetics.md` 与 `assets/tokens.css` 为准**，本文件只给跨媒介口径。
 
 ---
 

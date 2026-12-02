@@ -26,12 +26,12 @@
 
 | 目录 | Skill | 版本 | 定位 |
 |---|---|---|---|
-| [`ember-art-solution__skillhub/`](./ember-art-solution__skillhub/) | `/ember-art-solution` | **1.2.0** | 美学主导全场景方案总控（主 skill） |
-| [`ember-writer__skillhub/`](./ember-writer__skillhub/) | `/ember-writer` | 2.1.0 | 文章 / 小说 / 文案内容生成 |
-| [`ember-storyboard-build__skillhub/`](./ember-storyboard-build__skillhub/) | `/ember-storyboard-build` | 2.2.0 | 长短视频分镜脚本 |
-| [`ember-photography-posing__skillhub/`](./ember-photography-posing__skillhub/) | `/ember-photography-posing` | 2.2.0 | 单张 / 组照拍摄方案 |
-| [`evan-design__skillhub/`](./evan-design__skillhub/) | `/evan-design` | 2.2.0 | 东方美学界面与视觉规范 |
-| [`ember-reader/`](./ember-reader/) | `/ember-reader` | **1.4.0** | 超级读者 · 书籍渐进式理解与知识提炼（含五领域知识库、PNG 图标体系） |
+| [`ember-art-solution__skillhub/`](./ember-art-solution__skillhub/) | `/ember-art-solution` | **1.2.4** | 美学主导全场景方案总控（主 skill） |
+| [`ember-writer__skillhub/`](./ember-writer__skillhub/) | `/ember-writer` | 2.2.2 | 文章 / 小说 / 文案内容生成（含 P2 写作层） |
+| [`ember-storyboard-build__skillhub/`](./ember-storyboard-build__skillhub/) | `/ember-storyboard-build` | 2.3.4 | 长短视频分镜脚本（含 P2 分镜层） |
+| [`ember-photography-posing__skillhub/`](./ember-photography-posing__skillhub/) | `/ember-photography-posing` | 2.3.4 | 单张 / 组照拍摄方案（含 P2 参数层） |
+| [`evan-design__skillhub/`](./evan-design__skillhub/) | `/evan-design` | 2.2.2 | 东方美学界面与视觉规范 |
+| [`ember-reader/`](./ember-reader/) | `/ember-reader` | **1.5.2** | 超级读者 · 书籍渐进式理解与知识提炼（含九领域知识库、PNG 图标体系） |
 | [`ember-aesthetic__skillhub/`](./ember-aesthetic__skillhub/) | `/ember-aesthetic` | 1.0.0 | 鉴色定韵 · 全维度审美评估大师（评估端：图/视频/文字/方案十一维审美报告） |
 
 每个目录的标准结构：

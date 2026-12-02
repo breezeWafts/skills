@@ -1,6 +1,6 @@
-# ember-business-deconstruct · 商海探骊-商业产业格局解构大师
+# ember-business-deconstruct · 南海探骊-商业产业格局解构大师
 
-> 版本 1.1.0 · 调用方式 `/ember-business-deconstruct` · Ember Business Deconstruct · Company & Industry Anatomy
+> 版本 1.1.1 · 调用方式 `/ember-business-deconstruct` · Ember Business Deconstruct · Company & Industry Anatomy
 
 ## 定位
 

@@ -1,0 +1,39 @@
+{
+  "name": "ember-classics-wisdom",
+  "version": "1.1.0",
+  "description": "用原意／时识／今读三层标注与对谈九拍解读经典，跨文本互释＋知识地图＋当代激活，既给义理也给失真边界。",
+  "displayName": {
+    "zh": "叩问先贤-传统人文智慧解读大师",
+    "en": "Ember Classics Wisdom · Classical Humanities Interpreter"
+  },
+  "displayDescription": {
+    "zh": "用原意／时识／今读三层标注与对谈九拍解读经典，跨文本互释＋知识地图＋当代激活，既给义理也给失真边界。",
+    "en": "Interprets classics through original-meaning, period-context and present-reading layers, with cross-text exegesis, knowledge maps and modern activation."
+  },
+  "examples": {
+    "zh": [
+      "/ember-classics-wisdom 「君子不器」到底在说什么，今天还能用吗",
+      "/ember-classics-wisdom 解读《心经》前半段，要注明原意与时识、别写成心灵鸡汤",
+      "/ember-classics-wisdom 这幅宋画的「意境」是怎么做出来的，给出可操作的判据"
+    ],
+    "en": [
+      "/ember-classics-wisdom What does 'the gentleman is not a vessel' really mean today?",
+      "/ember-classics-wisdom Interpret the first half of the Heart Sutra, separating original meaning from modern reading",
+      "/ember-classics-wisdom How is the 'mood' of this Song painting constructed?"
+    ]
+  },
+  "categoryId": "15-Education",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "经典解读",
+    "国学",
+    "义理",
+    "训诂",
+    "古今对照"
+  ]
+}

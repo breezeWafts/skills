@@ -1,0 +1,39 @@
+{
+  "name": "ember-art-solution",
+  "version": "1.2.4",
+  "description": "把一句「风格/氛围/感觉」归一化为美学定位卡，再按 14 类内容产品输出可直接执行的方案。",
+  "displayName": {
+    "zh": "集韵造物-美学主导的内容生成",
+    "en": "Ember Art Solution · Aesthetics-Led Content Generation"
+  },
+  "displayDescription": {
+    "zh": "把一句「风格/氛围/感觉」归一化为美学定位卡，再按 14 类内容产品输出可直接执行的方案。",
+    "en": "Normalizes one sentence of style or mood into an aesthetic positioning card, then delivers executable plans for 14 content products."
+  },
+  "examples": {
+    "zh": [
+      "/ember-art-solution 给我生成一份 30 秒短视频分镜，故事是暴雨后的老茶馆，要东方美学意境",
+      "/ember-art-solution 给我一套摄影作品展示网站，风格根据作品内容制定",
+      "/ember-art-solution 要一张「雨后空山」感觉的专辑封面方案"
+    ],
+    "en": [
+      "/ember-art-solution Give me a 30-second vertical storyboard for a teahouse after a rainstorm, Eastern aesthetic",
+      "/ember-art-solution Build a photo portfolio website whose style is derived from the works",
+      "/ember-art-solution Design an album cover with the feeling of 'empty mountains after rain"
+    ]
+  },
+  "categoryId": "06-ContentCreative",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "美学方案",
+    "内容生成",
+    "东方美学",
+    "分镜",
+    "摄影方案"
+  ]
+}

@@ -1,6 +1,6 @@
-# ember-film-analysis · 鉴影知微-影视视听语言深度剖析大师
+# ember-film-analysis · 鉴影知微-视听语言深度剖析大师
 
-> 版本 1.1.0 · 调用方式 `/ember-film-analysis` · Ember Film Analysis · Audiovisual Language Deep Dissection
+> 版本 1.1.1 · 调用方式 `/ember-film-analysis` · Ember Film Analysis · Audiovisual Language Deep Dissection
 
 ## 定位
 

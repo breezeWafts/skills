@@ -1,8 +1,8 @@
 ---
 name: ember-art-solution
-display_name: "Ember Art Solution · 美学主导全场景方案总控"
-display_name_en: "Ember Art Solution · Aesthetics-Led Solution Director"
-description: "美学主导的全场景内容生成方案总控 skill（/ember-art-solution）。用户只需说一句「给我一份【风格/氛围/感觉】的【产品】方案」，即可交付富含高级审美的成品方案。以《美学分类组织架构总表》为主架构，先把自然语言归一化为「美学定位卡」（东方/西方/阿拉伯-伊斯兰三大体系 → 三级流派 → 审美形态 → 传统色板 → 形式手法），再按产品类型路由到对应领域知识库执行。覆盖 14 类交付：文章/散文、小说/故事、文案与品牌叙事、长视频分镜、短视频分镜（30 秒）、单张照片拍摄方案、组照/系列写真、海报、封面/装帧、互联网产品 UI/网站/落地页/仪表盘、室内设计、园林设计、造景陈设、声景与听觉方案；凡通过视觉或听觉承载的内容均可注入美学表达。已完整融合 ember-writer（内容创作）、ember-storyboard-build（视频分镜）、ember-photography-posing（摄影方案）、evan-design（东方美学界面规范）四个 skill 的全部功能，并以本 skill 为主总控；四者亦各自回融本总纲。内置三套传统色库（中国 526 色 / 日式 250 色 / 伊斯兰 30 色）、画面审美六法与留白三法、八大审美意识、审美创作方法论与三重质量门禁。缺信息一律按规则推断补全，不打断追问。触发词：ember-art-solution、美学方案、审美方案、高级感、根据内容制定风格、XX风格/氛围/感觉的XX方案、文章、小说、文案、分镜、分镜脚本、短视频脚本、拍照方案、摄影方案、套图、海报方案、封面设计、装帧、UI、界面设计、网站设计、落地页、室内设计、园林设计、造景、陈设、声景、配乐、东方美学、宋式、侘寂、明清、哥特、印象派、构成主义、伊斯兰美学、意境、留白、气韵、美学、审美。；已融合 `references/knowledge/` 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
+display_name: "集韵造物-美学主导的内容生成"
+display_name_en: "Ember Art Solution · Aesthetics-Led Content Generation"
+description: "美学主导的全场景内容生成方案总控 skill（/ember-art-solution）。用户只需说一句「给我一份【风格/氛围/感觉】的【产品】方案」，即可交付富含高级审美的成品方案。以《美学分类组织架构总表》为主架构，先把自然语言归一化为「美学定位卡」（东方/西方/阿拉伯-伊斯兰三大体系 → 三级流派 → 审美形态 → 传统色板 → 形式手法），再按产品类型路由到对应领域知识库执行。覆盖 14 类交付：文章/散文、小说/故事、文案与品牌叙事、长视频分镜、短视频分镜（30 秒）、单张照片拍摄方案、组照/系列写真、海报、封面/装帧、互联网产品 UI/网站/落地页/仪表盘、室内设计、园林设计、造景陈设、声景与听觉方案；凡通过视觉或听觉承载的内容均可注入美学表达。已完整融合 ember-writer（内容创作）、ember-storyboard-build（视频分镜）、ember-photography-posing（摄影方案）、evan-design（东方美学界面规范）四个 skill 的全部功能，并以本 skill 为主总控；四者亦各自回融本总纲。内置三套传统色库（中国 526 色 / 日式 250 色 / 伊斯兰 30 色）、画面审美六法与留白三法、八大审美意识、审美创作方法论与三重质量门禁。缺信息一律按规则推断补全，不打断追问。触发词：ember-art-solution、美学方案、审美方案、高级感、根据内容制定风格、XX风格/氛围/感觉的XX方案、文章、小说、文案、分镜、分镜脚本、短视频脚本、拍照方案、摄影方案、套图、海报方案、封面设计、装帧、UI、界面设计、网站设计、落地页、室内设计、园林设计、造景、陈设、声景、配乐、东方美学、宋式、侘寂、明清、哥特、印象派、构成主义、伊斯兰美学、意境、留白、气韵、美学、审美。；已融合 `references/knowledge__*` 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
 description_zh: "把一句「风格/氛围/感觉」归一化为美学定位卡，再按 14 类内容产品输出可直接执行的方案。"
 description_en: "Normalizes one sentence of style or mood into an aesthetic positioning card, then delivers executable plans for 14 content products."
 examples_zh:
@@ -13,7 +13,7 @@ examples_en:
 - "/ember-art-solution Give me a 30-second vertical storyboard for a teahouse after a rainstorm, Eastern aesthetic"
 - "/ember-art-solution Build a photo portfolio website whose style is derived from the works"
 - "/ember-art-solution Design an album cover with the feeling of 'empty mountains after rain'"
-version: "1.2.0"
+version: "1.2.4"
 author: "evanescent"
 ---
 
@@ -64,7 +64,7 @@ author: "evanescent"
 | **L2 创作与气质** | 六大审美形态、创作方法论、八意识、情绪全感官映射 | `core-06` `core-07` `core-08` `core-09` |
 | **L3 领域执行** | 四套完整领域知识库（写作/分镜/摄影/UI）＋三类扩展场景 | `domain-*` `scene-11` `scene-12` `scene-13` |
 | **L4 质量与交付** | 三重校验、模板、成品 | `core-10` `assets/*` |
-| **K 知识库层（横切 L1–L4）** | 通用创作规则、领域硬参数、各媒介检查清单 | `references/knowledge/` |
+| **K 知识库层（横切 L1–L4）** | 通用创作规则、领域硬参数、各媒介检查清单 | `references/knowledge__*` |
 
 ### 1.3 与四个子 skill 的关系（本 skill 为主）
 
@@ -135,7 +135,7 @@ author: "evanescent"
 | K/L/M | `scene-11-space.md` ＋ `core-04` |
 | N | `scene-12-audio.md` ＋ `core-09` §4 |
 
-**K 层补充（v1.2.0）**：按交付 ID 加读 `references/knowledge/` 对应章节（D/E → film-video、F/G → photography、其余 → aesthetics-art），硬参数写入方案并标注〔知识库·起点〕。章节路由与裁决见 `references/knowledge/KNOWLEDGE-INTEGRATION.md`。
+**K 层补充（v1.2.0）**：按交付 ID 加读 `references/knowledge__*` 对应章节（D/E → film-video、F/G → photography、其余 → aesthetics-art），硬参数写入方案并标注〔知识库·起点〕。章节路由与裁决见 `references/knowledge__KNOWLEDGE-INTEGRATION.md`。
 
 **每一项参数都要有出处或〔补全〕标注**；情绪、形态、体系三者必须同向，冲突按 `core-09` §5 裁决并写明刻意反向的目的。
 
@@ -150,12 +150,12 @@ author: "evanescent"
 - 留白体系用三法 ≥2；非留白体系说明替代组织原则。
 - `core-03` 取色：单色库主色板、60-30-10、色名＋HEX、高饱和 ≤10%、点睛 ≤1 处、对比度复核。
 - `core-08` 八意识过一遍，破格 ≤1 处且目的明确。
-- `references/knowledge/aesthetics-art.md` 第二篇（设计／建筑／绘画／配色／字体版式／信息图）补可执行形式规则；与 `core-03` 色板冲突时按体系逻辑裁决。
+- `references/knowledge__aesthetics-art.md` 第二篇（设计／建筑／绘画／配色／字体版式／信息图）补可执行形式规则；与 `core-03` 色板冲突时按体系逻辑裁决。
 
 ### P7 · 质量门禁（强制）
 
 按 `core-10` 跑**三重校验**：① 领域正确性 ② 审美哲学质量 ③ 体系一致性；再加可用性硬指标与八意识联检。
-**K 层追加**：叠加 `aesthetics-art.md` 结尾「创作前自检 30 条」通用项、影视类 8.9 / 摄影类 10.7 领域验收项；详见 `references/knowledge/KNOWLEDGE-INTEGRATION.md` 第六节。
+**K 层追加**：叠加 `aesthetics-art.md` 结尾「创作前自检 30 条」通用项、影视类 8.9 / 摄影类 10.7 领域验收项；详见 `references/knowledge__KNOWLEDGE-INTEGRATION.md` 第六节。
 
 **任一 MUST 项不过 → 回 P4–P6 修正后重跑，不得带病交付**。裁决顺序：可用性 ＞ 领域正确性 ＞ 体系一致性 ＞ 审美哲学细项 ＞ 气质细项。
 
@@ -222,7 +222,7 @@ author: "evanescent"
 | `scene-12-audio.md` | 声景 / 配乐 / 通感：五层结构、声音留白、体系化声音、通感映射、声画四关系 |
 | `scene-13-graphic.md` | 海报 / 封面 / 版式：三种版式原型、信息层级、字体、栅格、装帧工艺、缩略图测试 |
 
-### references/knowledge/ · K 层知识库（v1.2.0 融合）
+### references/knowledge__* · K 层知识库（v1.2.0 融合）
 
 | 文件 | 内容 | 何时读 |
 |---|---|---|
@@ -251,8 +251,8 @@ author: "evanescent"
 | `storyboard-template.md` | 分镜脚本骨架（来自 ember-storyboard-build） |
 | `writer-template.md` | 文章/小说创作说明骨架（来自 ember-writer） |
 | `tokens.css` | evan-design 设计 Token（J 类产出代码时引用，禁止硬编码色值） |
-| `icons/ember-art-solution-icon.svg` | 技能图标（宣纸白圆角卡 + 靛青 + 焦墨 + 朱砂单点，与四个子 skill 同源） |
-| `icons/ember-art-solution-icon-v2.svg` / `.png` / `ICON-DESIGN.md` | 图标 v2 候选（evan-design 规范重设计）；**根目录 `_icon.png` 未替换** |
+| `assets/icons__ember-art-solution-icon.svg` | 技能图标（宣纸白圆角卡 + 靛青 + 焦墨 + 朱砂单点，与四个子 skill 同源） |
+| `assets/icons__ember-art-solution-icon-v2.svg` / `.png` / `ICON-DESIGN.md` | 图标 v2 候选（evan-design 规范重设计）；**根目录 `_icon.png` 未替换** |
 
 ### 根目录
 - `CHANGELOG.md` — 版本变更记录
@@ -274,9 +274,9 @@ author: "evanescent"
 
 ## [1.2.0] 增量 · 2026-11-23
 
-融合 `references/knowledge/` 三份精炼知识库，新增 **K 层（知识库层）**：
+融合 `references/knowledge__*` 三份精炼知识库，新增 **K 层（知识库层）**：
 
-- 新增 `references/knowledge/`：`aesthetics-art.md`（美学艺术类 832 行 / 19 章）、`photography.md`（摄影类 698 行 / 10 章）、`film-video.md`（影视类 565 行 / 8 章），以及 `KNOWLEDGE-INTEGRATION.md` 融合总纲（章节路由、相似信息合并对照、冲突裁决、门禁追加）。
+- 新增 `references/knowledge__*`：`aesthetics-art.md`（美学艺术类 832 行 / 19 章）、`photography.md`（摄影类 698 行 / 10 章）、`film-video.md`（影视类 565 行 / 8 章），以及 `KNOWLEDGE-INTEGRATION.md` 融合总纲（章节路由、相似信息合并对照、冲突裁决、门禁追加）。
 - SKILL.md：能力栈新增横切 K 层；P4 按交付 ID 路由到对应知识库、P6 用第二篇补形式规则、P7 叠加自检 30 条与领域验收项；Resources 新增 K 层清单；description 增补触发词。
 - 明确裁决：core-00 仍是体系最高依据；新库数值均为「试拍／试片起点」，现场实测优先；J 类数值权威仍在 evan-design；组合交付共享同一张定位卡。
-- 原有 12 份 core、3 份 scene、32 份领域库、5 个模板、色值与调用方式**均不变**；根目录 `_icon.png` 未替换，`assets/icons/` 下的 v2 候选图标仅作为资产随包保留。
+- 原有 12 份 core、3 份 scene、32 份领域库、5 个模板、色值与调用方式**均不变**；根目录 `_icon.png` 未替换，`assets/icons__*` 下的 v2 候选图标仅作为资产随包保留。

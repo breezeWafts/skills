@@ -1,7 +1,7 @@
 {
   "slug": "ember-film-analysis",
-  "name": "鉴影知微-影视视听语言深度剖析大师",
-  "version": "1.1.0",
+  "name": "鉴影知微-视听语言深度剖析大师",
+  "version": "1.1.1",
   "installedAt": 1795910400000,
   "source": "skillhub",
   "namespace": "indiv-ember",

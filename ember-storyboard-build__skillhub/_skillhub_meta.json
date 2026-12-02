@@ -1,7 +1,7 @@
 {
   "slug": "ember-storyboard-build",
   "name": "东方美学视频分镜头脚本生成器",
-  "version": "2.2.0",
+  "version": "2.3.4",
   "installedAt": 1795277163687,
   "source": "skillhub",
   "namespace": "indiv-ember",

@@ -1,8 +1,8 @@
 ---
 name: ember-storyboard-build
-display_name: "Ember Storyboard Build · 视频分镜（美学总纲版）"
-display_name_en: "Ember Storyboard Build · Video Storyboard (Aesthetics Edition)"
-description: "视频分镜脚本生产器。根据一段拍摄内容/故事梗概/文案，先分析核心情绪并定位审美形态（优美/崇高/悲剧/喜剧/荒诞/意境），再反推道具、背景、配色、运镜、构图、机位、光影、色彩、景别，构建完整分镜脚本；以美学理论深化创作（养眼-养心-养神三层递进、意境生成、象征隐喻、格式塔同构、审美距离），叠加东方意境美学与审美哲学双重校验，让方案更丰富、更具审美、更专业。融合电影感镜头语言（蒙太奇/叙事/节奏）并对角色肢体动作、眼神表情给出表演指导。支持短视频、长视频、电视剧/电影片段三种规格，知识库未覆盖处自动补全专业方案。触发词：分镜、分镜头、分镜脚本、storyboard、拍摄脚本、镜头脚本、短视频脚本、剧本分镜、镜头设计、情绪分镜、把这段内容做成视频、生成分镜、美学、审美、意境。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 `references/knowledge/` 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
+display_name: "流光叙章-分镜头脚本生成器"
+display_name_en: "Ember Storyboard Build · Storyboard Script Generator"
+description: "视频分镜脚本生产器。根据一段拍摄内容/故事梗概/文案，先分析核心情绪并定位审美形态（优美/崇高/悲剧/喜剧/荒诞/意境），再反推道具、背景、配色、运镜、构图、机位、光影、色彩、景别，构建完整分镜脚本；以美学理论深化创作（养眼-养心-养神三层递进、意境生成、象征隐喻、格式塔同构、审美距离），叠加东方意境美学与审美哲学双重校验，让方案更丰富、更具审美、更专业。融合电影感镜头语言（蒙太奇/叙事/节奏）并对角色肢体动作、眼神表情给出表演指导。支持短视频、长视频、电视剧/电影片段三种规格，知识库未覆盖处自动补全专业方案。触发词：分镜、分镜头、分镜脚本、storyboard、拍摄脚本、镜头脚本、短视频脚本、剧本分镜、镜头设计、情绪分镜、把这段内容做成视频、生成分镜、美学、审美、意境。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 `references/knowledge__*` 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。；已融合 `20261125p2` 知识架构的 P2 分镜层（情绪曲线四段、交付配额、爽点六阶段、声景五层、三级门禁与证据三档），只补可拍可剪的区间参数与查表入口，不改美学总纲与 K 层。"
 description_zh: "由故事或文案反推镜头语言，产出含运镜、景别、光影、色彩与表演指导的分镜脚本，覆盖长短视频与电影片段。"
 description_en: "Turns a story or copy into a storyboard with camera movement, shot size, lighting, color and performance notes, for shorts, long-form and film scenes."
 examples_zh:
@@ -13,19 +13,19 @@ examples_en:
 - "/ember-storyboard-build Turn this story into a 60-second storyboard"
 - "/ember-storyboard-build Write a 30-second vertical script for a hand-made tea product"
 - "/ember-storyboard-build Storyboard a rain-night chase scene for a film"
-version: "2.2.0"
+version: "2.3.4"
 author: "evanescent"
 ---
 
 # ember-storyboard-build · 视频分镜脚本生产器
 
-## 〇、美学总纲（ember-art-solution 统摄 · v2.2.0）
+## 〇、美学总纲（ember-art-solution 统摄 · v2.3.0）
 
-**本 skill 是 `ember-art-solution`（美学主导全场景方案总控，v1.2.0）在 视频分镜（D/E） 领域的执行端。** 总控负责统一的体系定位、色板、形式语法与质量门禁；本 skill 保留全部原有领域主干与数值规范。完整接入说明见 `references/art-solution/bridge.md`。
+**本 skill 是 `ember-art-solution`（美学主导全场景方案总控，v1.2.0）在 视频分镜（D/E） 领域的执行端。** 总控负责统一的体系定位、色板、形式语法与质量门禁；本 skill 保留全部原有领域主干与数值规范。完整接入说明见 `references/art-solution__bridge.md`。
 
 ### 0.1 新增前置动作 · 美学体系定位（不得跳过）
 
-在原有工作流最前面执行：从用户给的「风格 / 氛围 / 感觉」或内容题材，按 `references/art-solution/core-01-style-router.md` S1–S5 产出**美学定位卡摘要**——主体系（东方 / 西方 / 阿拉伯-伊斯兰）→ 三级流派（`core-00`）→ 底层逻辑四条（色彩观念 / 光影处理 / 空间构图 / 终极目标）→ 主情绪与审美形态（`core-06`）→ 色板（色名＋HEX，`core-03`）→ 目标观者反应。
+在原有工作流最前面执行：从用户给的「风格 / 氛围 / 感觉」或内容题材，按 `references/art-solution__core-01-style-router.md` S1–S5 产出**美学定位卡摘要**——主体系（东方 / 西方 / 阿拉伯-伊斯兰）→ 三级流派（`core-00`）→ 底层逻辑四条（色彩观念 / 光影处理 / 空间构图 / 终极目标）→ 主情绪与审美形态（`core-06`）→ 色板（色名＋HEX，`core-03`）→ 目标观者反应。
 用户未给风格或说「根据内容制定」时，按 `core-01` §5 五步缺省推断并标注〔推断〕，**不打断追问**。
 
 ### 0.2 执行时的三处接入
@@ -42,7 +42,7 @@ author: "evanescent"
 
 若用户同时要多个产品（如「30 秒片子加海报和剧照方案」），或只给「感觉」不给领域参数，**转由 `ember-art-solution` 总控**做组合交付，共享同一张美学定位卡；本 skill 只负责其中的 视频分镜（D/E） 子件。
 
-### 0.5 总纲资源（`references/art-solution/`）
+### 0.5 总纲资源（`references/art-solution__*`）
 
 | 文件 | 用途 |
 |---|---|
@@ -65,17 +65,17 @@ author: "evanescent"
 
 ---
 
-## 〇之二、知识库融合（K 层 · v2.2.0）
+## 〇之二、知识库融合（K 层 · v2.3.0）
 
-本 skill 已融合 `references/knowledge/` 下三份精炼知识库，作为**通用创作规则 + 领域可执行硬参数**横切既有工作流。
-完整章节路由、相似信息合并对照与冲突裁决见 `references/knowledge/KNOWLEDGE-INTEGRATION.md`（**接入前必读**）。
+本 skill 已融合 `references/knowledge__*` 下三份精炼知识库，作为**通用创作规则 + 领域可执行硬参数**横切既有工作流。
+完整章节路由、相似信息合并对照与冲突裁决见 `references/knowledge__KNOWLEDGE-INTEGRATION.md`（**接入前必读**）。
 
 | 文件 | 本 skill 中的角色 |
 |---|---|
-| `knowledge/film-video.md` | **本领域主库**：电影语言、分镜、调度与全流程检查表 |
-| `knowledge/aesthetics-art.md` | 通用底层：审美心理、中西范畴、创意机制与自检 30 条 |
-| `knowledge/photography.md` | 跨领域参考（剧照／布光）；组合交付转 `/ember-art-solution` |
-| `knowledge/KNOWLEDGE-INTEGRATION.md` | **融合总纲**：章节路由、相似信息合并对照、冲突裁决表、门禁追加项 |
+| `references/knowledge__film-video.md` | **本领域主库**：电影语言、分镜、调度与全流程检查表 |
+| `references/knowledge__aesthetics-art.md` | 通用底层：审美心理、中西范畴、创意机制与自检 30 条 |
+| `references/knowledge__photography.md` | 跨领域参考（剧照／布光）；组合交付转 `/ember-art-solution` |
+| `references/knowledge__KNOWLEDGE-INTEGRATION.md` | **融合总纲**：章节路由、相似信息合并对照、冲突裁决表、门禁追加项 |
 
 ### K.1 三个接入点（MUST）
 
@@ -99,6 +99,33 @@ author: "evanescent"
 - [ ] 每场是否保留可重建空间的覆盖镜头
 - [ ] 动作接点是否核对起势／速度／轨迹／重心／完成阶段
 - [ ] 竖屏是否检查字幕安全区、无声观看与前段内容承诺
+
+---
+
+## 〇之三、P2 分镜层（20261125p2 融合 · v2.3.0）
+
+本 skill 已融合 `20261125p2` 知识架构中的视频制作方法、影视工业实务与色彩科学章节，作为 **K 层之后的可拍性补层**。总纲见 `references/p2__00-INDEX.md`（接入前必读）；只取「叙事参数 + 分镜配额 + 验收清单」，不整库载入、不改写 §0 与 K 层。
+
+| 文件 | 角色 | 读取阶段 |
+|---|---|---|
+| `references/p2__00-INDEX.md` | 路由、证据三档、字段与镜头口径裁决 | 接入前必读 |
+| `references/p2__10-METHOD.md` | 七步链、十五节拍、轴线三问、分镜页写法、制作八段 | Step 1–5 |
+| `references/p2__20-TABLES.md` | 交付×预算×配额、情绪曲线四段、爽点六阶段、声景五层、调色校验 | Step 2–5 / Step 7 |
+| `references/p2__30-GUARDRAILS.md` | 反模式、技术/叙事/审美三级门禁、失效边界 | Step 6–7 |
+
+### P.1 三个接入点（MUST）
+
+1. **Step 1–2**：按交付与预算取镜数 / 时长配额；用七步链与十五节拍补叙事骨架（缺一步先补骨架再写镜头）。
+2. **Step 3–4**：调度同向 + 轴线三问；一页 = 一场 = 8–12 镜，先写首尾两镜。九字段以 `output-template.md` 为准，只补角度与运镜起落幅、时长精确到 0.5 s、剪辑提示。
+3. **Step 6–7**：在 K 层门禁之后追加技术 T1–T5 / 叙事 N1–N6 / 审美 A1–A5 三级门禁与现场检测并集。
+
+### P.2 按需读取（MUST NOT）
+
+不要把 p2 源库整份载入。调度细表、景别 / 角度 / 构图 / 运镜全表、十类型与类型片八类、分析端工具只在「拉片 + 仿拍」交接时按 `00-INDEX.md` 的文件名 + 章节号检索。
+
+### P.3 裁决
+
+沿用 §0.3 与 K 层 §四；P2 补充：以 `output-template.md` 字段为准，源库另两套字段不覆盖；§11.1 三类镜头降为最低镜头集参考、不作 MUST；竖屏安全区以平台现行规范为准，源数值仅起点；现场检测两处六项取并集。
 
 ---
 
@@ -222,11 +249,17 @@ v1.2.0 起新增审美创作能力：方案不止"技术正确、看起来美"�
 - `aesthetics-evan-design.md` — evan-design 东方美学影像化转译（Step 6 必读）
 - `output-template.md` — 三种规格的分镜表字段与输出模板（Step 4 必读）
 
-### references/knowledge/（K 层 · v2.2.0 融合）
+### references/knowledge__*（K 层 · v2.3.0 融合）
 - `KNOWLEDGE-INTEGRATION.md` — **融合总纲**：章节路由、相似信息合并对照、冲突裁决、门禁追加（接入前必读）
 - `aesthetics-art.md` — 美学艺术类：三篇 19 章 + 创作前自检 30 条
 - `photography.md` — 摄影类：10 章，现场参数／标准流程／交付规范
 - `film-video.md` — 影视类：8 章，电影语言／分镜／调度／全流程检查表
+
+### references/p2__*（P2 分镜层 · v2.3.0 融合）
+- `00-INDEX.md` — **融合总纲**：路由、证据三档、字段与镜头口径裁决、查表入口（接入前必读）
+- `10-METHOD.md` — 方法骨架：七步链、十五节拍、轴线三问、分镜页、制作八段
+- `20-TABLES.md` — 核心参数表：交付配额、情绪曲线、爽点六阶段、声景五层、调色校验
+- `30-GUARDRAILS.md` — 反模式、三级门禁、证据边界与交付前自检
 
 ### assets/
 - `storyboard-template.md` — 可直接复制填充的分镜脚本骨架
@@ -235,16 +268,20 @@ v1.2.0 起新增审美创作能力：方案不止"技术正确、看起来美"�
 
 ## 版本与归属
 
-`2.0.0` · 回融 `ember-art-solution` v1.0.0 美学总纲：新增 `references/art-solution/`（11 份 core ＋ 3 份 scene ＋ 1 份专属 bridge）与 `assets/art-solution-template.md`；新增 §0 美学总纲章节与「美学体系定位」前置动作；description 增补触发词；其余领域主干与全部数值规范保持不变。详见 `CHANGELOG.md`。
+`2.0.0` · 回融 `ember-art-solution` v1.0.0 美学总纲：新增 `references/art-solution__*`（11 份 core ＋ 3 份 scene ＋ 1 份专属 bridge）与 `assets/art-solution-template.md`；新增 §0 美学总纲章节与「美学体系定位」前置动作；description 增补触发词；其余领域主干与全部数值规范保持不变。详见 `CHANGELOG.md`。
 
 ### 2.1.0 增量（2026-11-23）
 
-同步总纲 v1.1.0：新增 `references/art-solution/core-05-theory-digest.md`（22 册原典全文 TXT 核实后的九族精炼结论库），更新同目录 `core-05-theory-index.md`；§0.5 资源表新增 digest 行，版本引用统一到总纲 v1.1.0。原有领域主干、模板、数值规范与图标不变。
+同步总纲 v1.1.0：新增 `references/art-solution__core-05-theory-digest.md`（22 册原典全文 TXT 核实后的九族精炼结论库），更新同目录 `core-05-theory-index.md`；§0.5 资源表新增 digest 行，版本引用统一到总纲 v1.1.0。原有领域主干、模板、数值规范与图标不变。
 
 ### 2.2.0 增量（2026-11-23）
 
-融合 `references/knowledge/` 三份精炼知识库，新增 **K 层（知识库层）**：
+融合 `references/knowledge__*` 三份精炼知识库，新增 **K 层（知识库层）**：
 
-- 新增 `references/knowledge/`：三库全量 + `KNOWLEDGE-INTEGRATION.md` 融合总纲（本 skill 专属的章节路由、相似信息合并对照、冲突裁决表、门禁追加项）。
+- 新增 `references/knowledge__*`：三库全量 + `KNOWLEDGE-INTEGRATION.md` 融合总纲（本 skill 专属的章节路由、相似信息合并对照、冲突裁决表、门禁追加项）。
 - SKILL.md 新增「〇之二、知识库融合」章节：三个接入点、按需读取约束、冲突裁决摘要、门禁追加项；Resources 增补 K 层清单；description 增补触发词；`artSolution` 指向 `ember-art-solution@1.2.0`。
 - 领域：视频分镜（D/E）。原有工作流主干、既有 references、模板、Token、色值、量化阈值与图标**全部保留**；K 层只补「可执行规则与硬参数」，不改体系归属与审美立意。
+
+### 2.3.0 增量（2026-11-29）
+
+融合 `20261125p2` 知识架构的视频制作方法、影视工业实务与色彩科学章节，新增 `references/p2__*` **P2 分镜层**（4 份：总纲 / 方法骨架 / 核心参数表 / 反模式与门禁）。SKILL.md 新增「〇之三」章节、Resources 增补 P2 清单，frontmatter version → 2.3.0。只补七步链与节拍、交付配额、情绪曲线、爽点六阶段、声景五层和三级门禁；原有 §0 美学总纲、K 层、工作流主干、模板、Token、色值与图标**全部保留**。

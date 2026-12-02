@@ -4,6 +4,22 @@
 
 ---
 
+## [1.2.4] — 2026-12-01
+
+修复平台文件质量检测「资产包缺少必需资源」报错：`references/core-02-delivery-matrix.md` 等文件中引用了从未打包的 若干从未打包的旧目录式路径（含不存在的 txt 文件与色卡模板路径），统一改为包内实存的扁平化文件名或纯文字描述；断链清零，功能与知识层不变。
+
+## [1.2.3] — 2026-11-29
+
+按平台标准命名表统一展示名：中文「集韵造物-美学主导的内容生成」、英文「Ember Art Solution · Aesthetics-Led Content Generation」；同步 frontmatter、SkillHub 元数据、README 标题与正文首行；功能与知识层不变。
+
+## [1.2.2] — 2026-11-29
+
+修复 SkillHub 展示名超长报错：`display_name` 由 32 字缩至 28 字（≤30），保留品牌英文前缀与核心中文定位；功能与知识层不变。
+
+## [1.2.1] — 2026-11-29
+
+按 SkillHub 平台规则就地扁平化目录：所有资源层级压至两级（根目录/二级目录/文件），把三级及以上的文件路径改为带前缀的两级文件名并重写包内全部引用；功能、内容、裁决优先级与知识层不变。
+
 ## [1.0.0] — 2026-11-22
 
 **初版。美学主导的全场景内容生成方案总控 skill（`/ember-art-solution`）。**
@@ -56,7 +72,7 @@
 
 - `assets/universal-solution-template.md` — 通用交付骨架（定位卡 / 交付主体 / 创作手法 / 三重校验 / 标注清单）。
 - 复制四套领域模板：`photo-plan-template.md`、`storyboard-template.md`、`writer-template.md`、`tokens.css`。
-- `assets/icons/ember-art-solution-icon.svg` ＋ `_icon.png` — 沿用四 skill 同源图标风格（宣纸白圆角卡 `#FAF8F3`、纸纹、靛青 `#2E4A6B` 同心圆与主体、焦墨 `#1C1C1C`、朱砂 `#B03A2E` 单点破格）；图形为「三环交叠＝三大美学体系汇于一境，环心留白为间，三行短横＝多场景交付」。
+- `assets/icons__ember-art-solution-icon.svg` ＋ `_icon.png` — 沿用四 skill 同源图标风格（宣纸白圆角卡 `#FAF8F3`、纸纹、靛青 `#2E4A6B` 同心圆与主体、焦墨 `#1C1C1C`、朱砂 `#B03A2E` 单点破格）；图形为「三环交叠＝三大美学体系汇于一境，环心留白为间，三行短横＝多场景交付」。
 
 ### 校验
 
@@ -92,9 +108,9 @@
 
 ## [1.2.0] 增量 · 2026-11-23
 
-融合 `references/knowledge/` 三份精炼知识库，新增 **K 层（知识库层）**：
+融合 `references/knowledge__*` 三份精炼知识库，新增 **K 层（知识库层）**：
 
-- 新增 `references/knowledge/`：`aesthetics-art.md`（美学艺术类 832 行 / 19 章）、`photography.md`（摄影类 698 行 / 10 章）、`film-video.md`（影视类 565 行 / 8 章），以及 `KNOWLEDGE-INTEGRATION.md` 融合总纲（章节路由、相似信息合并对照、冲突裁决、门禁追加）。
+- 新增 `references/knowledge__*`：`aesthetics-art.md`（美学艺术类 832 行 / 19 章）、`photography.md`（摄影类 698 行 / 10 章）、`film-video.md`（影视类 565 行 / 8 章），以及 `KNOWLEDGE-INTEGRATION.md` 融合总纲（章节路由、相似信息合并对照、冲突裁决、门禁追加）。
 - SKILL.md：能力栈新增横切 K 层；P4 按交付 ID 路由到对应知识库、P6 用第二篇补形式规则、P7 叠加自检 30 条与领域验收项；Resources 新增 K 层清单；description 增补触发词。
 - 明确裁决：core-00 仍是体系最高依据；新库数值均为「试拍／试片起点」，现场实测优先；J 类数值权威仍在 evan-design；组合交付共享同一张定位卡。
-- 原有 12 份 core、3 份 scene、32 份领域库、5 个模板、色值与调用方式**均不变**；根目录 `_icon.png` 未替换，`assets/icons/` 下的 v2 候选图标仅作为资产随包保留。
+- 原有 12 份 core、3 份 scene、32 份领域库、5 个模板、色值与调用方式**均不变**；根目录 `_icon.png` 未替换，`assets/icons__*` 下的 v2 候选图标仅作为资产随包保留。

@@ -1,8 +1,8 @@
 ---
 name: ember-film-craft
-display_name: "匠造视界-影视项目创制与落地助手"
-display_name_en: "Ember Film Craft · Production & Delivery Copilot"
-description: "匠造视界-影视项目创制与落地助手（/ember-film-craft）：把一个想法、一句文案、一段真实故事、一条商品卖点，推到能开机、能剪出来、能算清账的成片方案——不是给「拍一个很美的画面」，而是给可执行的分镜、可核对的预算、可照做的通告、可复盘的参数。覆盖全流程八段：立意→编剧→导演→表演→摄影与声音→剪辑与调色→制片与风险→交付与复核；每段交一份「环节卡」，含输入、判据、参数表、失效信号与验收标准。以内置影视工业与创作实务方法论为骨架（五条公理＋八段流程＋编剧结构工具＋导演六维＋目标—障碍—动作＋摄影声音参数＋剪辑调色＋制片与风控），并叠加美学（光比／色温／构图／景别／形态／意境四步）、心理（情绪曲线与认知负荷）、经济（预算结构、单位成本、回收）、社会（审查与发行、受众定位）、人文（主题正当性与文化闭环）五个视角。分 S 短片／单条、D 标准短片或单集、X 系列或长片三档；无预算、无场地、无演员时给「限制条件下的最优方案」。触发词：ember-film-craft、匠造视界、拍片、做视频、分镜、分镜脚本、剧本、短片、广告片、宣传片、口播、成片方案、拍摄方案、预算表、通告单、剪辑脚本、调色、选角、镜头设计、怎么拍、落地执行。"
+display_name: "匠造视界-影视项目创制助手"
+display_name_en: "Ember Film Craft · Film Project Production Copilot"
+description: "匠造视界-影视项目创制助手（/ember-film-craft）：把一个想法、一句文案、一段真实故事、一条商品卖点，推到能开机、能剪出来、能算清账的成片方案——不是给「拍一个很美的画面」，而是给可执行的分镜、可核对的预算、可照做的通告、可复盘的参数。覆盖全流程八段：立意→编剧→导演→表演→摄影与声音→剪辑与调色→制片与风险→交付与复核；每段交一份「环节卡」，含输入、判据、参数表、失效信号与验收标准。以内置影视工业与创作实务方法论为骨架（五条公理＋八段流程＋编剧结构工具＋导演六维＋目标—障碍—动作＋摄影声音参数＋剪辑调色＋制片与风控），并叠加美学（光比／色温／构图／景别／形态／意境四步）、心理（情绪曲线与认知负荷）、经济（预算结构、单位成本、回收）、社会（审查与发行、受众定位）、人文（主题正当性与文化闭环）五个视角。分 S 短片／单条、D 标准短片或单集、X 系列或长片三档；无预算、无场地、无演员时给「限制条件下的最优方案」。触发词：ember-film-craft、匠造视界、拍片、做视频、分镜、分镜脚本、剧本、短片、广告片、宣传片、口播、成片方案、拍摄方案、预算表、通告单、剪辑脚本、调色、选角、镜头设计、怎么拍、落地执行。"
 description_zh: "从想法到成片的全流程作业包：编剧结构、导演六维、表演三件套、摄影声音参数、剪辑调色、预算与风控，每段交可执行环节卡。"
 description_en: "End-to-end production kit from idea to final cut: structure, directing, performance, camera and sound parameters, edit, grade, budget and risk."
 examples_zh:
@@ -13,7 +13,7 @@ examples_en:
 - "/ember-film-craft A 60-second night-running short, budget 5000 — full plan please"
 - "/ember-film-craft Turn this true story into a 3-minute short: scene outline and storyboard"
 - "/ember-film-craft Review this corporate script for feasibility and budget"
-version: "1.1.0"
+version: "1.1.1"
 author: "evanescent"
 ---
 

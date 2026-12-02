@@ -4,6 +4,31 @@
 
 ---
 
+## [2.3.4] — 2026-11-29
+
+按平台标准命名表统一展示名：中文「流光叙章-分镜头脚本生成器」、英文「Ember Storyboard Build · Storyboard Script Generator」；同步 frontmatter、SkillHub 元数据、README 标题与正文首行；功能与知识层不变。
+
+## [2.3.3] — 2026-11-29
+
+修复 SkillHub 英文展示名超长报错：`display_name_en` 由 62 字符缩至 41 字符（≤60），去掉冗余的 `(Aesthetics Edition)` 后缀；功能与知识层不变。
+
+## [2.3.2] — 2026-11-29
+
+修复 SkillHub 展示名超长报错：`display_name` 由 36 字缩至 29 字（≤30），保留品牌英文前缀与核心中文定位；功能与知识层不变。
+
+## [2.3.1] — 2026-11-29
+
+按 SkillHub 平台规则就地扁平化目录：所有资源层级压至两级（根目录/二级目录/文件），把三级及以上的文件路径改为带前缀的两级文件名并重写包内全部引用；功能、内容、裁决优先级与知识层不变。
+
+## [2.3.0] — 2026-11-29
+
+**升级原因：融合 `20261125p2` 知识架构中的视频制作方法、影视工业实务与色彩科学章节，强化分镜的可拍性与验收口径。**
+
+- 新增 `references/p2__*` P2 分镜层 4 份：`00-INDEX.md`（路由 / 证据三档 / 字段与镜头口径裁决）、`10-METHOD.md`（主角七步链、十五节拍、轴线三问、分镜页写法、制作八段）、`20-TABLES.md`（交付×预算×配额、情绪曲线四段、爽点六阶段、声景五层、调色校验）、`30-GUARDRAILS.md`（反模式、技术/叙事/审美三级门禁、失效边界）。
+- SKILL.md frontmatter `version` 2.2.0 → 2.3.0；description 增补 P2 触发词；新增「〇之三、P2 分镜层」章节（三个接入点、按需读取、裁决口径）；Resources 增补 P2 清单；「版本与归属」追加 2.3.0 增量。
+- `_meta.json` / `_skillhub_meta.json` / 目录 `README.md` 版本号同步为 2.3.0。
+- 边界：九字段以 `output-template.md` 为准，源库另两套字段不覆盖；三类镜头降为最低集参考；竖屏安全区以平台现行规范为准；原有 §0、K 层、模板、Token、色值、图标全部保留。
+
 ## [1.2.0] — 2026-11-21
 
 **升级原因：融入美学理论，增强审美与创作能力。** 依据《美的历程·美学导论》《美学原理 30 讲》两份资料提炼美学理论，让 skill 生成的分镜方案更丰富、更具审美、更专业。
@@ -46,7 +71,7 @@
 
 **升级原因：回融 `ember-art-solution` v1.0.0 美学总纲，统一到同一套美学语言，并支持跨场景组合交付。**
 
-### 新增知识库 `references/art-solution/`（15 份）
+### 新增知识库 `references/art-solution__*`（15 份）
 - 11 份 `core-*.md`：`core-00` 美学分类组织架构总表（三大体系 15 流派、风格 vs 派别、底层逻辑对照）、`core-01` 风格/氛围/感觉路由与定位卡、`core-02` 14 类交付矩阵、`core-03` 三套传统色库、`core-04` 画面六法与留白三法、`core-05` 理论索引、`core-06` 六大审美形态、`core-07` 创作方法论、`core-08` 八意识、`core-09` 情绪全感官、`core-10` 三重质量门禁。
 - 3 份 `scene-*.md`：空间 / 声景 / 平面扩展场景。
 - 1 份 `bridge.md`：**本领域专属接入桥**，含体系→本领域参数传导表、总纲↔原有 reference 对照索引、冲突裁决口径。
@@ -73,7 +98,7 @@
 **升级原因：回融 `ember-art-solution` v1.1.0 的全文核实版理论结论库。**
 
 - 理论原典已转为 **21 册全文 TXT**；总纲据此把上一版「243 页扫描采样 OCR ＋ 联网补全」升级为全文核实，新增 `core-05-theory-digest.md`（22 册 → T1–T9 九族合并去重、可执行转译、误用警示、〔全文〕/〔间接〕/〔整理〕/〔网络〕四级标注）。
-- `references/art-solution/` 同步新增 digest 与更新后的 `core-05-theory-index.md`；README 资源表与版本行同步。
+- `references/art-solution__*` 同步新增 digest 与更新后的 `core-05-theory-index.md`；README 资源表与版本行同步。
 - `SKILL.md`：frontmatter 2.1.0，§0 版本引用、总控版本、`artSolution` 指向 `ember-art-solution@1.1.0`；§0.5 资源表新增 digest 行。
 - 《美的历程》无同名 TXT，以课程整理材料与联网资料〔间接〕覆盖，引用须回原书核对。
 - **原有领域主干、全部 references、模板、Token、色值、对比度实测表与图标保持不变**；总纲只补理论结论层。
@@ -82,8 +107,8 @@
 
 ### 2.2.0 增量（2026-11-23）
 
-融合 `references/knowledge/` 三份精炼知识库，新增 **K 层（知识库层）**：
+融合 `references/knowledge__*` 三份精炼知识库，新增 **K 层（知识库层）**：
 
-- 新增 `references/knowledge/`：三库全量 + `KNOWLEDGE-INTEGRATION.md` 融合总纲（本 skill 专属的章节路由、相似信息合并对照、冲突裁决表、门禁追加项）。
+- 新增 `references/knowledge__*`：三库全量 + `KNOWLEDGE-INTEGRATION.md` 融合总纲（本 skill 专属的章节路由、相似信息合并对照、冲突裁决表、门禁追加项）。
 - SKILL.md 新增「〇之二、知识库融合」章节：三个接入点、按需读取约束、冲突裁决摘要、门禁追加项；Resources 增补 K 层清单；description 增补触发词；`artSolution` 指向 `ember-art-solution@1.2.0`。
 - 领域：视频分镜（D/E）。原有工作流主干、既有 references、模板、Token、色值、量化阈值与图标**全部保留**；K 层只补「可执行规则与硬参数」，不改体系归属与审美立意。

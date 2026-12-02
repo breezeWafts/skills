@@ -1,6 +1,6 @@
-# Evan Design · 视觉与界面规范（美学总纲版）
+# 视界构象-美学界面设计规范
 
-> `evan-design__skillhub` · Skill 源码镜像 · 版本 **2.2.0**
+> `evan-design__skillhub` · Skill 源码镜像 · 版本 **2.2.2**
 
 本目录是 [WorkBuddy](https://www.workbuddy.cn/) / SkillHub 技能的源码形态。仓库总览与版本同步规则见 [仓库根 README](../../README.md)。
 
@@ -40,4 +40,4 @@ evan-design__skillhub/
 
 ---
 
-*变更记录见 [CHANGELOG.md](./CHANGELOG.md) · 当前版本 **2.2.0***
+*变更记录见 [CHANGELOG.md](./CHANGELOG.md) · 当前版本 **2.2.2***

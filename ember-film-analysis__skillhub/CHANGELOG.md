@@ -1,5 +1,9 @@
 # CHANGELOG · ember-film-analysis
 
+## [1.1.1] — 2026-11-29
+
+按平台标准命名表统一展示名：中文「鉴影知微-视听语言深度剖析大师」、英文「Ember Film Analysis · Audiovisual Language Deep Dissection」；同步 frontmatter、SkillHub 元数据、README 标题与正文首行；功能与知识层不变。
+
 ## 1.0.0 · 2026-11-29
 
 - 首版发布。

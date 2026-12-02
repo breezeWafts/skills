@@ -1,0 +1,39 @@
+{
+  "name": "ember-photography-posing",
+  "version": "2.3.4",
+  "description": "由场景与情绪反推审美形态，产出摆姿、表情、构图、布光、配色、道具俱全的拍照方案，支持单张与套图。",
+  "displayName": {
+    "zh": "光影定帧-拍照方案生成器",
+    "en": "Ember Photography Posing · Photo Shoot Planner"
+  },
+  "displayDescription": {
+    "zh": "由场景与情绪反推审美形态，产出摆姿、表情、构图、布光、配色、道具俱全的拍照方案，支持单张与套图。",
+    "en": "Derives an aesthetic mode from scene and emotion, then specifies posing, expression, composition, lighting, palette and props for single shots or series."
+  },
+  "examples": {
+    "zh": [
+      "/ember-photography-posing 阴天老街拍一组单人写真，要孤独感",
+      "/ember-photography-posing 室内窗光拍静物，侘寂氛围",
+      "/ember-photography-posing 海边日落情侣套图，含情绪曲线与景别节奏"
+    ],
+    "en": [
+      "/ember-photography-posing Plan a solo portrait series on an overcast old street, conveying loneliness",
+      "/ember-photography-posing Shoot still life in window light with a wabi-sabi mood",
+      "/ember-photography-posing Plan a couple's seaside sunset series with an emotional curve and shot-size rhythm"
+    ]
+  },
+  "categoryId": "06-ContentCreative",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "拍照方案",
+    "人像摆姿",
+    "构图",
+    "布光",
+    "套图"
+  ]
+}

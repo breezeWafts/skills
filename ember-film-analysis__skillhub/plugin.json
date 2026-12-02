@@ -1,0 +1,39 @@
+{
+  "name": "ember-film-analysis",
+  "version": "1.1.1",
+  "description": "把影视作品拆成可核查的任务—手段对应与可证伪命题，五层引擎＋九宫格＋三证检验，叠加美学、心理、社会、经济、人文五视角。",
+  "displayName": {
+    "zh": "鉴影知微-视听语言深度剖析大师",
+    "en": "Ember Film Analysis · Audiovisual Language Deep Dissection"
+  },
+  "displayDescription": {
+    "zh": "把影视作品拆成可核查的任务—手段对应与可证伪命题，五层引擎＋九宫格＋三证检验，叠加美学、心理、社会、经济、人文五视角。",
+    "en": "Dissects films into verifiable task-means mappings and falsifiable propositions, with a five-layer engine, nine-grid signals and five cross-domain lenses."
+  },
+  "examples": {
+    "zh": [
+      "/ember-film-analysis 拉片《花样年华》雨夜买面那场戏（附本地视频文件）",
+      "/ember-film-analysis 这条 30 秒短视频为什么前 3 秒抓人（给链接）",
+      "/ember-film-analysis 拆《漫长的季节》的时间结构与结尾处置，要完整报告"
+    ],
+    "en": [
+      "/ember-film-analysis Break down the noodle-stall scene in 'In the Mood for Love",
+      "/ember-film-analysis Why does this 30-second clip grab attention in its first three seconds?",
+      "/ember-film-analysis Give a full report on the time structure and ending of 'The Long Season"
+    ]
+  },
+  "categoryId": "06-ContentCreative",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "拉片",
+    "影视分析",
+    "视听语言",
+    "镜头语言",
+    "影评"
+  ]
+}

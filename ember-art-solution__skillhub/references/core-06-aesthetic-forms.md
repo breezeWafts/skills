@@ -1,6 +1,6 @@
 # 六大审美形态 · 跨媒介统摄表
 
-> 来源：`domain-photo/aesthetic-forms.md`、`domain-video/aesthetic-forms.md`、`domain-ui/aesthetic-creation.md` 的合并统一版，并把参数从「摄影/分镜」扩展到**全部 14 类交付物**。
+> 来源：`references/domain-photo__aesthetic-forms.md`、`references/domain-video__aesthetic-forms.md`、`references/domain-ui__aesthetic-creation.md` 的合并统一版，并把参数从「摄影/分镜」扩展到**全部 14 类交付物**。
 > **地位**：`core-01` S4 定位「主形态」时以本表为准；一个方案以一种形态为主，避免调性混乱。
 
 ---

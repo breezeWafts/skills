@@ -1,0 +1,39 @@
+{
+  "name": "ember-reader",
+  "version": "1.5.2",
+  "description": "把一本书拆成主干命题、修饰知识点、例证三层，按四级渐进讲解，再给学习复习方案与精简知识库。",
+  "displayName": {
+    "zh": "钩玄循序-强大的读书理解工具",
+    "en": "Ember Reader · Powerful Book Comprehension Tool"
+  },
+  "displayDescription": {
+    "zh": "把一本书拆成主干命题、修饰知识点、例证三层，按四级渐进讲解，再给学习复习方案与精简知识库。",
+    "en": "Splits a book into core propositions, qualifiers and examples, teaches it in four progressive levels, then delivers a study plan and condensed knowledge base."
+  },
+  "examples": {
+    "zh": [
+      "/ember-reader 读《思考，快与慢》，先给我主干干货",
+      "/ember-reader 拆解这本 EPUB 并把书转成精简知识库",
+      "/ember-reader 对《人类简史》和《枪炮、病菌与钢铁》做主题对照"
+    ],
+    "en": [
+      "/ember-reader Read 'Thinking, Fast and Slow' and start with the core propositions",
+      "/ember-reader Break down this EPUB and export a condensed knowledge base",
+      "/ember-reader Compare 'Sapiens' with 'Guns, Germs, and Steel' by theme"
+    ]
+  },
+  "categoryId": "15-Education",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "拆书",
+    "读书笔记",
+    "知识提炼",
+    "主题阅读",
+    "思维导图"
+  ]
+}

@@ -1,8 +1,8 @@
 ---
 name: ember-history-cycle
-display_name: "拂尘见律-历史迷雾中的周期探寻助手"
-display_name_en: "Ember History Cycle · Pattern Seeker Through Historical Fog"
-description: "拂尘见律-历史迷雾中的周期探寻助手（/ember-history-cycle）：一段史料、一场改革、一次崩溃、一个「如果当年他不那么做」的假设——到底哪些是结构逼出来的，哪些只是偶然撞上的？本 skill 先铺三张地图（地理／时间／权力位势），再用成本—收益—机会成本把决策还原成「他手里只剩这几个选项」，用反常识动机倒推六步处理「为什么不选看起来更划算的那条」，用长时段因果链五判据与双向账筛掉「因为所以」的假因果，最后把结构与偶然分开，只搬机制不搬结局。以内置历史事件规律分析方法论为骨架（三层地图＋决策成本表＋动机倒推＋巧合计数＋长时段因果五判据＋结构／偶然分界＋跨文明对照＋规律表达三条失效边界），并叠加经济（成本、周期与财政）、社会（权力资源与否决点）、心理（动机、认知偏差与群体行为）、人文（观念史与经典对照）、美学（历史叙事与视觉文化）五个视角。触发词：ember-history-cycle、拂尘见律、历史分析、这段历史、为什么改革失败、王朝周期、制度变迁、路径依赖、历史规律、如果当年、史料辨析、长时段、大分流、历史报告。"
+display_name: "拂尘见律-历史探寻助手"
+display_name_en: "Ember History Cycle · Historical Pattern Explorer"
+description: "拂尘见律-历史探寻助手（/ember-history-cycle）：一段史料、一场改革、一次崩溃、一个「如果当年他不那么做」的假设——到底哪些是结构逼出来的，哪些只是偶然撞上的？本 skill 先铺三张地图（地理／时间／权力位势），再用成本—收益—机会成本把决策还原成「他手里只剩这几个选项」，用反常识动机倒推六步处理「为什么不选看起来更划算的那条」，用长时段因果链五判据与双向账筛掉「因为所以」的假因果，最后把结构与偶然分开，只搬机制不搬结局。以内置历史事件规律分析方法论为骨架（三层地图＋决策成本表＋动机倒推＋巧合计数＋长时段因果五判据＋结构／偶然分界＋跨文明对照＋规律表达三条失效边界），并叠加经济（成本、周期与财政）、社会（权力资源与否决点）、心理（动机、认知偏差与群体行为）、人文（观念史与经典对照）、美学（历史叙事与视觉文化）五个视角。触发词：ember-history-cycle、拂尘见律、历史分析、这段历史、为什么改革失败、王朝周期、制度变迁、路径依赖、历史规律、如果当年、史料辨析、长时段、大分流、历史报告。"
 description_zh: "用三层地图、决策成本表与动机倒推拆解历史事件，长时段因果五判据＋双向账分离结构与偶然，只搬机制不搬结局。"
 description_en: "Maps geography, time and power, reconstructs decisions by cost and motive, and separates structure from contingency with a five-criterion causal test."
 examples_zh:
@@ -13,7 +13,7 @@ examples_en:
 - "/ember-history-cycle Why did this reform stall? (with sources attached)"
 - "/ember-history-cycle What is structurally similar between Ming-Qing fiscal cycles and today's local debt?"
 - "/ember-history-cycle Counterfactual: what if that negotiation had succeeded?"
-version: "1.1.0"
+version: "1.1.1"
 author: "evanescent"
 ---
 

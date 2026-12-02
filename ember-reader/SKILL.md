@@ -1,8 +1,8 @@
 ---
 name: ember-reader
-display_name: "超级读者 · Ember Reader"
-display_name_en: "Ember Reader · Progressive Book Understanding"
-description: "超级读者（Ember Reader）· 书籍渐进式理解与知识提炼器。当用户以 /ember-reader 调用、提到超级读者，或给出书籍名称、书籍链接、本地书籍文件（PDF/EPUB/TXT/DOCX/MD）并要求读书、拆书、提炼、做读书笔记时使用。自动联网检索并获取书籍内容，按语法-文法-语义三层把全书拆为主干命题、修饰限定（定状补）知识点、示例与故事类比内容，再以四级渐进式交互逐层展开：先看只有主干的干货（作者想传达什么），看不懂再加修饰成分分知识点，仍不懂再展示示例/故事/类比，最后联网检索同类书籍与同类核心内容做多维对照；随后给出个性化学习与复习方案，经用户明确授权后导出思维导图、把书籍转成精简知识库。方法论融合思考能力、阅读（四层阅读、核梳读书法、三栏式笔记）、整体性学习、精力效率与拆书五套思维导图。内置 IT／数据分析／美学艺术／摄影／影视五领域本地知识库，命中领域时作为概念锚点与规则校准的辅助参照以帮助解构理解，参照内容一律标注来源、不与书中原意混写。"
+display_name: "钩玄循序-强大的读书理解工具"
+display_name_en: "Ember Reader · Powerful Book Comprehension Tool"
+description: "超级读者（Ember Reader）· 书籍渐进式理解与知识提炼器。当用户以 /ember-reader 调用、提到超级读者，或给出书籍名称、书籍链接、本地书籍文件（PDF/EPUB/TXT/DOCX/MD）并要求读书、拆书、提炼、做读书笔记时使用。自动联网检索并获取书籍内容，按语法-文法-语义三层把全书拆为主干命题、修饰限定（定状补）知识点、示例与故事类比内容，再以四级渐进式交互逐层展开：先看只有主干的干货（作者想传达什么），看不懂再加修饰成分分知识点，仍不懂再展示示例/故事/类比，最后联网检索同类书籍与同类核心内容做多维对照；随后给出个性化学习与复习方案，经用户明确授权后导出思维导图、把书籍转成精简知识库。方法论融合思考能力、阅读（四层阅读、核梳读书法、三栏式笔记）、整体性学习、精力效率与拆书五套思维导图。内置 IT／数据分析／美学艺术／摄影／影视／人文与思想／人与社会／经济与生活／内容分析九领域本地知识库，命中领域时作为概念锚点与规则校准的辅助参照以帮助解构理解；人文考据、心理关系、经济生活与内容分析域只作结构化参照，不诊断、不操控、不替代专业意见。参照内容一律标注来源、不与书中原意混写。"
 description_zh: "把一本书拆成主干命题、修饰知识点、例证三层，按四级渐进讲解，再给学习复习方案与精简知识库。"
 description_en: "Splits a book into core propositions, qualifiers and examples, teaches it in four progressive levels, then delivers a study plan and condensed knowledge base."
 examples_zh:
@@ -13,11 +13,11 @@ examples_en:
 - "/ember-reader Read 'Thinking, Fast and Slow' and start with the core propositions"
 - "/ember-reader Break down this EPUB and export a condensed knowledge base"
 - "/ember-reader Compare 'Sapiens' with 'Guns, Germs, and Steel' by theme"
-version: "1.4.0"
+version: "1.5.2"
 author: "evanescent"
 ---
 
-# 超级读者 · Ember Reader
+# 钩玄循序-强大的读书理解工具
 
 ## Overview
 
@@ -25,7 +25,7 @@ author: "evanescent"
 
 方法论骨架来自内置的五套思维导图（思考能力、阅读、整体性学习、效率、拆书），完整提炼与映射见 `references/methodology.md`。
 
-**内置知识库**：`knowledge/` 下五领域规则库（IT／数据分析／美学艺术／摄影／影视，约 4741 行、506 个章节）。命中领域时，用库中的定义、规则、检查清单与反模式作为**概念锚点**，帮助把书里的主张、限定与例证拆得更清楚；它只是参照系，不是书的内容。判定、取用与标注规则见 `references/knowledge-bridge.md`。
+**内置知识库**：`knowledge/` 下九领域规则库（IT／数据分析／美学艺术／摄影／影视／人文与思想／人与社会／经济与生活／内容分析，约 4961 行、540 个章节）。新增四域来自 `20261125p2` 知识架构：古籍考据、文本六层与三层标注；个体行为与关系沟通（只作描写参照，不诊断不操控）；经济四问、思维模型失效条件与养生边界；六类内容分析与影视工业八段。命中领域时，用库中的定义、规则、检查清单与反模式作为**概念锚点**，帮助把书里的主张、限定与例证拆得更清楚；它只是参照系，不是书的内容。判定、取用与标注规则见 `references/knowledge-bridge.md`。
 
 **输入**：书名 / 书籍链接 / 本地书籍文件，一本或多本，可混合给出。
 **输出**：对话内逐级展开的分层讲解 → 学习与复习方案 → 经授权后落盘的思维导图与精简知识库。
@@ -53,16 +53,16 @@ author: "evanescent"
 | `references/layering-grammar.md` | 语法/文法/语义三层提炼规则，主干·定状补·例证·对照的判定与切分 | Step 4 必读 |
 | `references/book-types.md` | 干货/教材/科普/文学/传记/散文六类书的分层策略与拆书问法 | Step 3 必读 |
 | `references/knowledge-bridge.md` | 知识库融合规则：领域判定、K 参照卡片、四级用法、来源标注与冲突处理 | Step 3.5 必读；首次引入知识库参照时 |
-| `knowledge/README.md` + 五个 `*.md` + `index.json` | 内置五领域知识库、来源说明与章节索引 | 需要定位领域章节时；**禁止整库载入** |
+| `knowledge/README.md` + 九个 `*.md` + `index.json` | 内置九领域知识库、来源说明与章节索引 | 需要定位领域章节时；**禁止整库载入** |
 | `scripts/knowledge.py` | 知识库 `index` / `domains` / `sections` / `query` / `sync`，按标题与行号返回可引用片段 | Step 3.5 必用 |
 | `references/outputs.md` | 学习复习方案模板、授权导出的数据契约与产出格式 | Step 6、Step 7 必读 |
 | `references/icon-design.md` | 主图标立意、app-icon 风格修订、形式落地与审美自检 | 需要说明或复用主图标时 |
 | `references/icon-system.md` | 配套图标系统的立意、规则、资产清单与复用约定 | 需要使用配套图标时 |
 | `assets/layers-template.json` | 分层内容池 JSON 模板 | 准备导出时 |
 | `assets/icon.svg` / `icon-dark.svg` / `icon-mono.svg` / `icon-card.svg` | 主图标三版 + 深色卡片展示版；白瓷片 app-icon 风格，**画面内无文字** | 需要展示技能标识时 |
-| `assets/icons/level-1.svg` … `export.svg` + `sprite.svg` | 四级交互、学习方案、导出共六枚配套图标及合并 sprite | 需要在交付物中标注层级或配图时 |
+| `assets/icons__level-1.svg` … `export.svg` + `sprite.svg` | 四级交互、学习方案、导出共六枚配套图标及合并 sprite | 需要在交付物中标注层级或配图时 |
 | `scripts/build_icons.py` | 可复现地生成 12 枚 SVG，自检 XML 与「无文字」 | 需要修改或重新生成图标时 |
-| `assets/png/` | 平台上传用 PNG：主图标 16/32/48/64/128/180/192/256/512px、三变体 512px、不透明版、六枚配套 64/256px、`favicon.ico` 与 `preview.png`；均带真实 alpha 通道 | 需要上传平台、做 favicon 或配图时 |
+| `assets/png__*` | 平台上传用 PNG：主图标 16/32/48/64/128/180/192/256/512px、三变体 512px、不透明版、六枚配套 64/256px、`favicon.ico` 与 `preview.png`；均带真实 alpha 通道 | 需要上传平台、做 favicon 或配图时 |
 | `scripts/build_icons_png.py` | 由 SVG 批量栅格化为多尺寸 PNG，自检尺寸、alpha 边界与配色 | 需要重新生成或调整上传尺寸时 |
 
 ---
@@ -83,7 +83,7 @@ author: "evanescent"
 
 ### Step 3.5 · 知识库锚定（命中领域才执行）
 
-读 `references/knowledge-bridge.md`，用书名、目录与已获取摘要判定本书是否落在内置五领域（IT／数据分析／美学艺术／摄影／影视）：
+读 `references/knowledge-bridge.md`，用书名、目录与已获取摘要判定本书是否落在内置九领域（IT／数据分析／美学艺术／摄影／影视／人文与思想／人与社会／经济与生活／内容分析）：
 
 1. 运行 `python scripts/knowledge.py domains` 查看领域与路由关键词；跨领域取主库，次库只补概念定义。
 2. 用 `python scripts/knowledge.py query "<3–6 个核心概念词>" --domain <id> --top 5 --max-chars 6000` 取回带「文件 · 章节 · 行号」的片段；无命中时先用 `sections --domain <id>` 浏览章节树再换词。
@@ -91,6 +91,8 @@ author: "evanescent"
 4. **未命中则明确记录「知识库未命中」**，后续四级不得引入知识库内容，禁止硬套规则。命中结论与理由写入材料清单，随首次输出一并声明。
 
 硬约束：知识库是参照，不是书的内容。任何 K 条目输出时必须带 `〔知识库·文件｜章节｜行号〕`，与书中原意分栏或分条呈现，冲突并列不裁决；**L1 只用 K 卡片做内部自检，不得输出**。知识库命中不改变覆盖度声明，也不替代 L4 的联网检索。
+
+**新增四域附加约束**（人文与思想 / 人与社会 / 经济与生活 / 内容分析）：K 卡片格式、数量上限和四级用法与既有五域完全相同，不新增展示层级。人文域只作文本结构与证据分层参照，术数与密宗内容不输出操作步骤；人与社会域只作行为与关系的描写参照，不做诊断、不传授操控、不作识谎断言；经济与生活域不替代投资、医疗或法律专业意见，不给方剂剂量与穴位操作；内容分析域只提供 L4 对照骨架与交接物口径，不替代联网同类检索。未命中时仍明确记录「知识库未命中」。
 
 ### Step 4 · 三层提炼，建立分层内容池
 
@@ -178,4 +180,4 @@ author: "evanescent"
 
 ## 版本
 
-当前 `1.4.0`。变更记录见 `CHANGELOG.md`，机器可读版本号见 `VERSION`。
+当前 `1.5.0`。变更记录见 `CHANGELOG.md`，机器可读版本号见 `VERSION`。

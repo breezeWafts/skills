@@ -1,8 +1,8 @@
 ---
 name: ember-society-lens
-display_name: "观世明理-社会万象深度透视大师"
+display_name: "观世明理-社会万象深度解析大师"
 display_name_en: "Ember Society Lens · Deep Social Phenomenon Analysis"
-description: "观世明理-社会万象深度透视大师（/ember-society-lens）：一个社会现象、一次组织变动、一轮舆论争议、一种反复出现的集体行为——为什么总是这样？谁在决定结果？换个人会不会一样？个体还有多少余地？本 skill 把现象降格为症状，把不可证伪的解释换成可核查的规则与否决点，用四类资源（物质／位置／强制／叙事）与四层穿透定位「权力真正走向」；信息不足时只交假设空间与补证清单，绝不硬凑结论。以内置社会现象分析方法论为骨架（M0 元规范＋S0 材料解耦＋事件卡片＋尺度适配＋四层穿透＋完备度三通道＋不完备先验＋九段输出），并叠加心理学（归因偏差、群体极化、服从与旁观者效应）、经济（收益—成本分配与口径）、商业（决策点复盘与结构五维）、人文（长时段与经典对照）、美学（叙事框架与符号修辞）五个视角。两红线：不做事实认定，不替代司法与专业判断。触发词：ember-society-lens、观世明理、社会现象、这件事为什么、舆论、热搜、组织变动、职场政治、谁在决定、权力分析、利益分配、群体行为、规则与激励、社会分析报告。"
+description: "观世明理-社会万象深度解析大师（/ember-society-lens）：一个社会现象、一次组织变动、一轮舆论争议、一种反复出现的集体行为——为什么总是这样？谁在决定结果？换个人会不会一样？个体还有多少余地？本 skill 把现象降格为症状，把不可证伪的解释换成可核查的规则与否决点，用四类资源（物质／位置／强制／叙事）与四层穿透定位「权力真正走向」；信息不足时只交假设空间与补证清单，绝不硬凑结论。以内置社会现象分析方法论为骨架（M0 元规范＋S0 材料解耦＋事件卡片＋尺度适配＋四层穿透＋完备度三通道＋不完备先验＋九段输出），并叠加心理学（归因偏差、群体极化、服从与旁观者效应）、经济（收益—成本分配与口径）、商业（决策点复盘与结构五维）、人文（长时段与经典对照）、美学（叙事框架与符号修辞）五个视角。两红线：不做事实认定，不替代司法与专业判断。触发词：ember-society-lens、观世明理、社会现象、这件事为什么、舆论、热搜、组织变动、职场政治、谁在决定、权力分析、利益分配、群体行为、规则与激励、社会分析报告。"
 description_zh: "把社会现象还原成可核查的规则与否决点，用四类资源与四层穿透判定权力走向，信息不足时只交假设空间与补证清单。"
 description_en: "Turns social phenomena into checkable rules and veto points, maps power through four resource channels, and delivers hypothesis spaces when evidence is thin."
 examples_zh:
@@ -13,7 +13,7 @@ examples_en:
 - "/ember-society-lens Why did this department merger end up this way?"
 - "/ember-society-lens How did this public controversy define someone, and who set the frame?"
 - "/ember-society-lens I only have one rumor — what can be said?"
-version: "1.1.0"
+version: "1.1.1"
 author: "evanescent"
 ---
 

@@ -1,0 +1,39 @@
+{
+  "name": "evan-design",
+  "version": "2.2.2",
+  "description": "WorkBuddy 视觉与界面的唯一数值权威：一套 Token 贯穿界面、组件库、落地页与 UI 走查。",
+  "displayName": {
+    "zh": "视界构象-美学界面设计规范",
+    "en": "Evan Design · Aesthetic UI Specification"
+  },
+  "displayDescription": {
+    "zh": "WorkBuddy 视觉与界面的唯一数值权威：一套 Token 贯穿界面、组件库、落地页与 UI 走查。",
+    "en": "The single numeric authority for WorkBuddy visual and UI design: one token set for interfaces, component libraries, landing pages and UI review."
+  },
+  "examples": {
+    "zh": [
+      "/evan-design 按 WorkBuddy 风格设计一个数据仪表盘",
+      "/evan-design 为这个落地页做 UI 走查，检查对比度与触摸目标",
+      "/evan-design 建一套中性色设计系统 Token"
+    ],
+    "en": [
+      "/evan-design Design a data dashboard in WorkBuddy style",
+      "/evan-design Run a UI review of this landing page for contrast and touch targets",
+      "/evan-design Build a neutral design-system token set"
+    ]
+  },
+  "categoryId": "01-ProductDesign",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "界面设计",
+    "视觉规范",
+    "设计系统",
+    "UI走查",
+    "东方美学"
+  ]
+}

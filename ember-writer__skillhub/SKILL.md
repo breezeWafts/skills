@@ -1,8 +1,8 @@
 ---
 name: ember-writer
-display_name: "Ember Writer · 超级作家（美学总纲版）"
-display_name_en: "Ember Writer · Super Writer (Aesthetics Edition)"
-description: "内容创作生成器。依据内置写作方法论（态度、构思、体裁、故事思维、手法、灵魂、技巧、动机、素材、步骤、视角）与美学理论工具箱（审美三级台阶、审美形态、意境生成、移情与心理距离、格式塔同构、潜意识伪装、艺术性维度），根据用户给出的体裁类型与故事素材、内容素材或一个想法，生成小说、广告文案、拆书稿、论文/议论文、演讲稿、新媒体文章等完整内容作品，并让文案更具艺术性与审美深度；输入过少时主动给出可用的创作方向建议，或依据用户的情绪状态与潜意识线索生成内容；支持一次性完整生成与多轮交互式生成，并在交付前完成从字词句语法、文字感染力到审美校验的全流程修改润色。触发词：写作、帮我写、写小说、写文案、写论文、写稿、生成文章、内容创作、写作助手、续写、改写、润色、有文采、艺术性、审美、意境、ember-writer。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。"
+display_name: "辞采成章-超级作家内容生成"
+display_name_en: "Ember Writer · Super Writer Content Generation"
+description: "内容创作生成器。依据内置写作方法论（态度、构思、体裁、故事思维、手法、灵魂、技巧、动机、素材、步骤、视角）与美学理论工具箱（审美三级台阶、审美形态、意境生成、移情与心理距离、格式塔同构、潜意识伪装、艺术性维度），根据用户给出的体裁类型与故事素材、内容素材或一个想法，生成小说、广告文案、拆书稿、论文/议论文、演讲稿、新媒体文章等完整内容作品，并让文案更具艺术性与审美深度；输入过少时主动给出可用的创作方向建议，或依据用户的情绪状态与潜意识线索生成内容；支持一次性完整生成与多轮交互式生成，并在交付前完成从字词句语法、文字感染力到审美校验的全流程修改润色。触发词：写作、帮我写、写小说、写文案、写论文、写稿、生成文章、内容创作、写作助手、续写、改写、润色、有文采、艺术性、审美、意境、ember-writer。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 `20261125p2` 知识架构的 P2 写作层（立意三问、双结构模型、语言参数、三轮修订、文化考据与证据边界），只补字段细化与可执行参数，不改写作主干与裁决优先级。"
 description_zh: "按体裁与素材生成小说、文案、论文、演讲稿等完整作品，并按语法、感染力、审美三层润色。"
 description_en: "Generates complete novels, copy, papers and speeches from a genre and source material, then polishes grammar, impact and aesthetics."
 examples_zh:
@@ -13,19 +13,19 @@ examples_en:
 - "/ember-writer Write a minimalist essay on parting"
 - "/ember-writer Draft three social posts for a hand-made tea brand"
 - "/ember-writer Write an 800-word argumentative essay on urban memory"
-version: "2.1.0"
+version: "2.2.2"
 author: "evanescent"
 ---
 
 # ember-writer · 内容创作生成器
 
-## 〇、美学总纲（ember-art-solution 统摄 · v2.1.0）
+## 〇、美学总纲（ember-art-solution 统摄 · v2.2.0）
 
-**本 skill 是 `ember-art-solution`（美学主导全场景方案总控，v1.1.0）在 文字内容（A/B/C） 领域的执行端。** 总控负责统一的体系定位、色板、形式语法与质量门禁；本 skill 保留全部原有领域主干与数值规范。完整接入说明见 `references/art-solution/bridge.md`。
+**本 skill 是 `ember-art-solution`（美学主导全场景方案总控，v1.1.0）在 文字内容（A/B/C） 领域的执行端。** 总控负责统一的体系定位、色板、形式语法与质量门禁；本 skill 保留全部原有领域主干与数值规范。完整接入说明见 `references/art-solution__bridge.md`。
 
 ### 0.1 新增前置动作 · 美学体系定位（不得跳过）
 
-在原有工作流最前面执行：从用户给的「风格 / 氛围 / 感觉」或内容题材，按 `references/art-solution/core-01-style-router.md` S1–S5 产出**美学定位卡摘要**——主体系（东方 / 西方 / 阿拉伯-伊斯兰）→ 三级流派（`core-00`）→ 底层逻辑四条（色彩观念 / 光影处理 / 空间构图 / 终极目标）→ 主情绪与审美形态（`core-06`）→ 色板（色名＋HEX，`core-03`）→ 目标观者反应。
+在原有工作流最前面执行：从用户给的「风格 / 氛围 / 感觉」或内容题材，按 `references/art-solution__core-01-style-router.md` S1–S5 产出**美学定位卡摘要**——主体系（东方 / 西方 / 阿拉伯-伊斯兰）→ 三级流派（`core-00`）→ 底层逻辑四条（色彩观念 / 光影处理 / 空间构图 / 终极目标）→ 主情绪与审美形态（`core-06`）→ 色板（色名＋HEX，`core-03`）→ 目标观者反应。
 用户未给风格或说「根据内容制定」时，按 `core-01` §5 五步缺省推断并标注〔推断〕，**不打断追问**。
 
 ### 0.2 执行时的三处接入
@@ -42,7 +42,7 @@ author: "evanescent"
 
 若用户同时要多个产品（如「写一篇品牌故事并做配套海报」），或只给「感觉」不给领域参数，**转由 `ember-art-solution` 总控**做组合交付，共享同一张美学定位卡；本 skill 只负责其中的 文字内容（A/B/C） 子件。
 
-### 0.5 总纲资源（`references/art-solution/`）
+### 0.5 总纲资源（`references/art-solution__*`）
 
 | 文件 | 用途 |
 |---|---|
@@ -62,6 +62,34 @@ author: "evanescent"
 | `bridge.md` | **本 skill 专属接入桥**：体系→本领域参数传导表、对照索引、裁决口径 |
 
 > `assets/art-solution-template.md` 为跨场景通用交付骨架，组合交付时使用。
+
+---
+
+## 〇之二、P2 写作层（20261125p2 融合 · v2.2.0）
+
+本 skill 已融合 `20261125p2` 知识架构中的文学写作、剧本、词曲、经典文化解读与认知工具章节，作为 **既有写作主干的参数补层**。总纲见 `references/p2__00-INDEX.md`（接入前必读）；只取「字段细化 + 二选一结构 + 语言参数 + 边界」，不新增步骤、不改写 §0.3 裁决优先级。
+
+| 文件 | 角色 | 读取阶段 |
+|---|---|---|
+| `references/p2__00-INDEX.md` | 路由、层位与证据三档、与既有主干的裁决 | 接入前必读 |
+| `references/p2__10-METHOD.md` | 立意三问、双结构模型、三轮修订、跨类四工具、文化考据 | Step 2 / 4 / 5 / 7 |
+| `references/p2__20-TABLES.md` | 结构配比、语言参数、意象修辞、剧本节拍、考据档位 | Step 5–6 |
+| `references/p2__30-GUARDRAILS.md` | 反模式、结构病六种、伦理与证据边界、交付前自检 | Step 7 |
+
+### P.1 四个接入点（MUST）
+
+1. **Step 2**：立意三问只作「灵魂 / 动机 / 受众反应」字段细化——读者 3 条具体事实（含时间 + 场景）、开头 3 句内时效钩子、≤ 20 字可检验改变句。
+2. **Step 4**：起承转合 2:4:3 与坡道—观点—甜点 3:3:4 **二选一**，禁止混用；默认沿用起承转合。
+3. **Step 5–6**：语言参数（主句 12–20 字、段尾不上价值、抽象词 ≤ 10%）、意象与修辞约束；文化题材加【原意】【时识】【今读】三层标注。
+4. **Step 7**：既有修改清单之后按结构轮 → 语言轮 → 朗读轮顺序执行三轮修订，每轮只做一件事。
+
+### P.2 按需读取（MUST NOT）
+
+不要把 p2 源库整份载入。修辞 35 条、意象 70 条、感官词表、格律、谱系与素材底表只登记为查表入口，按 `00-INDEX.md` 的文件名 + 章节号回源检索。建筑与空间、平面装帧归 `/ember-art-solution`。
+
+### P.3 裁决
+
+沿用 §0.3；P2 补充：三重校验与 §0.3 冲突时以 §0.3 为准；术语只进创作说明；关系描写只作人物参照，不诊断、不传授操控、不作识谎断言。
 
 ---
 
@@ -206,6 +234,12 @@ author: "evanescent"
 - `revision-checklist.md` — 修改清单与病句示例（Step 7 必读）
 - `output-templates.md` — 完整生成、交互生成、修改模式三类输出模板（Step 6/8 必读）
 
+### references/p2__*（P2 写作层 · v2.2.0 融合）
+- `00-INDEX.md` — **融合总纲**：路由、层位与证据三档、与既有主干的裁决、查表入口（接入前必读）
+- `10-METHOD.md` — 方法骨架：立意三问、双结构模型、三轮修订、跨类四工具、文化考据
+- `20-TABLES.md` — 核心参数表：结构配比、语言参数、意象修辞、剧本节拍、考据档位
+- `30-GUARDRAILS.md` — 反模式、结构病六种、伦理与证据边界、交付前自检
+
 ### assets/
 - `writer-template.md` — 可复制填充的创作骨架（灵魂/动机/起承转合/手法/修改勾选）
 
@@ -213,8 +247,12 @@ author: "evanescent"
 
 ## 版本与归属
 
-`2.0.0` · 回融 `ember-art-solution` v1.0.0 美学总纲：新增 `references/art-solution/`（11 份 core ＋ 3 份 scene ＋ 1 份专属 bridge）与 `assets/art-solution-template.md`；新增 §0 美学总纲章节与「美学体系定位」前置动作；description 增补触发词；其余领域主干与全部数值规范保持不变。详见 `CHANGELOG.md`。
+`2.0.0` · 回融 `ember-art-solution` v1.0.0 美学总纲：新增 `references/art-solution__*`（11 份 core ＋ 3 份 scene ＋ 1 份专属 bridge）与 `assets/art-solution-template.md`；新增 §0 美学总纲章节与「美学体系定位」前置动作；description 增补触发词；其余领域主干与全部数值规范保持不变。详见 `CHANGELOG.md`。
 
 ### 2.1.0 增量（2026-11-23）
 
-同步总纲 v1.1.0：新增 `references/art-solution/core-05-theory-digest.md`（22 册原典全文 TXT 核实后的九族精炼结论库），更新同目录 `core-05-theory-index.md`；§0.5 资源表新增 digest 行，版本引用统一到总纲 v1.1.0。原有领域主干、模板、数值规范与图标不变。
+同步总纲 v1.1.0：新增 `references/art-solution__core-05-theory-digest.md`（22 册原典全文 TXT 核实后的九族精炼结论库），更新同目录 `core-05-theory-index.md`；§0.5 资源表新增 digest 行，版本引用统一到总纲 v1.1.0。原有领域主干、模板、数值规范与图标不变。
+
+### 2.2.0 增量（2026-11-29）
+
+融合 `20261125p2` 知识架构的文学写作、剧本、词曲、经典文化解读与认知工具章节，新增 `references/p2__*` **P2 写作层**（4 份：总纲 / 方法骨架 / 核心参数表 / 反模式与门禁）。SKILL.md 新增「〇之二」章节、Resources 增补 P2 清单，frontmatter version → 2.2.0。只补立意三问字段、双结构模型二选一、语言与剧本参数、三轮修订和文化考据边界；原有写作主干、§0 美学总纲、模板、Token、色值与图标**全部保留**。

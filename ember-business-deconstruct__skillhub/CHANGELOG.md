@@ -1,5 +1,9 @@
 # CHANGELOG · ember-business-deconstruct
 
+## [1.1.1] — 2026-11-29
+
+按平台标准命名表统一展示名：中文「南海探骊-商业产业格局解构大师」、英文「Ember Business Deconstruct · Business & Industry Anatomy」；同步 frontmatter、SkillHub 元数据、README 标题与正文首行；功能与知识层不变。
+
 ## 1.0.0 · 2026-11-29
 
 - 首版发布。

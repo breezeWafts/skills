@@ -1,8 +1,8 @@
 ---
 name: evan-design
-display_name: "Evan Design · 视觉与界面规范（美学总纲版）"
-display_name_en: "Evan Design · Visual & UI Specification (Aesthetics Edition)"
-description: "WorkBuddy 视觉与界面设计唯一权威规范。设计理念：以东方美学意境层（留白/侘寂/物哀/幽玄/禅）+ 西方比例秩序层（黄金分割/螺旋/斐波那契模数）+ 配色与人体工学感知层为三层内核，并以日本八大审美意识（微/并/气/间/秘/素/假/破）为裁决依据；主张「留白是呼吸、比例是节奏、色彩是语义」，一套 Token 贯穿始终，先守秩序后言破格。v1.3.0 在三层内核之上新增 L0 审美立意层：以审美判断、美感机制、审美范畴（优美/崇高/悲剧/喜剧/意境等）、意境营造与三赛道审视，让方案不止于「整洁好看」，而具备可论证的审美立意、情感共鸣与文化厚度。应用场景：Web 应用、桌面客户端、移动端、落地页与仪表盘的界面产出及评审，涵盖原型、高保真设计稿、切图、HTML/CSS 代码实现、设计系统与组件库、UI 走查、无障碍对比度与触摸目标检查；亦用于为方案补充审美论证、境界定位与创作说明。触发词：evan-design、界面设计、视觉规范、设计系统、UI 走查、做个界面、设计页面、按 WorkBuddy 风格、配色、字体阶梯、留白、黄金分割、日式美学、东方审美意识、美学、审美、意境、崇高、优美、美感、设计立意、美学创作。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 `references/knowledge/` 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
+display_name: "视界构象-美学界面设计规范"
+display_name_en: "Evan Design · Aesthetic UI Specification"
+description: "WorkBuddy 视觉与界面设计唯一权威规范。设计理念：以东方美学意境层（留白/侘寂/物哀/幽玄/禅）+ 西方比例秩序层（黄金分割/螺旋/斐波那契模数）+ 配色与人体工学感知层为三层内核，并以日本八大审美意识（微/并/气/间/秘/素/假/破）为裁决依据；主张「留白是呼吸、比例是节奏、色彩是语义」，一套 Token 贯穿始终，先守秩序后言破格。v1.3.0 在三层内核之上新增 L0 审美立意层：以审美判断、美感机制、审美范畴（优美/崇高/悲剧/喜剧/意境等）、意境营造与三赛道审视，让方案不止于「整洁好看」，而具备可论证的审美立意、情感共鸣与文化厚度。应用场景：Web 应用、桌面客户端、移动端、落地页与仪表盘的界面产出及评审，涵盖原型、高保真设计稿、切图、HTML/CSS 代码实现、设计系统与组件库、UI 走查、无障碍对比度与触摸目标检查；亦用于为方案补充审美论证、境界定位与创作说明。触发词：evan-design、界面设计、视觉规范、设计系统、UI 走查、做个界面、设计页面、按 WorkBuddy 风格、配色、字体阶梯、留白、黄金分割、日式美学、东方审美意识、美学、审美、意境、崇高、优美、美感、设计立意、美学创作。；已融入 ember-art-solution 美学总纲（三大体系架构/风格路由/传统色库/画面六法/三重门禁），支持一句话「*风格或*氛围或*感觉」直接出方案、跨场景组合交付。触发词：美学总纲、art-solution、根据内容制定风格、XX氛围的XX方案、组合交付。；已融合 `references/knowledge__*` 三份精炼知识库（美学艺术类／摄影类／影视类）作为 K 层通用创作规则与领域硬参数，含章节路由、相似信息合并对照与冲突裁决。触发词：知识库、创作前自检30条、拍摄简报、光比、布光参数、分镜字段、轴线、竖屏短视频、3-2-1-1-0备份、EXIF隐私、WCAG走查。"
 description_zh: "WorkBuddy 视觉与界面的唯一数值权威：一套 Token 贯穿界面、组件库、落地页与 UI 走查。"
 description_en: "The single numeric authority for WorkBuddy visual and UI design: one token set for interfaces, component libraries, landing pages and UI review."
 examples_zh:
@@ -13,7 +13,7 @@ examples_en:
 - "/evan-design Design a data dashboard in WorkBuddy style"
 - "/evan-design Run a UI review of this landing page for contrast and touch targets"
 - "/evan-design Build a neutral design-system token set"
-version: "2.2.0"
+version: "2.2.2"
 author: "evanescent"
 ---
 
@@ -21,11 +21,11 @@ author: "evanescent"
 
 ## 〇、美学总纲（ember-art-solution 统摄 · v2.2.0）
 
-**本 skill 是 `ember-art-solution`（美学主导全场景方案总控，v1.2.0）在 互联网产品 UI（J） 领域的执行端。** 总控负责统一的体系定位、色板、形式语法与质量门禁；本 skill 保留全部原有领域主干与数值规范。完整接入说明见 `references/art-solution/bridge.md`。
+**本 skill 是 `ember-art-solution`（美学主导全场景方案总控，v1.2.0）在 互联网产品 UI（J） 领域的执行端。** 总控负责统一的体系定位、色板、形式语法与质量门禁；本 skill 保留全部原有领域主干与数值规范。完整接入说明见 `references/art-solution__bridge.md`。
 
 ### 0.1 新增前置动作 · 美学体系定位（不得跳过）
 
-在原有工作流最前面执行：从用户给的「风格 / 氛围 / 感觉」或内容题材，按 `references/art-solution/core-01-style-router.md` S1–S5 产出**美学定位卡摘要**——主体系（东方 / 西方 / 阿拉伯-伊斯兰）→ 三级流派（`core-00`）→ 底层逻辑四条（色彩观念 / 光影处理 / 空间构图 / 终极目标）→ 主情绪与审美形态（`core-06`）→ 色板（色名＋HEX，`core-03`）→ 目标观者反应。
+在原有工作流最前面执行：从用户给的「风格 / 氛围 / 感觉」或内容题材，按 `references/art-solution__core-01-style-router.md` S1–S5 产出**美学定位卡摘要**——主体系（东方 / 西方 / 阿拉伯-伊斯兰）→ 三级流派（`core-00`）→ 底层逻辑四条（色彩观念 / 光影处理 / 空间构图 / 终极目标）→ 主情绪与审美形态（`core-06`）→ 色板（色名＋HEX，`core-03`）→ 目标观者反应。
 用户未给风格或说「根据内容制定」时，按 `core-01` §5 五步缺省推断并标注〔推断〕，**不打断追问**。
 
 ### 0.2 执行时的三处接入
@@ -42,7 +42,7 @@ author: "evanescent"
 
 若用户同时要多个产品（如「一套网站加海报、封面与品牌文案」），或只给「感觉」不给领域参数，**转由 `ember-art-solution` 总控**做组合交付，共享同一张美学定位卡；本 skill 只负责其中的 互联网产品 UI（J） 子件。
 
-### 0.5 总纲资源（`references/art-solution/`）
+### 0.5 总纲资源（`references/art-solution__*`）
 
 | 文件 | 用途 |
 |---|---|
@@ -67,15 +67,15 @@ author: "evanescent"
 
 ## 〇之二、知识库融合（K 层 · v2.2.0）
 
-本 skill 已融合 `references/knowledge/` 下三份精炼知识库，作为**通用创作规则 + 领域可执行硬参数**横切既有工作流。
-完整章节路由、相似信息合并对照与冲突裁决见 `references/knowledge/KNOWLEDGE-INTEGRATION.md`（**接入前必读**）。
+本 skill 已融合 `references/knowledge__*` 下三份精炼知识库，作为**通用创作规则 + 领域可执行硬参数**横切既有工作流。
+完整章节路由、相似信息合并对照与冲突裁决见 `references/knowledge__KNOWLEDGE-INTEGRATION.md`（**接入前必读**）。
 
 | 文件 | 本 skill 中的角色 |
 |---|---|
-| `knowledge/aesthetics-art.md` | **本领域主库**：美学底层逻辑、设计／配色／字体版式、检查清单与自检 30 条 |
-| `knowledge/photography.md` | 跨媒介视觉参考（光影、构图、色彩管理），不作 UI 数值依据 |
-| `knowledge/film-video.md` | 跨媒介参考（时序节奏、声画、竖屏），不作 UI 数值依据 |
-| `knowledge/KNOWLEDGE-INTEGRATION.md` | **融合总纲**：章节路由、相似信息合并对照、冲突裁决表、门禁追加项 |
+| `references/knowledge__aesthetics-art.md` | **本领域主库**：美学底层逻辑、设计／配色／字体版式、检查清单与自检 30 条 |
+| `references/knowledge__photography.md` | 跨媒介视觉参考（光影、构图、色彩管理），不作 UI 数值依据 |
+| `references/knowledge__film-video.md` | 跨媒介参考（时序节奏、声画、竖屏），不作 UI 数值依据 |
+| `references/knowledge__KNOWLEDGE-INTEGRATION.md` | **融合总纲**：章节路由、相似信息合并对照、冲突裁决表、门禁追加项 |
 
 ### K.1 三个接入点（MUST）
 
@@ -367,7 +367,7 @@ flowchart TD
 - `examples.md` — 完整可运行界面范例（按钮/卡片/表单/仪表盘 + 无障碍 + 破格用法），可直接复制改造。需要"照着写"的成品示例时读取。
 - `aesthetic-creation.md` — **L0 审美立意层（v1.3.0 新增）**：审美判断（三类判断/四契机/养眼养心养神）、六大美感机制、审美范畴词典（优美/崇高/悲剧/喜剧/丑/荒诞/意境）、意境营造四步法、中西思想资源库、审美批判与三赛道、六步创作法。当需求涉及审美/意境/格调、品牌/文化/情感/纪念主题，或要求方案「更有审美、更专业、讲得出道理」时读取。
 
-### references/knowledge/（K 层 · v2.2.0 融合）
+### references/knowledge__*（K 层 · v2.2.0 融合）
 - `KNOWLEDGE-INTEGRATION.md` — **融合总纲**：章节路由、相似信息合并对照、冲突裁决、门禁追加（接入前必读）
 - `aesthetics-art.md` — 美学艺术类：三篇 19 章 + 创作前自检 30 条
 - `photography.md` — 摄影类：10 章，现场参数／标准流程／交付规范
@@ -385,16 +385,16 @@ flowchart TD
 
 ## 版本与归属
 
-`2.0.0` · 回融 `ember-art-solution` v1.0.0 美学总纲：新增 `references/art-solution/`（11 份 core ＋ 3 份 scene ＋ 1 份专属 bridge）与 `assets/art-solution-template.md`；新增 §0 美学总纲章节与「美学体系定位」前置动作；description 增补触发词；其余领域主干与全部数值规范保持不变。详见 `CHANGELOG.md`。
+`2.0.0` · 回融 `ember-art-solution` v1.0.0 美学总纲：新增 `references/art-solution__*`（11 份 core ＋ 3 份 scene ＋ 1 份专属 bridge）与 `assets/art-solution-template.md`；新增 §0 美学总纲章节与「美学体系定位」前置动作；description 增补触发词；其余领域主干与全部数值规范保持不变。详见 `CHANGELOG.md`。
 
 ### 2.1.0 增量（2026-11-23）
 
-同步总纲 v1.1.0：新增 `references/art-solution/core-05-theory-digest.md`（22 册原典全文 TXT 核实后的九族精炼结论库），更新同目录 `core-05-theory-index.md`；§0.5 资源表新增 digest 行，版本引用统一到总纲 v1.1.0。原有领域主干、模板、数值规范与图标不变。
+同步总纲 v1.1.0：新增 `references/art-solution__core-05-theory-digest.md`（22 册原典全文 TXT 核实后的九族精炼结论库），更新同目录 `core-05-theory-index.md`；§0.5 资源表新增 digest 行，版本引用统一到总纲 v1.1.0。原有领域主干、模板、数值规范与图标不变。
 
 ### 2.2.0 增量（2026-11-23）
 
-融合 `references/knowledge/` 三份精炼知识库，新增 **K 层（知识库层）**：
+融合 `references/knowledge__*` 三份精炼知识库，新增 **K 层（知识库层）**：
 
-- 新增 `references/knowledge/`：三库全量 + `KNOWLEDGE-INTEGRATION.md` 融合总纲（本 skill 专属的章节路由、相似信息合并对照、冲突裁决表、门禁追加项）。
+- 新增 `references/knowledge__*`：三库全量 + `KNOWLEDGE-INTEGRATION.md` 融合总纲（本 skill 专属的章节路由、相似信息合并对照、冲突裁决表、门禁追加项）。
 - SKILL.md 新增「〇之二、知识库融合」章节：三个接入点、按需读取约束、冲突裁决摘要、门禁追加项；Resources 增补 K 层清单；description 增补触发词；`artSolution` 指向 `ember-art-solution@1.2.0`。
 - 领域：互联网产品 UI（J）。原有工作流主干、既有 references、模板、Token、色值、量化阈值与图标**全部保留**；K 层只补「可执行规则与硬参数」，不改体系归属与审美立意。

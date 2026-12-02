@@ -1,0 +1,39 @@
+{
+  "name": "ember-writer",
+  "version": "2.2.2",
+  "description": "按体裁与素材生成小说、文案、论文、演讲稿等完整作品，并按语法、感染力、审美三层润色。",
+  "displayName": {
+    "zh": "辞采成章-超级作家内容生成",
+    "en": "Ember Writer · Super Writer Content Generation"
+  },
+  "displayDescription": {
+    "zh": "按体裁与素材生成小说、文案、论文、演讲稿等完整作品，并按语法、感染力、审美三层润色。",
+    "en": "Generates complete novels, copy, papers and speeches from a genre and source material, then polishes grammar, impact and aesthetics."
+  },
+  "examples": {
+    "zh": [
+      "/ember-writer 写一篇宋式极简的散文，主题是离别",
+      "/ember-writer 为手工茶品牌写三条小红书文案",
+      "/ember-writer 写一篇关于城市记忆的议论文，800 字"
+    ],
+    "en": [
+      "/ember-writer Write a minimalist essay on parting",
+      "/ember-writer Draft three social posts for a hand-made tea brand",
+      "/ember-writer Write an 800-word argumentative essay on urban memory"
+    ]
+  },
+  "categoryId": "06-ContentCreative",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "写作",
+    "小说",
+    "文案",
+    "论文",
+    "润色"
+  ]
+}

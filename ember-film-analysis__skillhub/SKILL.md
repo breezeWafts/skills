@@ -1,8 +1,8 @@
 ---
 name: ember-film-analysis
-display_name: "鉴影知微-影视视听语言深度剖析大师"
+display_name: "鉴影知微-视听语言深度剖析大师"
 display_name_en: "Ember Film Analysis · Audiovisual Language Deep Dissection"
-description: "鉴影知微-影视视听语言深度剖析大师（/ember-film-analysis）：把一部电影、剧集、动画、纪录片或一条短视频拆到「它凭什么这样说」——不复述剧情、不写观后感，而是给出可核查的【任务—手段】对应、可证伪的表达命题与明确语气等级。以内置影视作品分析方法论为骨架（十条公理＋五层解析引擎＋形式语言解码词典＋细节信号九宫格＋隐喻推导四步＋三证五项检验），并叠加美学（光比／色彩／构图／六形态／意境四步／养眼养心养神）、心理学（移情与内模仿、注意引导、认知负荷、情绪ABC）、社会（四类资源与否决点、缺席者）、经济（制片约束与注意力经济）、人文（文化闭环十环、思想脉络）五个视角，让报告同时具备形式硬度与人文厚度。支持本地文件、链接、作品名检索、片段、剧本五种输入；分 S 速解／D 标准／X 全解三档；每条结论标注【一手】【三证】【推测】，附替代解释、反例与失效边界。触发词：ember-film-analysis、鉴影知微、拉片、影视分析、视听语言、镜头语言分析、这部片好在哪、导演意图、隐喻解读、场景调度、蒙太奇、声画关系、影评、深度拆片、剧集分析、纪录片分析、短视频为什么抓人。"
+description: "鉴影知微-视听语言深度剖析大师（/ember-film-analysis）：把一部电影、剧集、动画、纪录片或一条短视频拆到「它凭什么这样说」——不复述剧情、不写观后感，而是给出可核查的【任务—手段】对应、可证伪的表达命题与明确语气等级。以内置影视作品分析方法论为骨架（十条公理＋五层解析引擎＋形式语言解码词典＋细节信号九宫格＋隐喻推导四步＋三证五项检验），并叠加美学（光比／色彩／构图／六形态／意境四步／养眼养心养神）、心理学（移情与内模仿、注意引导、认知负荷、情绪ABC）、社会（四类资源与否决点、缺席者）、经济（制片约束与注意力经济）、人文（文化闭环十环、思想脉络）五个视角，让报告同时具备形式硬度与人文厚度。支持本地文件、链接、作品名检索、片段、剧本五种输入；分 S 速解／D 标准／X 全解三档；每条结论标注【一手】【三证】【推测】，附替代解释、反例与失效边界。触发词：ember-film-analysis、鉴影知微、拉片、影视分析、视听语言、镜头语言分析、这部片好在哪、导演意图、隐喻解读、场景调度、蒙太奇、声画关系、影评、深度拆片、剧集分析、纪录片分析、短视频为什么抓人。"
 description_zh: "把影视作品拆成可核查的任务—手段对应与可证伪命题，五层引擎＋九宫格＋三证检验，叠加美学、心理、社会、经济、人文五视角。"
 description_en: "Dissects films into verifiable task-means mappings and falsifiable propositions, with a five-layer engine, nine-grid signals and five cross-domain lenses."
 examples_zh:
@@ -13,7 +13,7 @@ examples_en:
 - "/ember-film-analysis Break down the noodle-stall scene in 'In the Mood for Love'"
 - "/ember-film-analysis Why does this 30-second clip grab attention in its first three seconds?"
 - "/ember-film-analysis Give a full report on the time structure and ending of 'The Long Season'"
-version: "1.1.0"
+version: "1.1.1"
 author: "evanescent"
 ---
 

@@ -1,8 +1,8 @@
 ---
 name: ember-business-deconstruct
-display_name: "商海探骊-商业产业格局解构大师"
-display_name_en: "Ember Business Deconstruct · Company & Industry Anatomy"
-description: "商海探骊-商业产业格局解构大师（/ember-business-deconstruct）：一家公司为什么在某个节点做出那个选择？一条产业链的利润卡在哪一层？一门生意的成本最后落在谁账上？「某某很厉害／某某作死」这类说法，怎样还原成可核查的决策与结构？本 skill 把「天才／远见／作死／必然」全部挂起，把对象还原成一串在硬约束下做出的具体决策，再把决策还原成「谁掌握分配权、谁承担成本」的结构，最后把时代外衣抽成变量，只搬机制不搬结论。以内置商业产业公司分析方法论为骨架（七条公理＋九源采集矩阵＋六层还原引擎＋决策点复盘卡＋商业解构十拍＋变量分离与三轮反驳＋结构五维＋SOP14 步），并叠加经济（口径、单位经济、周期）、社会（制度双身份、权力位势与缺席者）、心理（决策偏差与激励）、人文（路径依赖与长时段）、美学（叙事与品牌表达）五个视角。区分对象三档 O1 公司／O2 产业链／O3 一门生意；交付 O1 决策卡组、O2 利润池地图、O3 单位经济表；每条事实带材料位，结论附失效边界与材料位清单。触发词：ember-business-deconstruct、商海探骊、公司分析、产业分析、商业模式、利润池、产业链、决策复盘、这家公司为什么、战略选择、成本转嫁、护城河、商业报告、竞争格局。"
+display_name: "南海探骊-商业产业格局解构大师"
+display_name_en: "Ember Business Deconstruct · Business & Industry Anatomy"
+description: "南海探骊-商业产业格局解构大师（/ember-business-deconstruct）：一家公司为什么在某个节点做出那个选择？一条产业链的利润卡在哪一层？一门生意的成本最后落在谁账上？「某某很厉害／某某作死」这类说法，怎样还原成可核查的决策与结构？本 skill 把「天才／远见／作死／必然」全部挂起，把对象还原成一串在硬约束下做出的具体决策，再把决策还原成「谁掌握分配权、谁承担成本」的结构，最后把时代外衣抽成变量，只搬机制不搬结论。以内置商业产业公司分析方法论为骨架（七条公理＋九源采集矩阵＋六层还原引擎＋决策点复盘卡＋商业解构十拍＋变量分离与三轮反驳＋结构五维＋SOP14 步），并叠加经济（口径、单位经济、周期）、社会（制度双身份、权力位势与缺席者）、心理（决策偏差与激励）、人文（路径依赖与长时段）、美学（叙事与品牌表达）五个视角。区分对象三档 O1 公司／O2 产业链／O3 一门生意；交付 O1 决策卡组、O2 利润池地图、O3 单位经济表；每条事实带材料位，结论附失效边界与材料位清单。触发词：ember-business-deconstruct、南海探骊、公司分析、产业分析、商业模式、利润池、产业链、决策复盘、这家公司为什么、战略选择、成本转嫁、护城河、商业报告、竞争格局。"
 description_zh: "把公司／产业／生意还原成硬约束下的决策串与权力—成本结构，用九源取证、决策卡、十拍、三轮反驳输出可复核报告。"
 description_en: "Reconstructs companies, industries or business models as decision chains under hard constraints, with nine-source evidence, decision cards, ten beats and three-round rebuttals."
 examples_zh:
@@ -13,11 +13,11 @@ examples_en:
 - "/ember-business-deconstruct Break down this company's three pivotal decisions"
 - "/ember-business-deconstruct Who captures the profit in this value chain?"
 - "/ember-business-deconstruct Work out the unit economics of this franchise model"
-version: "1.1.0"
+version: "1.1.1"
 author: "evanescent"
 ---
 
-# 商海探骊 · 商业产业格局解构大师
+# 南海探骊 · 商业产业格局解构大师
 
 ## 〇、一句话定位
 

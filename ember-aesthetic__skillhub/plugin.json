@@ -1,0 +1,39 @@
+{
+  "name": "ember-aesthetic",
+  "version": "1.0.0",
+  "description": "对图片、视频或文字、方案做十一维可论证的审美评估，输出定位卡、0–10 评分、改进建议与失效边界。",
+  "displayName": {
+    "zh": "鉴色定韵-全维度审美评估大师",
+    "en": "Ember Aesthetic · All-Dimension Aesthetic Review"
+  },
+  "displayDescription": {
+    "zh": "对图片、视频或文字、方案做十一维可论证的审美评估，输出定位卡、0–10 评分、改进建议与失效边界。",
+    "en": "Evidence-based 11-dimension aesthetic review of images, videos, text or proposals, with a positioning card, 0–10 scores, fixes and failure boundaries."
+  },
+  "examples": {
+    "zh": [
+      "/ember-aesthetic 评估这张照片有没有意境 D:\\\\photos\\\\雨后空山.jpg",
+      "/ember-aesthetic 评估这条短片的镜头语言（附视频链接）",
+      "/ember-aesthetic 《千里江山图》的气韵与空间感，给完整报告"
+    ],
+    "en": [
+      "/ember-aesthetic Review the mood and composition of this photo (path or URL)",
+      "/ember-aesthetic Evaluate the camera language of this short film",
+      "/ember-aesthetic Give a full aesthetic report on the scroll painting 'A Thousand Li of Rivers and Mountains"
+    ]
+  },
+  "categoryId": "06-ContentCreative",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "审美评估",
+    "美学分析",
+    "构图分析",
+    "光影分析",
+    "色彩分析"
+  ]
+}

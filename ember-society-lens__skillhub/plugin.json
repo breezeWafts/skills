@@ -1,0 +1,39 @@
+{
+  "name": "ember-society-lens",
+  "version": "1.1.1",
+  "description": "把社会现象还原成可核查的规则与否决点，用四类资源与四层穿透判定权力走向，信息不足时只交假设空间与补证清单。",
+  "displayName": {
+    "zh": "观世明理-社会万象深度解析大师",
+    "en": "Ember Society Lens · Deep Social Phenomenon Analysis"
+  },
+  "displayDescription": {
+    "zh": "把社会现象还原成可核查的规则与否决点，用四类资源与四层穿透判定权力走向，信息不足时只交假设空间与补证清单。",
+    "en": "Turns social phenomena into checkable rules and veto points, maps power through four resource channels, and delivers hypothesis spaces when evidence is thin."
+  },
+  "examples": {
+    "zh": [
+      "/ember-society-lens 分析这次部门合并为什么是这个结果（附公告与时间线）",
+      "/ember-society-lens 这波舆论是怎么定性一个人的，谁在定义（附多方材料）",
+      "/ember-society-lens 只有一句传闻：某公司集体降薪，能看出什么"
+    ],
+    "en": [
+      "/ember-society-lens Why did this department merger end up this way?",
+      "/ember-society-lens How did this public controversy define someone, and who set the frame?",
+      "/ember-society-lens I only have one rumor — what can be said?"
+    ]
+  },
+  "categoryId": "12-IndustryConsultant",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "社会现象",
+    "舆论",
+    "权力分析",
+    "利益分配",
+    "群体行为"
+  ]
+}

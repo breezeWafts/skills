@@ -1,6 +1,6 @@
-# ember-society-lens · 观世明理-社会万象深度透视大师
+# ember-society-lens · 观世明理-社会万象深度解析大师
 
-> 版本 1.1.0 · 调用方式 `/ember-society-lens` · Ember Society Lens · Deep Social Phenomenon Analysis
+> 版本 1.1.1 · 调用方式 `/ember-society-lens` · Ember Society Lens · Deep Social Phenomenon Analysis
 
 ## 定位
 

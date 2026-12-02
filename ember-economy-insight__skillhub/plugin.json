@@ -1,0 +1,39 @@
+{
+  "name": "ember-economy-insight",
+  "version": "1.1.0",
+  "description": "把经济现象还原成六层机制与四管道权力落点，配口径纪律、两个历史镜像、趋势六问与普通人应对三档，输出五段可证伪报告。",
+  "displayName": {
+    "zh": "观澜析济-复杂经济规律洞察助手",
+    "en": "Ember Economy Insight · Complex Economic Pattern Interpreter"
+  },
+  "displayDescription": {
+    "zh": "把经济现象还原成六层机制与四管道权力落点，配口径纪律、两个历史镜像、趋势六问与普通人应对三档，输出五段可证伪报告。",
+    "en": "Reduces economic phenomena to a six-layer mechanism and four-channel power map, with data-caliber discipline, historical mirrors, six trend questions and falsifiable conclusions."
+  },
+  "examples": {
+    "zh": [
+      "/ember-economy-insight 这轮降息为什么没能拉起消费，给标准报告",
+      "/ember-economy-insight 我们厂订单少了三成，是周期还是结构（附行业数据）",
+      "/ember-economy-insight 讲给完全不懂经济的朋友：通胀到底跟我有什么关系"
+    ],
+    "en": [
+      "/ember-economy-insight Why didn't this rate cut revive consumption? Full report please",
+      "/ember-economy-insight Our orders fell 30% — cycle or structure?",
+      "/ember-economy-insight Explain inflation to a total beginner"
+    ]
+  },
+  "categoryId": "08-FinanceInvestment",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "经济分析",
+    "通胀",
+    "利率",
+    "行业周期",
+    "政策解读"
+  ]
+}

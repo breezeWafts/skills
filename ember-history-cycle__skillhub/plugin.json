@@ -1,0 +1,39 @@
+{
+  "name": "ember-history-cycle",
+  "version": "1.1.1",
+  "description": "用三层地图、决策成本表与动机倒推拆解历史事件，长时段因果五判据＋双向账分离结构与偶然，只搬机制不搬结局。",
+  "displayName": {
+    "zh": "拂尘见律-历史探寻助手",
+    "en": "Ember History Cycle · Historical Pattern Explorer"
+  },
+  "displayDescription": {
+    "zh": "用三层地图、决策成本表与动机倒推拆解历史事件，长时段因果五判据＋双向账分离结构与偶然，只搬机制不搬结局。",
+    "en": "Maps geography, time and power, reconstructs decisions by cost and motive, and separates structure from contingency with a five-criterion causal test."
+  },
+  "examples": {
+    "zh": [
+      "/ember-history-cycle 分析这场改革为什么走不下去（附史料摘录）",
+      "/ember-history-cycle 明清财政周期与今天的地方债有什么同构与不同",
+      "/ember-history-cycle 如果当年那次谈判成功，后面会不一样吗（做反事实推演）"
+    ],
+    "en": [
+      "/ember-history-cycle Why did this reform stall? (with sources attached)",
+      "/ember-history-cycle What is structurally similar between Ming-Qing fiscal cycles and today's local debt?",
+      "/ember-history-cycle Counterfactual: what if that negotiation had succeeded?"
+    ]
+  },
+  "categoryId": "15-Education",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "历史分析",
+    "王朝周期",
+    "制度变迁",
+    "路径依赖",
+    "史料辨析"
+  ]
+}

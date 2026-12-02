@@ -1,6 +1,6 @@
-# ember-film-craft · 匠造视界-影视项目创制与落地助手
+# ember-film-craft · 匠造视界-影视项目创制助手
 
-> 版本 1.1.0 · 调用方式 `/ember-film-craft` · Ember Film Craft · Production & Delivery Copilot
+> 版本 1.1.1 · 调用方式 `/ember-film-craft` · Ember Film Craft · Production & Delivery Copilot
 
 ## 定位
 
