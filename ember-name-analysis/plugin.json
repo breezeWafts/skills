@@ -1,0 +1,40 @@
+{
+  "name": "ember-name-analysis",
+  "version": "1.0.0",
+  "description": "拆解姓名的字义、五格数理、三才四运与文字意象，事实与解读分层标注，给出可复核的姓名深度报告。",
+  "displayName": {
+    "zh": "观名知意 - 姓名深度解析",
+    "en": "Guanming Zhiyi · In-Depth Name Analysis"
+  },
+  "displayDescription": {
+    "zh": "拆解姓名的字义、五格数理、三才四运与文字意象，事实与解读分层标注，给出可复核的姓名深度报告。",
+    "en": "Decodes a name across characters, five-grid numerology, three-cai configurations and literary imagery, keeping computed facts separate from interpretation."
+  },
+  "examples": {
+    "zh": [
+      "/ember-name-analysis 分析「杨锦程」，字义和五格都要，别写成算命",
+      "/ember-name-analysis 帮我看看「李一诺」这个名字的读音、意象和三才配置",
+      "/ember-name-analysis 复姓上官，名「明远」，给出四运提示并标明哪些只是民俗说法"
+    ],
+    "en": [
+      "/ember-name-analysis Analyze Yang Jincheng: character meanings and five grids, not fortune telling",
+      "/ember-name-analysis Review Li Yinuo for sound, imagery and three-cai configuration",
+      "/ember-name-analysis Compound surname Shangguan, given name Mingyuan, with four-luck notes clearly marked as folklore"
+    ]
+  },
+  "categoryId": "15-Education",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "姓名分析",
+    "姓名解析",
+    "五格剖像",
+    "三才配置",
+    "八十一数理",
+    "名字寓意"
+  ]
+}

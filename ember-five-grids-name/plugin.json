@@ -1,0 +1,40 @@
+{
+  "name": "ember-five-grids-name",
+  "version": "1.0.0",
+  "description": "用内置康熙字库与五格数理算法生成吉利笔画组合候选，再经音韵字义意象人工筛选，产出可落地的取名报告。",
+  "displayName": {
+    "zh": "灵犀赋名-五格取名法",
+    "en": "Lingxi Naming · Five Grids Name Generator"
+  },
+  "displayDescription": {
+    "zh": "用内置康熙字库与五格数理算法生成吉利笔画组合候选，再经音韵字义意象人工筛选，产出可落地的取名报告。",
+    "en": "Generates five-grid-compliant name candidates from a built-in Kangxi stroke dictionary, then curates them by sound, meaning and imagery into an actionable naming report."
+  },
+  "examples": {
+    "zh": [
+      "/ember-five-grids-name 姓杨，男宝，取两个字的名字，偏温润内敛",
+      "/ember-five-grids-name 给李姓女宝起三字名，想要山水意象，避开家族长辈名字里的字",
+      "/ember-five-grids-name 复姓上官，男，单字名，顺便给出每个候选的五格数理"
+    ],
+    "en": [
+      "/ember-five-grids-name Surname Yang, baby boy, two-character given name, gentle and restrained",
+      "/ember-five-grids-name Name a girl born into the Li family with a landscape image, avoiding taboo characters",
+      "/ember-five-grids-name Compound surname Shangguan, male, one-character given name, with five-grid numbers"
+    ]
+  },
+  "categoryId": "15-Education",
+  "skills": [
+    "./SKILL.md"
+  ],
+  "author": {
+    "name": "evanescent"
+  },
+  "keywords": [
+    "取名",
+    "起名",
+    "五格剖像",
+    "康熙笔画",
+    "三才配置",
+    "八十一数理"
+  ]
+}

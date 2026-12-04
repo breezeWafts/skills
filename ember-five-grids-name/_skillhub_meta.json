@@ -1,0 +1,12 @@
+{
+  "slug": "ember-five-grids-name",
+  "name": "灵犀赋名-五格取名法",
+  "version": "1.0.0",
+  "installedAt": 1796402860000,
+  "source": "skillhub",
+  "namespace": "indiv-ember",
+  "canonicalName": "@indiv-ember/ember-five-grids-name",
+  "labels": {
+    "requires_api_key": "false"
+  }
+}

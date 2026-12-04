@@ -1,7 +1,8 @@
 {
   "slug": "ember-photography-posing",
   "name": "东方美学-拍照方案生成器",
-  "version": "2.3.4",
+  "version": "2.4.0",
+  "userModified": true,
   "installedAt": 1795277194095,
   "source": "skillhub",
   "namespace": "indiv-ember",

@@ -1,6 +1,6 @@
 # Ember Photography Posing · 拍照方案（美学总纲版）
 
-> `ember-photography-posing__skillhub` · Skill 源码镜像 · 版本 **2.3.4**
+> `ember-photography-posing__skillhub` · Skill 源码镜像 · 版本 **2.4.0**
 
 本目录是 [WorkBuddy](https://www.workbuddy.cn/) / SkillHub 技能的源码形态。仓库总览与版本同步规则见 [仓库根 README](../README.md)。
 
@@ -40,4 +40,4 @@ ember-photography-posing__skillhub/
 
 ---
 
-*变更记录见 [CHANGELOG.md](./CHANGELOG.md) · 当前版本 **2.3.4***
+*变更记录见 [CHANGELOG.md](./CHANGELOG.md) · 当前版本 **2.4.0***
